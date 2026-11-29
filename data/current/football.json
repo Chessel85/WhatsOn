@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T15:25:22+00:00",
+  "fetched_at": "2026-11-29T15:27:18+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -426,10 +426,10 @@
       "name": "AFC Bournemouth",
       "league": {
         "competition": "Premier League",
-        "position": 5,
+        "position": 7,
         "points": 18,
         "played": 11,
-        "remaining": 27
+        "remaining": 26
       },
       "cups": [
         {
@@ -438,13 +438,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-11-29T14:05Z",
-          "opponent": "Fulham",
-          "home_away": "away",
-          "venue": "Craven Cottage",
-          "competition": "Premier League"
-        },
         {
           "date": "2026-12-02T20:15Z",
           "opponent": "Brighton & Hove Albion",
@@ -773,9 +766,9 @@
       "name": "Eastleigh FC",
       "league": {
         "competition": "National League",
-        "position": 17,
-        "points": 22,
-        "played": 19,
+        "position": 15,
+        "points": 25,
+        "played": 20,
         "remaining": 26
       },
       "cups": [
@@ -1168,6 +1161,16 @@
           "goals_for": 1,
           "goals_against": 3,
           "outcome": "L"
+        },
+        {
+          "date": "2026-11-28T15:00Z",
+          "opponent": "FC Halifax Town",
+          "home_away": "home",
+          "venue": "Silverlake Stadium",
+          "competition": "National League",
+          "goals_for": 3,
+          "goals_against": 1,
+          "outcome": "W"
         }
       ]
     }

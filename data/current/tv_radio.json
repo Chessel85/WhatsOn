@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T15:36:42+00:00",
+  "fetched_at": "2026-11-29T15:38:12+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -29,7 +29,15 @@
       "name": "BBC Four",
       "type": "tv",
       "confidence": "high",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "Dead Water",
+          "series_number": 1,
+          "start_time": "2026-12-05T21:15:00Z",
+          "synopsis": "Parisian detective Noemie Chastain's arrival in Avalone coincides with the surfacing of a barrel from a reservoir, providing clues to what happened to three children missing for 23 years.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0034pyq"
+        }
+      ]
     },
     {
       "id": "radio_4",

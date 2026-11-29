@@ -1,79 +1,9 @@
 {
-  "fetched_at": "2026-11-28T16:06:40+00:00",
+  "fetched_at": "2026-11-29T16:08:59+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 516,
+  "pages_pending": 529,
   "events": [
-    {
-      "title": "Moretallica",
-      "venue": "Engine Rooms",
-      "time": "2026-11-28T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/moretallica/275573101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Bleech 9:3",
-      "venue": "The Joiners",
-      "time": "2026-11-28T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/bleech-9%3a3/284619101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Candlelight: Tribute to Olivia Dean",
-      "venue": "Royal Victoria Country Park",
-      "time": "2026-11-28T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-tribute-to-olivia-dean/294881101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Limehouse Lizzy",
-      "venue": "The 1865",
-      "time": "2026-11-28T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/limehouse-lizzy/260314101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Cowboyy",
-      "venue": "Heartbreakers",
-      "time": "2026-11-28T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/cowboyy/293744101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Kneecap",
-      "venue": "O2 Guildhall Southampton",
-      "time": "2026-11-28T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/kneecap/294167101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Los Pacaminos",
-      "venue": "The Brook",
-      "time": "2026-11-28T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/los-pacaminos/260344101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Simply Weller",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-11-28T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/simply-weller/274795101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Candlelight: A Tribute to Queen",
-      "venue": "Royal Victoria Country Park",
-      "time": "2026-11-28T21:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-a-tribute-to-queen/265220101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Candlelight: Long Live the Rock Legends",
-      "venue": "Royal Victoria Country Park",
-      "time": "2026-11-28T21:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-long-live-the-rock-legends/294882101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Per Piacere",
       "venue": "Hanger Farm Arts Centre",
@@ -726,6 +656,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Korn Again, NIN UK - Nine Inch Nails Tribute, Deaftones (tribute), Delight",
+      "venue": "The 1865",
+      "time": "2026-12-30T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/korn-again-nin-uk-nine-inch-nails-tribute-deaftones-(tribute)-delight/300665101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Future Focus New Years Eve",
       "venue": "Suburbia",
       "time": "2026-12-31T20:00:00Z",
@@ -908,6 +845,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Codename Amen",
+      "venue": "Suburbia",
+      "time": "2027-01-22T22:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/codename-amen/271023101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Blood Brothers",
       "venue": "Mayflower Theatre",
       "time": "2027-01-23T14:00:00Z",
@@ -1087,13 +1031,6 @@
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-01-31T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/freebird-a-tribute-to-eva-cassidy/272905101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Fletchr Fletchr",
-      "venue": "Heartbreakers",
-      "time": "2027-01-31T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/fletchr-fletchr/300590101/",
       "source": "visit_southampton"
     },
     {
@@ -1304,6 +1241,13 @@
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-02-12T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/pink-beautiful-trauma/272844101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Beave: Invest Tour 2027 Southampton",
+      "venue": "Engine Rooms",
+      "time": "2027-02-12T23:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour-2027-southampton/300666101/",
       "source": "visit_southampton"
     },
     {
@@ -1542,6 +1486,34 @@
       "venue": "Mayflower Studios",
       "time": "2027-02-26T19:45:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/fleetwood-revival/294858101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Duran Duran Experience",
+      "venue": "The 1865",
+      "time": "2027-02-27T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-duran-duran-experience/260575101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Wrong Jovi",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-02-27T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/wrong-jovi/292229101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Overtones",
+      "venue": "Mayflower Studios",
+      "time": "2027-02-27T19:45:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-overtones/289550101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Curiosa (A Tribute To The Cure)",
+      "venue": "Heartbreakers",
+      "time": "2027-02-27T20:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/curiosa-(a-tribute-to-the-cure)/294254101/",
       "source": "visit_southampton"
     }
   ]

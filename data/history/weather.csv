@@ -590,3 +590,4 @@ fetched_at,temperature_c,feels_like_c,condition,wind_speed_mph,precipitation_mm
 2026-11-29T17:30:51+00:00,11.6,9.0,Partly cloudy,8.9,0.0
 2026-11-29T23:50:12+00:00,10.2,8.8,Overcast,4.7,0.0
 2026-11-30T07:14:48+00:00,10.8,8.5,Overcast,8.9,0.0
+2026-11-30T20:59:09+00:00,11.5,8.4,Dense drizzle,13.9,1.1

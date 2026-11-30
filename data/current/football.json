@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T15:27:18+00:00",
+  "fetched_at": "2026-11-30T18:59:31+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -426,9 +426,9 @@
       "name": "AFC Bournemouth",
       "league": {
         "competition": "Premier League",
-        "position": 7,
-        "points": 18,
-        "played": 11,
+        "position": 5,
+        "points": 21,
+        "played": 12,
         "remaining": 26
       },
       "cups": [
@@ -757,6 +757,16 @@
           "competition": "Premier League",
           "goals_for": 2,
           "goals_against": 0,
+          "outcome": "W"
+        },
+        {
+          "date": "2026-11-29T14:05Z",
+          "opponent": "Fulham",
+          "home_away": "away",
+          "venue": "Craven Cottage",
+          "competition": "Premier League",
+          "goals_for": 2,
+          "goals_against": 1,
           "outcome": "W"
         }
       ]

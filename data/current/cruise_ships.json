@@ -1,26 +1,8 @@
 {
-  "fetched_at": "2026-11-30T20:33:56+00:00",
+  "fetched_at": "2026-12-01T12:31:41+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
-    {
-      "ship_name": "AIDANOVA",
-      "berth": "102",
-      "arrival": {
-        "date": "2026-11-30",
-        "time": "2026-11-30T06:24:00Z"
-      },
-      "departure": {
-        "date": "2026-11-30",
-        "time": "2026-11-30T20:30:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9781865",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAnova-1854",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDANOVA%20cruise%20ship"
-      }
-    },
     {
       "ship_name": "VENTURA",
       "berth": "46",
@@ -58,43 +40,39 @@
       }
     },
     {
-      "ship_name": "MSC PREZIOSA",
-      "berth": "102",
-      "arrival": {
-        "date": "2026-12-04",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "departure": {
-        "date": "2026-12-04",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
-      }
-    },
-    {
       "ship_name": "QUEEN VICTORIA",
       "berth": "46",
       "arrival": {
         "date": "2026-12-04",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-04T05:30:00Z"
       },
       "departure": {
         "date": "2026-12-04",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-04T16:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9320556",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20VICTORIA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "MSC PREZIOSA",
+      "berth": "102",
+      "arrival": {
+        "date": "2026-12-04",
+        "time": "2026-12-04T06:15:00Z"
+      },
+      "departure": {
+        "date": "2026-12-04",
+        "time": "2026-12-04T20:00:00Z"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
       }
     },
     {
@@ -293,6 +271,26 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9781865",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAnova-1854",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDANOVA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "AURORA",
+      "berth": "106",
+      "arrival": {
+        "date": "2026-12-15",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-15",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9169524",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Aurora-648",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AURORA%20cruise%20ship"
       }
     }
   ]

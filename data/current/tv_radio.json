@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T19:20:53+00:00",
+  "fetched_at": "2026-12-02T02:44:13+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -15,6 +15,13 @@
           "start_time": "2026-12-06T10:30:00Z",
           "synopsis": "Anita Rani and singer Matt Goss discuss Christmas, faith and career highlights, from Bros to Las Vegas. Matt shares childhood memories, a magic trick and a musical treat.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjj"
+        },
+        {
+          "title": "The Marvellous Miniature Workshop",
+          "series_number": 2,
+          "start_time": "2026-12-07T15:45:00Z",
+          "synopsis": "Sara Cox and miniaturist Hannah recreate a children's home for Rosie, recalling precious memories of the kind house matron and arranging a first meeting with her daughters.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0033hmz"
         }
       ]
     },
@@ -54,18 +61,11 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "A Family Matter by Claire Lynch",
+          "title": "Artworks",
           "series_number": null,
-          "start_time": "2026-11-30T22:45:00Z",
-          "synopsis": "November 2022. Heron goes to the supermarket, sticking to his routine, despite recent events.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0ppvjt7"
-        },
-        {
-          "title": "Peasants: Makers of the Modern World by Maryam Aslany",
-          "series_number": null,
-          "start_time": "2026-12-01T00:30:00Z",
-          "synopsis": "Living amongst the world\u2019s peasant communities, Maryam Aslany challenges the idea that \u2018peasant\u2019 labour is a thing of the past. She travels first to India\u2019s sugarcane region.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0ppv81h"
+          "start_time": "2026-12-08T21:00:00Z",
+          "synopsis": "Theatre critic Arifa Akbar explores whether the art of criticism is in crisis.  What does this mean for criticism and for culture at large?",
+          "url": "https://www.bbc.co.uk/sounds/play/p0lwc2kp"
         }
       ]
     },
@@ -81,7 +81,15 @@
       "name": "ITV1",
       "type": "tv",
       "confidence": "low",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "Accidental Tourist",
+          "series_number": 2,
+          "start_time": "2026-12-08T21:00:00Z",
+          "synopsis": "In the first challenge, the Catchphrase and Deal or No Deal host confronts his deep-rooted fear of animals in Bali, where wildlife, nature and the great outdoors are impossible to escape. The duo have curated a list designed to help Stephen face his fears, from extraordinary wildlife encounters on land and sea, to a nerve-shredding abseil through a waterfall, topped off with a night surrounded by the terrifying sounds of the rainforest.",
+          "url": "https://www.tvmaze.com/episodes/3824339/accidental-tourist-2x01-bali"
+        }
+      ]
     }
   ]
 }

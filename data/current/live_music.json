@@ -1,51 +1,9 @@
 {
-  "fetched_at": "2026-11-30T20:00:39+00:00",
+  "fetched_at": "2026-12-02T03:45:59+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 521,
+  "pages_pending": 493,
   "events": [
-    {
-      "title": "Cherryholt",
-      "venue": "Heartbreakers",
-      "time": "2026-11-30T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/cherryholt/299585101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Westside Cowboy",
-      "venue": "The 1865",
-      "time": "2026-11-30T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/westside-cowboy/282635101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Open Mic Night @ the Platform Tavern ( )",
-      "venue": "Platform Tavern",
-      "time": "2026-12-01T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/open-mic-night-%40-the-platform-tavern-(-)/298191101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Hounsdown School's Winter Concert",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-01T18:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/hounsdown-schools-winter-concert/272913101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "OperaCocktail",
-      "venue": "Mayflower Studios",
-      "time": "2026-12-01T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/operacocktail/293394101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Rum Jungle",
-      "venue": "The Joiners",
-      "time": "2026-12-01T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/rum-jungle/288142101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Ash",
       "venue": "O2 Guildhall Southampton",
@@ -611,13 +569,6 @@
       "venue": "Hanger Farm Arts Centre",
       "time": "2026-12-29T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/maquee-square-heroes%3a-a-tribute-to-fish-era-marillion/273376101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Korn Again, NIN UK - Nine Inch Nails Tribute, Deaftones (tribute), Delight",
-      "venue": "The 1865",
-      "time": "2026-12-30T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/korn-again-nin-uk-nine-inch-nails-tribute-deaftones-(tribute)-delight/300665101/",
       "source": "visit_southampton"
     },
     {
@@ -1216,10 +1167,10 @@
       "source": "visit_southampton"
     },
     {
-      "title": "Beave: Invest Tour 2027 Southampton",
+      "title": "Beave: Invest Tour",
       "venue": "Engine Rooms",
       "time": "2027-02-12T23:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour-2027-southampton/300666101/",
+      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour-2027-southampton/300838101/",
       "source": "visit_southampton"
     },
     {
@@ -1514,6 +1465,13 @@
       "venue": "The 1865",
       "time": "2027-02-28T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/otway-and-barretts-hit-anniversary-tour/293746101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "King King",
+      "venue": "The Brook",
+      "time": "2027-03-01T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/king-king/260330101/",
       "source": "visit_southampton"
     }
   ]

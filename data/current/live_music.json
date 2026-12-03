@@ -1,23 +1,9 @@
 {
-  "fetched_at": "2026-12-02T03:45:59+00:00",
+  "fetched_at": "2026-12-03T08:24:56+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 493,
+  "pages_pending": 505,
   "events": [
-    {
-      "title": "Ash",
-      "venue": "O2 Guildhall Southampton",
-      "time": "2026-12-02T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/ash/285628101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "The Fell / Billy Sheehan",
-      "venue": "The 1865",
-      "time": "2026-12-02T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-fell-billy-sheehan/289293101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "The Family Battenberg",
       "venue": "The Joiners",
@@ -1170,7 +1156,7 @@
       "title": "Beave: Invest Tour",
       "venue": "Engine Rooms",
       "time": "2027-02-12T23:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour-2027-southampton/300838101/",
+      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour/300838101/",
       "source": "visit_southampton"
     },
     {
@@ -1255,13 +1241,6 @@
       "venue": "The Joiners",
       "time": "2027-02-17T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/big-truck/294762101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Thy Art Is Murder",
-      "venue": "Engine Rooms",
-      "time": "2027-02-17T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/thy-art-is-murder/299138101/",
       "source": "visit_southampton"
     },
     {
@@ -1472,6 +1451,13 @@
       "venue": "The Brook",
       "time": "2027-03-01T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/king-king/260330101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Zac Schulze Gang",
+      "venue": "The Joiners",
+      "time": "2027-03-03T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-zac-schulze-gang/283405101/",
       "source": "visit_southampton"
     }
   ]

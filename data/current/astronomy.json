@@ -1,34 +1,8 @@
 {
-  "fetched_at": "2026-12-01T23:37:03+00:00",
+  "fetched_at": "2026-12-03T04:45:03+00:00",
   "source": "https://sunrisesunset.io/",
   "location": "Southampton, UK",
   "days": [
-    {
-      "date": "2026-12-01",
-      "sunrise": "2026-12-01T07:45:00+00:00",
-      "sunset": "2026-12-01T16:03:56+00:00",
-      "day_length": {
-        "hours": 8,
-        "minutes": 19
-      },
-      "moonrise": null,
-      "moonset": "2026-12-01T12:43:07+00:00",
-      "moon_phase": "Last Quarter",
-      "moon_illumination_percent": 47.48
-    },
-    {
-      "date": "2026-12-02",
-      "sunrise": "2026-12-02T07:46:21+00:00",
-      "sunset": "2026-12-02T16:03:22+00:00",
-      "day_length": {
-        "hours": 8,
-        "minutes": 17
-      },
-      "moonrise": "2026-12-02T00:29:02+00:00",
-      "moonset": "2026-12-02T12:56:11+00:00",
-      "moon_phase": "Last Quarter",
-      "moon_illumination_percent": 36.95
-    },
     {
       "date": "2026-12-03",
       "sunrise": "2026-12-03T07:47:40+00:00",
@@ -93,21 +67,47 @@
       "moonset": "2026-12-07T14:24:44+00:00",
       "moon_phase": "New Moon",
       "moon_illumination_percent": 2.37
+    },
+    {
+      "date": "2026-12-08",
+      "sunrise": "2026-12-08T07:53:45+00:00",
+      "sunset": "2026-12-08T16:01:02+00:00",
+      "day_length": {
+        "hours": 8,
+        "minutes": 7
+      },
+      "moonrise": "2026-12-08T07:52:52+00:00",
+      "moonset": "2026-12-08T14:59:38+00:00",
+      "moon_phase": "New Moon",
+      "moon_illumination_percent": 0.44
+    },
+    {
+      "date": "2026-12-09",
+      "sunrise": "2026-12-09T07:54:51+00:00",
+      "sunset": "2026-12-09T16:00:50+00:00",
+      "day_length": {
+        "hours": 8,
+        "minutes": 6
+      },
+      "moonrise": "2026-12-09T08:53:00+00:00",
+      "moonset": "2026-12-09T15:45:35+00:00",
+      "moon_phase": "New Moon",
+      "moon_illumination_percent": 0.34
     }
   ],
   "moon_apsis": {
     "type": "apogee",
     "date": "2026-12-11T06:58:49Z",
-    "days_until": 9
+    "days_until": 8
   },
   "earth_apsis": {
     "type": "perihelion",
     "date": "2027-01-03T02:40:42Z",
-    "days_until": 32
+    "days_until": 31
   },
   "next_solstice_equinox": {
     "name": "Winter Solstice",
     "date": "2026-12-21T20:50:14Z",
-    "days_until": 20
+    "days_until": 19
   }
 }

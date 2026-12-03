@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T02:06:03+00:00",
+  "fetched_at": "2026-12-03T07:00:08+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -427,9 +427,9 @@
       "league": {
         "competition": "Premier League",
         "position": 5,
-        "points": 21,
-        "played": 12,
-        "remaining": 26
+        "points": 22,
+        "played": 13,
+        "remaining": 25
       },
       "cups": [
         {
@@ -438,13 +438,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-02T20:15Z",
-          "opponent": "Brighton & Hove Albion",
-          "home_away": "home",
-          "venue": "Vitality Stadium",
-          "competition": "Premier League"
-        },
         {
           "date": "2026-12-05T15:00Z",
           "opponent": "Hull City",
@@ -768,6 +761,16 @@
           "goals_for": 2,
           "goals_against": 1,
           "outcome": "W"
+        },
+        {
+          "date": "2026-12-02T20:15Z",
+          "opponent": "Brighton & Hove Albion",
+          "home_away": "home",
+          "venue": "Vitality Stadium",
+          "competition": "Premier League",
+          "goals_for": 0,
+          "goals_against": 0,
+          "outcome": "D"
         }
       ]
     },

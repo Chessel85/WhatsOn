@@ -1,23 +1,8 @@
 {
-  "fetched_at": "2026-12-03T04:35:40+00:00",
+  "fetched_at": "2026-12-04T05:43:04+00:00",
   "source": "https://easytide.admiralty.co.uk/",
   "location": "Southampton",
   "events": [
-    {
-      "event_type": "High tide",
-      "time": "2026-12-03T05:29:00Z",
-      "height_m": 4
-    },
-    {
-      "event_type": "Low tide",
-      "time": "2026-12-03T11:44:00Z",
-      "height_m": 1.9
-    },
-    {
-      "event_type": "High tide",
-      "time": "2026-12-03T17:46:00Z",
-      "height_m": 3.8
-    },
     {
       "event_type": "Low tide",
       "time": "2026-12-04T00:11:00Z",
@@ -137,11 +122,31 @@
       "event_type": "High tide",
       "time": "2026-12-09T22:47:00Z",
       "height_m": 4.2
+    },
+    {
+      "event_type": "Low tide",
+      "time": "2026-12-10T04:59:00Z",
+      "height_m": 1.4
+    },
+    {
+      "event_type": "High tide",
+      "time": "2026-12-10T11:01:00Z",
+      "height_m": 4.3
+    },
+    {
+      "event_type": "Low tide",
+      "time": "2026-12-10T17:20:00Z",
+      "height_m": 1.2
+    },
+    {
+      "event_type": "High tide",
+      "time": "2026-12-10T23:27:00Z",
+      "height_m": 4.2
     }
   ],
   "tidal_cycle": {
     "type": "neap",
     "direction": "after",
-    "days": 1
+    "days": 2
   }
 }

@@ -1,30 +1,9 @@
 {
-  "fetched_at": "2026-12-03T08:24:56+00:00",
+  "fetched_at": "2026-12-04T15:35:58+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 505,
+  "pages_pending": 492,
   "events": [
-    {
-      "title": "The Family Battenberg",
-      "venue": "The Joiners",
-      "time": "2026-12-03T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-family-battenberg/295622101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "The Dreamettes",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-03T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-dreamettes/282449101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Advent Calendar Giveaway",
-      "venue": "Popworld Southampton",
-      "time": "2026-12-03T22:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/advent-calendar-giveaway/299909101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Candlelight: A Tribute to Fleetwood Mac",
       "venue": "Royal Victoria Country Park",
@@ -635,6 +614,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Candlelight: Hans Zimmer's Best Works",
+      "venue": "Royal Victoria Country Park",
+      "time": "2027-01-09T21:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-hans-zimmers-best-works/290823101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Tramhaus",
       "venue": "Heartbreakers",
       "time": "2027-01-10T19:00:00Z",
@@ -1055,6 +1041,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Candlelight: A Tribute to Fleetwood Mac",
+      "venue": "Royal Victoria Country Park",
+      "time": "2027-02-06T21:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-a-tribute-to-fleetwood-mac/290822101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "In2It 001: Harold Heath & Resident DJ's",
       "venue": "Suburbia",
       "time": "2027-02-06T22:30:00Z",
@@ -1150,13 +1143,6 @@
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-02-12T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/pink-beautiful-trauma/272844101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Beave: Invest Tour",
-      "venue": "Engine Rooms",
-      "time": "2027-02-12T23:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour/300838101/",
       "source": "visit_southampton"
     },
     {

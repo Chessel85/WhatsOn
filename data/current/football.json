@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T14:41:30+00:00",
+  "fetched_at": "2026-12-05T15:30:13+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -9,10 +9,10 @@
       "name": "Southampton FC",
       "league": {
         "competition": "Championship",
-        "position": 6,
+        "position": 7,
         "points": 31,
         "played": 18,
-        "remaining": 28
+        "remaining": 27
       },
       "cups": [
         {
@@ -21,13 +21,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-05T15:00Z",
-          "opponent": "Wolverhampton Wanderers",
-          "home_away": "away",
-          "venue": "Molineux Stadium",
-          "competition": "Championship"
-        },
         {
           "date": "2026-12-09T20:00Z",
           "opponent": "Burnley",
@@ -429,7 +422,7 @@
         "position": 5,
         "points": 22,
         "played": 13,
-        "remaining": 25
+        "remaining": 24
       },
       "cups": [
         {
@@ -438,13 +431,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-05T15:00Z",
-          "opponent": "Hull City",
-          "home_away": "home",
-          "venue": "Vitality Stadium",
-          "competition": "Premier League"
-        },
         {
           "date": "2026-12-13T14:00Z",
           "opponent": "Arsenal",
@@ -782,7 +768,7 @@
         "position": 15,
         "points": 25,
         "played": 20,
-        "remaining": 26
+        "remaining": 25
       },
       "cups": [
         {
@@ -791,13 +777,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-05T15:00Z",
-          "opponent": "Solihull Moors",
-          "home_away": "away",
-          "venue": "ARMCO Areana",
-          "competition": "National League"
-        },
         {
           "date": "2026-12-08T19:45Z",
           "opponent": "AFC Hornchurch",

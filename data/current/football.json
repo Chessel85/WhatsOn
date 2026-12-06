@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T15:30:13+00:00",
+  "fetched_at": "2026-12-06T15:33:11+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -11,7 +11,7 @@
         "competition": "Championship",
         "position": 7,
         "points": 31,
-        "played": 18,
+        "played": 19,
         "remaining": 27
       },
       "cups": [
@@ -411,6 +411,16 @@
           "goals_for": 2,
           "goals_against": 0,
           "outcome": "W"
+        },
+        {
+          "date": "2026-12-05T15:00Z",
+          "opponent": "Wolverhampton Wanderers",
+          "home_away": "away",
+          "venue": "Molineux Stadium",
+          "competition": "Championship",
+          "goals_for": 1,
+          "goals_against": 4,
+          "outcome": "L"
         }
       ]
     },
@@ -419,9 +429,9 @@
       "name": "AFC Bournemouth",
       "league": {
         "competition": "Premier League",
-        "position": 5,
+        "position": 8,
         "points": 22,
-        "played": 13,
+        "played": 14,
         "remaining": 24
       },
       "cups": [
@@ -757,6 +767,16 @@
           "goals_for": 0,
           "goals_against": 0,
           "outcome": "D"
+        },
+        {
+          "date": "2026-12-05T15:00Z",
+          "opponent": "Hull City",
+          "home_away": "home",
+          "venue": "Vitality Stadium",
+          "competition": "Premier League",
+          "goals_for": 0,
+          "goals_against": 2,
+          "outcome": "L"
         }
       ]
     },
@@ -765,9 +785,9 @@
       "name": "Eastleigh FC",
       "league": {
         "competition": "National League",
-        "position": 15,
+        "position": 17,
         "points": 25,
-        "played": 20,
+        "played": 21,
         "remaining": 25
       },
       "cups": [
@@ -1163,6 +1183,16 @@
           "goals_for": 3,
           "goals_against": 1,
           "outcome": "W"
+        },
+        {
+          "date": "2026-12-05T15:00Z",
+          "opponent": "Solihull Moors",
+          "home_away": "away",
+          "venue": "ARMCO Areana",
+          "competition": "National League",
+          "goals_for": 1,
+          "goals_against": 2,
+          "outcome": "L"
         }
       ]
     }

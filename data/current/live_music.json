@@ -1,100 +1,9 @@
 {
-  "fetched_at": "2026-12-04T15:35:58+00:00",
+  "fetched_at": "2026-12-06T16:15:24+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 492,
+  "pages_pending": 491,
   "events": [
-    {
-      "title": "Candlelight: A Tribute to Fleetwood Mac",
-      "venue": "Royal Victoria Country Park",
-      "time": "2026-12-04T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-a-tribute-to-fleetwood-mac/290822101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "The Tumbling Paddies",
-      "venue": "The 1865",
-      "time": "2026-12-04T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-tumbling-paddies/272527101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Liam & Tony White's Christmas Spectacular",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-04T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/liam-%26-tony-whites-christmas-spectacular/272820101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "RBL Bitterne Music Night: Red Light Spies, Waldo Salt, Charlie Smith, D'Kenzion",
-      "venue": "Bitterne Royal British Legion Club",
-      "time": "2026-12-04T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/rbl-bitterne-music-night%3a-red-light-spies-waldo-salt-charlie-smith-dkenzion/299591101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Suburbia & Codename Amen Presents: Bladerunner Pure Jungle",
-      "venue": "Suburbia",
-      "time": "2026-12-04T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/suburbia-%26-codename-amen-presents%3a-bladerunner-pure-jungle/291601101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Candlelight: Tribute to Michael Jackson",
-      "venue": "Royal Victoria Country Park",
-      "time": "2026-12-04T21:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-tribute-to-michael-jackson/290825101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Christmas Concert With the City of Southampton",
-      "venue": "St James Road Methodist Church",
-      "time": "2026-12-05T15:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/christmas-concert-with-the-city-of-southampton/297913101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Emo Fest",
-      "venue": "Engine Rooms",
-      "time": "2026-12-05T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/emo-fest/284846101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "MC Devvo",
-      "venue": "Suburbia",
-      "time": "2026-12-05T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/mc-devvo/282759101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Anna Muir",
-      "venue": "Heartbreakers",
-      "time": "2026-12-05T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/anna-muir/294141101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Colosseum",
-      "venue": "The 1865",
-      "time": "2026-12-05T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/colosseum/260582101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Mainly Madness",
-      "venue": "The Brook",
-      "time": "2026-12-05T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/mainly-madness/260335101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "\u201cI Love the 80s\u201d Christmas Party Show!",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-05T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/%e2%80%9ci-love-the-80s%e2%80%9d-christmas-party-show!/272868101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Southampton Christmas Community Showcase",
       "venue": "Central Hall",
@@ -999,6 +908,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Battle of the Bands 2027",
+      "venue": "King Edward VI School",
+      "time": "2027-02-05T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/battle-of-the-bands-2027/301084101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "The Carpenters Experience",
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-02-05T19:30:00Z",
@@ -1265,9 +1181,16 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Lazy Ghost",
+      "venue": "Heartbreakers",
+      "time": "2027-02-19T18:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/lazy-ghost/301154101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Catseye",
       "venue": "Engine Rooms",
-      "time": "2027-02-20T15:00:00Z",
+      "time": "2027-02-20T11:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/catseye/293479101/",
       "source": "visit_southampton"
     },
@@ -1444,6 +1367,111 @@
       "venue": "The Joiners",
       "time": "2027-03-03T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/the-zac-schulze-gang/283405101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Absolute Bowie",
+      "venue": "The 1865",
+      "time": "2027-03-05T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/absolute-bowie/260206101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Family Stereo",
+      "venue": "Heartbreakers",
+      "time": "2027-03-05T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/family-stereo/298110101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Free\u2019s Company",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-03-05T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/free%e2%80%99s-company/272828101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Man In The Mirror",
+      "venue": "O2 Guildhall Southampton",
+      "time": "2027-03-05T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/man-in-the-mirror/260396101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "ELO Again",
+      "venue": "Mayflower Studios",
+      "time": "2027-03-05T19:45:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/elo-again/295536101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Black Water County",
+      "venue": "Papillon",
+      "time": "2027-03-05T20:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/black-water-county/297998101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Signs of the Swarm",
+      "venue": "The Brook",
+      "time": "2027-03-06T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/signs-of-the-swarm/294854101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Tom Meighan",
+      "venue": "Engine Rooms",
+      "time": "2027-03-06T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/tom-meighan/260651101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "happydaze",
+      "venue": "Heartbreakers",
+      "time": "2027-03-06T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/happydaze/298301101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "TX2",
+      "venue": "The 1865",
+      "time": "2027-03-06T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/tx2/288804101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Candlelight: Coldplay vs Ed Sheeran",
+      "venue": "Royal Victoria Country Park",
+      "time": "2027-03-06T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-coldplay-vs-ed-sheeran/300329101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Book of Genesis",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-03-06T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/book-of-genesis/273359101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Lansdowne",
+      "venue": "Papillon",
+      "time": "2027-03-06T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/lansdowne/297557101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Signatures",
+      "venue": "Mayflower Studios",
+      "time": "2027-03-06T19:45:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-signatures/295537101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Candlelight: Hans Zimmer's Best Works",
+      "venue": "Royal Victoria Country Park",
+      "time": "2027-03-06T21:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-hans-zimmers-best-works/290823101/",
       "source": "visit_southampton"
     }
   ]

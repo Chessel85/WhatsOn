@@ -1,3 +1,4 @@
 *.sqlite3
 __pycache__/
 scripts/.ephemeris-cache/
+scripts/local_fetch_cruise_ships.log

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T15:41:43+00:00",
+  "fetched_at": "2026-12-06T15:43:41+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -44,15 +44,7 @@
       "name": "BBC Four",
       "type": "tv",
       "confidence": "high",
-      "new_series": [
-        {
-          "title": "Dead Water",
-          "series_number": 1,
-          "start_time": "2026-12-05T21:15:00Z",
-          "synopsis": "Parisian detective Noemie Chastain's arrival in Avalone coincides with the surfacing of a barrel from a reservoir, providing clues to what happened to three children missing for 23 years.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0034pyq"
-        }
-      ]
+      "new_series": []
     },
     {
       "id": "radio_4",
@@ -88,6 +80,13 @@
           "start_time": "2026-12-08T21:00:00Z",
           "synopsis": "In the first challenge, the Catchphrase and Deal or No Deal host confronts his deep-rooted fear of animals in Bali, where wildlife, nature and the great outdoors are impossible to escape. The duo have curated a list designed to help Stephen face his fears, from extraordinary wildlife encounters on land and sea, to a nerve-shredding abseil through a waterfall, topped off with a night surrounded by the terrifying sounds of the rainforest.",
           "url": "https://www.tvmaze.com/episodes/3824339/accidental-tourist-2x01-bali"
+        },
+        {
+          "title": "Capital Jingle Bell Ball",
+          "series_number": 2026,
+          "start_time": "2026-12-12T16:30:00Z",
+          "synopsis": "Jordan North, Sian Welby and Chris Stark present highlights of the Christmas party at London's O2, where acts scheduled to appear included Lewis Capaldi, Teddy Swims, John Legend, Jason Derulo, Becky Hill, Freya Skye, Tom Grennan, Tinie Tempah and many more.",
+          "url": "https://www.tvmaze.com/episodes/3843125/capital-jingle-bell-ball-2026-12-12-2026"
         }
       ]
     }

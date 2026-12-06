@@ -1,128 +1,18 @@
 {
-  "fetched_at": "2026-12-02T13:18:51+00:00",
+  "fetched_at": "2026-12-06T09:17:51+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
-    {
-      "ship_name": "VENTURA",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-03",
-        "time": "2026-12-03T06:15:00Z"
-      },
-      "departure": {
-        "date": "2026-12-03",
-        "time": "2026-12-03T16:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9333175",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Ventura-669",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=VENTURA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "ARCADIA",
-      "berth": "106",
-      "arrival": {
-        "date": "2026-12-03",
-        "time": "2026-12-03T06:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-03",
-        "time": "2026-12-03T16:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9226906",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Arcadia-626",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=ARCADIA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "QUEEN VICTORIA",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-04",
-        "time": "2026-12-04T05:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-04",
-        "time": "2026-12-04T16:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9320556",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20VICTORIA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "MSC PREZIOSA",
-      "berth": "102",
-      "arrival": {
-        "date": "2026-12-04",
-        "time": "2026-12-04T06:15:00Z"
-      },
-      "departure": {
-        "date": "2026-12-04",
-        "time": "2026-12-04T20:00:00Z"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "IONA",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-05",
-        "time": "2026-12-05T05:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-05",
-        "time": "2026-12-05T17:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9826548",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Iona-1858",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=IONA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "QUEEN MARY 2",
-      "berth": "101",
-      "arrival": {
-        "date": "2026-12-05",
-        "time": "2026-12-05T06:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-05",
-        "time": "2026-12-05T19:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9241061",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Mary-2-721",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20MARY%202%20cruise%20ship"
-      }
-    },
     {
       "ship_name": "BOREALIS",
       "berth": "46",
       "arrival": {
         "date": "2026-12-08",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-08T05:00:00Z"
       },
       "departure": {
         "date": "2026-12-12",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-12T19:00:00Z"
       },
       "agent": "DENHOLM PORT SERVICES LTD",
       "links": {
@@ -196,8 +86,7 @@
       "berth": "101",
       "arrival": {
         "date": "2026-12-12",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-12T20:00:00Z"
       },
       "departure": {
         "date": "2026-12-13",
@@ -349,6 +238,105 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9320556",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20VICTORIA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "BOREALIS",
+      "berth": "101",
+      "arrival": {
+        "date": "2026-12-18",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-18",
+        "time": "2026-12-18T19:30:00Z"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9122552",
+        "cruisemapper_url": null,
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BOREALIS%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "MEIN SCHIFF FLOW",
+      "berth": "46",
+      "arrival": {
+        "date": "2026-12-18",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-18",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9862669",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Mein-Schiff-Flow-1724",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MEIN%20SCHIFF%20FLOW%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "MSC PREZIOSA",
+      "berth": "102",
+      "arrival": {
+        "date": "2026-12-18",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-18",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "IONA",
+      "berth": "46",
+      "arrival": {
+        "date": "2026-12-19",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-19",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9826548",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Iona-1858",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=IONA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "QUEEN ANNE",
+      "berth": "46",
+      "arrival": {
+        "date": "2026-12-20",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-20",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9839399",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Anne-2141",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20ANNE%20cruise%20ship"
       }
     }
   ]

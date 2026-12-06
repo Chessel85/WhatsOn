@@ -1,8 +1,8 @@
 name: Fetch cruise ships
 
+# Schedule disabled: ABP's feed returns 403 to GitHub's runners. The fetch now
+# runs on the maintainer's PC via scripts/local_fetch_cruise_ships.ps1.
 on:
-  schedule:
-    - cron: "0 */4 * * *"
   workflow_dispatch: {}
 
 permissions:

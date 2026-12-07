@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T15:43:41+00:00",
+  "fetched_at": "2026-12-07T19:44:10+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -9,13 +9,6 @@
       "type": "tv",
       "confidence": "high",
       "new_series": [
-        {
-          "title": "My Life at Christmas with Anita Rani",
-          "series_number": 3,
-          "start_time": "2026-12-06T10:30:00Z",
-          "synopsis": "Anita Rani and singer Matt Goss discuss Christmas, faith and career highlights, from Bros to Las Vegas. Matt shares childhood memories, a magic trick and a musical treat.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjj"
-        },
         {
           "title": "The Marvellous Miniature Workshop",
           "series_number": 2,
@@ -44,7 +37,15 @@
       "name": "BBC Four",
       "type": "tv",
       "confidence": "high",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "The Read",
+          "series_number": 5,
+          "start_time": "2026-12-13T20:00:00Z",
+          "synopsis": "Louisa May Alcott\u2019s heartwarming tale of sisterhood and Christmas cheer read by Helen Baxendale. Family traditions and dreams intertwine as the March sisters grow and find love.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035mml"
+        }
+      ]
     },
     {
       "id": "radio_4",
@@ -58,6 +59,13 @@
           "start_time": "2026-12-08T21:00:00Z",
           "synopsis": "Theatre critic Arifa Akbar explores whether the art of criticism is in crisis.  What does this mean for criticism and for culture at large?",
           "url": "https://www.bbc.co.uk/sounds/play/p0lwc2kp"
+        },
+        {
+          "title": "The Archers Omnibus",
+          "series_number": null,
+          "start_time": "2026-12-13T15:00:00Z",
+          "synopsis": "The Archers\u2019 leading ladies, Lilian and Lynda, cross swords as arch-rivals Mapp and Lucia, in this sparkling new dramatisation of E.F. Benson\u2019s iconic 1930s comic novel.",
+          "url": null
         }
       ]
     },

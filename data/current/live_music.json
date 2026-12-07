@@ -1,37 +1,9 @@
 {
-  "fetched_at": "2026-12-06T16:15:24+00:00",
+  "fetched_at": "2026-12-07T20:27:23+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 491,
+  "pages_pending": 489,
   "events": [
-    {
-      "title": "Southampton Christmas Community Showcase",
-      "venue": "Central Hall",
-      "time": "2026-12-06T16:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/southampton-christmas-community-showcase/299787101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Queen Bees Christmas Concert",
-      "venue": "St Michael and All Angels Church",
-      "time": "2026-12-06T17:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/queen-bees-christmas-concert/297796101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Keyside - Favourite Days Festival",
-      "venue": "The 1865",
-      "time": "2026-12-06T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/keyside-favourite-days-festival/292063101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "The Entitled Sons",
-      "venue": "The Joiners",
-      "time": "2026-12-06T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-entitled-sons/289722101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "The Hara",
       "venue": "The Joiners",
@@ -1062,6 +1034,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Beave: Invest Tour",
+      "venue": "Engine Rooms",
+      "time": "2027-02-12T23:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/beave%3a-invest-tour/300838101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Trance Day Party",
       "venue": "Engine Rooms",
       "time": "2027-02-13T15:00:00Z",
@@ -1472,6 +1451,13 @@
       "venue": "Royal Victoria Country Park",
       "time": "2027-03-06T21:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/candlelight%3a-hans-zimmers-best-works/290823101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Pineapple Thief",
+      "venue": "The 1865",
+      "time": "2027-03-07T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-pineapple-thief/294567101/",
       "source": "visit_southampton"
     }
   ]

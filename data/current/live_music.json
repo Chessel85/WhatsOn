@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-07T20:27:23+00:00",
+  "fetched_at": "2026-12-08T19:19:34+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 489,
+  "pages_pending": 468,
   "events": [
     {
       "title": "The Hara",
@@ -936,6 +936,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Mesmo \u00c0 Tuga Presents Boy Teddy Live Noite Portuguesa",
+      "venue": "The Loft",
+      "time": "2027-02-06T22:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/mesmo-%c3%80-tuga-presents-boy-teddy-live-noite-portuguesa/301265101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "In2It 001: Harold Heath & Resident DJ's",
       "venue": "Suburbia",
       "time": "2027-02-06T22:30:00Z",
@@ -1458,6 +1465,13 @@
       "venue": "The 1865",
       "time": "2027-03-07T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/the-pineapple-thief/294567101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Steve 'n' Seagulls",
+      "venue": "The Brook",
+      "time": "2027-03-08T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/steve-n-seagulls/283235101/",
       "source": "visit_southampton"
     }
   ]

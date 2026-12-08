@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T19:44:10+00:00",
+  "fetched_at": "2026-12-08T18:36:21+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -8,15 +8,7 @@
       "name": "BBC One",
       "type": "tv",
       "confidence": "high",
-      "new_series": [
-        {
-          "title": "The Marvellous Miniature Workshop",
-          "series_number": 2,
-          "start_time": "2026-12-07T15:45:00Z",
-          "synopsis": "Sara Cox and miniaturist Hannah recreate a children's home for Rosie, recalling precious memories of the kind house matron and arranging a first meeting with her daughters.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0033hmz"
-        }
-      ]
+      "new_series": []
     },
     {
       "id": "bbc_two",
@@ -66,6 +58,27 @@
           "start_time": "2026-12-13T15:00:00Z",
           "synopsis": "The Archers\u2019 leading ladies, Lilian and Lynda, cross swords as arch-rivals Mapp and Lucia, in this sparkling new dramatisation of E.F. Benson\u2019s iconic 1930s comic novel.",
           "url": null
+        },
+        {
+          "title": "The History Podcast",
+          "series_number": null,
+          "start_time": "2026-12-14T11:45:00Z",
+          "synopsis": "While Augusto Pinochet is in London, recovering from surgery, a lawyer races to seize an unlikely opportunity to catch the Chilean dictator and, perhaps, bring him to justice.",
+          "url": "https://www.bbc.co.uk/sounds/play/p0mkc7ct"
+        },
+        {
+          "title": "White Jasmine by Elaine Chiew",
+          "series_number": null,
+          "start_time": "2026-12-14T22:45:00Z",
+          "synopsis": "When Celeste visits her grandparents for Sunday lunch, she learns something new about Fergus\u2019s past.",
+          "url": null
+        },
+        {
+          "title": "Limelight",
+          "series_number": null,
+          "start_time": "2026-12-14T23:00:00Z",
+          "synopsis": "Climate events have set mass human migration in motion. The government's response is radical. Nat, a lawyer, must deal with the fallout. By Anita Sullivan",
+          "url": "https://www.bbc.co.uk/sounds/play/p0hkrvk2"
         }
       ]
     },

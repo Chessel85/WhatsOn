@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T19:04:10+00:00",
+  "fetched_at": "2026-12-08T18:08:16+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -15,6 +15,10 @@
         "remaining": 27
       },
       "cups": [
+        {
+          "competition": "FA Cup",
+          "status": "in_progress"
+        },
         {
           "competition": "EFL Cup",
           "status": "knocked_out"
@@ -62,6 +66,13 @@
           "home_away": "home",
           "venue": "St. Mary's Stadium",
           "competition": "Championship"
+        },
+        {
+          "date": "2027-01-09T15:00Z",
+          "opponent": "Millwall",
+          "home_away": "home",
+          "venue": "St. Mary's Stadium",
+          "competition": "FA Cup"
         },
         {
           "date": "2027-01-16T15:00Z",
@@ -436,6 +447,10 @@
       },
       "cups": [
         {
+          "competition": "FA Cup",
+          "status": "in_progress"
+        },
+        {
           "competition": "EFL Cup",
           "status": "in_progress"
         }
@@ -489,6 +504,13 @@
           "home_away": "away",
           "venue": "American Express Stadium",
           "competition": "Premier League"
+        },
+        {
+          "date": "2027-01-09T15:00Z",
+          "opponent": "Ipswich Town",
+          "home_away": "away",
+          "venue": "Portman Road",
+          "competition": "FA Cup"
         },
         {
           "date": "2027-01-17T14:00Z",

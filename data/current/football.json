@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T18:08:16+00:00",
+  "fetched_at": "2026-12-09T20:41:59+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -12,7 +12,7 @@
         "position": 7,
         "points": 31,
         "played": 19,
-        "remaining": 27
+        "remaining": 26
       },
       "cups": [
         {
@@ -25,13 +25,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-09T20:00Z",
-          "opponent": "Burnley",
-          "home_away": "home",
-          "venue": "St. Mary's Stadium",
-          "competition": "Championship"
-        },
         {
           "date": "2026-12-12T15:00Z",
           "opponent": "Cardiff City",
@@ -807,10 +800,10 @@
       "name": "Eastleigh FC",
       "league": {
         "competition": "National League",
-        "position": 17,
-        "points": 25,
-        "played": 21,
-        "remaining": 25
+        "position": 13,
+        "points": 28,
+        "played": 22,
+        "remaining": 24
       },
       "cups": [
         {
@@ -819,13 +812,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-08T19:45Z",
-          "opponent": "AFC Hornchurch",
-          "home_away": "home",
-          "venue": "Silverlake Stadium",
-          "competition": "National League"
-        },
         {
           "date": "2026-12-19T12:30Z",
           "opponent": "Woking",
@@ -1215,6 +1201,16 @@
           "goals_for": 1,
           "goals_against": 2,
           "outcome": "L"
+        },
+        {
+          "date": "2026-12-08T19:45Z",
+          "opponent": "AFC Hornchurch",
+          "home_away": "home",
+          "venue": "Silverlake Stadium",
+          "competition": "National League",
+          "goals_for": 1,
+          "goals_against": 0,
+          "outcome": "W"
         }
       ]
     }

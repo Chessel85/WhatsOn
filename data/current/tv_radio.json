@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T18:36:21+00:00",
+  "fetched_at": "2026-12-09T21:09:32+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -46,25 +46,11 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "Artworks",
-          "series_number": null,
-          "start_time": "2026-12-08T21:00:00Z",
-          "synopsis": "Theatre critic Arifa Akbar explores whether the art of criticism is in crisis.  What does this mean for criticism and for culture at large?",
-          "url": "https://www.bbc.co.uk/sounds/play/p0lwc2kp"
-        },
-        {
           "title": "The Archers Omnibus",
           "series_number": null,
           "start_time": "2026-12-13T15:00:00Z",
           "synopsis": "The Archers\u2019 leading ladies, Lilian and Lynda, cross swords as arch-rivals Mapp and Lucia, in this sparkling new dramatisation of E.F. Benson\u2019s iconic 1930s comic novel.",
           "url": null
-        },
-        {
-          "title": "The History Podcast",
-          "series_number": null,
-          "start_time": "2026-12-14T11:45:00Z",
-          "synopsis": "While Augusto Pinochet is in London, recovering from surgery, a lawyer races to seize an unlikely opportunity to catch the Chilean dictator and, perhaps, bring him to justice.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0mkc7ct"
         },
         {
           "title": "White Jasmine by Elaine Chiew",
@@ -79,6 +65,13 @@
           "start_time": "2026-12-14T23:00:00Z",
           "synopsis": "Climate events have set mass human migration in motion. The government's response is radical. Nat, a lawyer, must deal with the fallout. By Anita Sullivan",
           "url": "https://www.bbc.co.uk/sounds/play/p0hkrvk2"
+        },
+        {
+          "title": "The History Podcast",
+          "series_number": null,
+          "start_time": "2026-12-15T00:30:00Z",
+          "synopsis": "While Augusto Pinochet is in London, recovering from surgery, a lawyer races to seize an unlikely opportunity to catch the Chilean dictator and, perhaps, bring him to justice.",
+          "url": "https://www.bbc.co.uk/sounds/play/p0mkc7ct"
         }
       ]
     },
@@ -95,13 +88,6 @@
       "type": "tv",
       "confidence": "low",
       "new_series": [
-        {
-          "title": "Accidental Tourist",
-          "series_number": 2,
-          "start_time": "2026-12-08T21:00:00Z",
-          "synopsis": "In the first challenge, the Catchphrase and Deal or No Deal host confronts his deep-rooted fear of animals in Bali, where wildlife, nature and the great outdoors are impossible to escape. The duo have curated a list designed to help Stephen face his fears, from extraordinary wildlife encounters on land and sea, to a nerve-shredding abseil through a waterfall, topped off with a night surrounded by the terrifying sounds of the rainforest.",
-          "url": "https://www.tvmaze.com/episodes/3824339/accidental-tourist-2x01-bali"
-        },
         {
           "title": "Capital Jingle Bell Ball",
           "series_number": 2026,

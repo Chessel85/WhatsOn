@@ -1,23 +1,9 @@
 {
-  "fetched_at": "2026-12-08T19:19:34+00:00",
+  "fetched_at": "2026-12-09T21:54:35+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 468,
+  "pages_pending": 470,
   "events": [
-    {
-      "title": "The Hara",
-      "venue": "The Joiners",
-      "time": "2026-12-08T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-hara/287544101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "The Mike Keneally Report & Dave Cureton",
-      "venue": "The 1865",
-      "time": "2026-12-08T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/the-mike-keneally-report-%26-dave-cureton/283357101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Mostly Autumn",
       "venue": "The 1865",
@@ -796,6 +782,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Absolutely Anytime",
+      "venue": "The Joiners",
+      "time": "2027-01-31T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/absolutely-anytime/301324101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Freebird - A Tribute to Eva Cassidy",
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-01-31T19:30:00Z",
@@ -1170,7 +1163,7 @@
       "title": "Lazy Ghost",
       "venue": "Heartbreakers",
       "time": "2027-02-19T18:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/lazy-ghost/301154101/",
+      "url": "https://www.visitsouthampton.co.uk/event/lazy-ghost/301327101/",
       "source": "visit_southampton"
     },
     {
@@ -1472,6 +1465,20 @@
       "venue": "The Brook",
       "time": "2027-03-08T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/steve-n-seagulls/283235101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Movements",
+      "venue": "Engine Rooms",
+      "time": "2027-03-09T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/movements/295699101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Ukulele Night Out with the Totton Ukulele Band",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-03-09T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/ukulele-night-out-with-the-totton-ukulele-band/272887101/",
       "source": "visit_southampton"
     }
   ]

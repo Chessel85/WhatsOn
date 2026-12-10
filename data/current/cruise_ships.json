@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T11:55:05+00:00",
+  "fetched_at": "2026-12-10T11:55:06+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
@@ -26,7 +26,7 @@
       "berth": "101",
       "arrival": {
         "date": "2026-12-10",
-        "time": "2026-12-10T06:00:00Z"
+        "time": "2026-12-10T06:04:00Z"
       },
       "departure": {
         "date": "2026-12-10",
@@ -378,6 +378,26 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:8506294",
         "cruisemapper_url": null,
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BALMORAL%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "MSC PREZIOSA",
+      "berth": "102",
+      "arrival": {
+        "date": "2026-12-24",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-24",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
       }
     }
   ]

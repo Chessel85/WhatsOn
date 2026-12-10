@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T20:41:59+00:00",
+  "fetched_at": "2026-12-10T22:27:48+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -10,8 +10,8 @@
       "league": {
         "competition": "Championship",
         "position": 7,
-        "points": 31,
-        "played": 19,
+        "points": 32,
+        "played": 20,
         "remaining": 26
       },
       "cups": [
@@ -425,6 +425,16 @@
           "goals_for": 1,
           "goals_against": 4,
           "outcome": "L"
+        },
+        {
+          "date": "2026-12-09T20:00Z",
+          "opponent": "Burnley",
+          "home_away": "home",
+          "venue": "St. Mary's Stadium",
+          "competition": "Championship",
+          "goals_for": 1,
+          "goals_against": 1,
+          "outcome": "D"
         }
       ]
     },

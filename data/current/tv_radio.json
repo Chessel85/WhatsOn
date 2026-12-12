@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T23:37:42+00:00",
+  "fetched_at": "2026-12-12T22:17:58+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -72,6 +72,13 @@
           "start_time": "2026-12-15T00:30:00Z",
           "synopsis": "While Augusto Pinochet is in London, recovering from surgery, a lawyer races to seize an unlikely opportunity to catch the Chilean dictator and, perhaps, bring him to justice.",
           "url": "https://www.bbc.co.uk/sounds/play/p0mkc7ct"
+        },
+        {
+          "title": "Dead Ringers",
+          "series_number": null,
+          "start_time": "2026-12-18T18:30:00Z",
+          "synopsis": "Dead Ringers is back, skewering the week\u2019s biggest stories with a fresh round of razor-sharp satire and pitch-perfect impressions.",
+          "url": null
         }
       ]
     },

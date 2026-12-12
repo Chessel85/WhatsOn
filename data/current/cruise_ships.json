@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T11:55:05+00:00",
+  "fetched_at": "2026-12-12T11:55:06+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
@@ -22,47 +22,11 @@
       }
     },
     {
-      "ship_name": "AURORA",
-      "berth": "106",
-      "arrival": {
-        "date": "2026-12-11",
-        "time": "2026-12-11T06:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-11",
-        "time": "2026-12-11T16:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9169524",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Aurora-648",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AURORA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "MSC PREZIOSA",
-      "berth": "102",
-      "arrival": {
-        "date": "2026-12-11",
-        "time": "2026-12-11T06:33:00Z"
-      },
-      "departure": {
-        "date": "2026-12-11",
-        "time": "2026-12-11T20:00:00Z"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
-      }
-    },
-    {
       "ship_name": "QUEEN MARY 2",
       "berth": "38/9",
       "arrival": {
         "date": "2026-12-12",
-        "time": "2026-12-12T06:15:00Z"
+        "time": "2026-12-12T06:18:00Z"
       },
       "departure": {
         "date": "2026-12-12",
@@ -204,6 +168,24 @@
       }
     },
     {
+      "ship_name": "MEIN SCHIFF FLOW",
+      "berth": "46",
+      "arrival": {
+        "date": "2026-12-18",
+        "time": "2026-12-18T06:30:00Z"
+      },
+      "departure": {
+        "date": "2026-12-18",
+        "time": "2026-12-18T20:00:00Z"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9862669",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Mein-Schiff-Flow-1724",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MEIN%20SCHIFF%20FLOW%20cruise%20ship"
+      }
+    },
+    {
       "ship_name": "BOREALIS",
       "berth": "101",
       "arrival": {
@@ -220,26 +202,6 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9122552",
         "cruisemapper_url": null,
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BOREALIS%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "MEIN SCHIFF FLOW",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-18",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "departure": {
-        "date": "2026-12-18",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9862669",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Mein-Schiff-Flow-1724",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MEIN%20SCHIFF%20FLOW%20cruise%20ship"
       }
     },
     {

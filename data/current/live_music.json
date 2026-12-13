@@ -1,51 +1,9 @@
 {
-  "fetched_at": "2026-12-12T22:57:06+00:00",
+  "fetched_at": "2026-12-13T22:27:16+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 471,
+  "pages_pending": 473,
   "events": [
-    {
-      "title": "So3 Collective Christmas Party",
-      "venue": "Suburbia",
-      "time": "2026-12-12T07:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/so3-collective-christmas-party/298113101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Tempo X Riddle: Jamie Fielding",
-      "venue": "Sobar",
-      "time": "2026-12-12T14:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/tempo-x-riddle%3a-jamie-fielding/299788101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "SPC & SU Phil: Coronation and Celebration",
-      "venue": "O2 Guildhall Southampton",
-      "time": "2026-12-12T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/spc-%26-su-phil%3a-coronation-and-celebration/294855101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Arctic Numpties",
-      "venue": "Engine Rooms",
-      "time": "2026-12-12T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/arctic-numpties/281175101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Sevendust - All that remains",
-      "venue": "The 1865",
-      "time": "2026-12-12T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/sevendust-all-that-remains/283417101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "T-Rextasy",
-      "venue": "The Brook",
-      "time": "2026-12-12T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/t-rextasy/261933101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Love Distraction: A Tribute To The Human League",
       "venue": "The 1865",
@@ -537,13 +495,6 @@
       "source": "visit_southampton"
     },
     {
-      "title": "Hi-On Maiden",
-      "venue": "The Brook",
-      "time": "2027-01-23T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/hi-on-maiden/295778101/",
-      "source": "visit_southampton"
-    },
-    {
       "title": "Kings of Lyon and The UK Strokes",
       "venue": "The 1865",
       "time": "2027-01-23T19:00:00Z",
@@ -555,6 +506,13 @@
       "venue": "The 1865",
       "time": "2027-01-23T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/kings-of-lyon-tribute-band/260603101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Hi-On Maiden",
+      "venue": "The Brook",
+      "time": "2027-01-23T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/hi-on-maiden/295778101/",
       "source": "visit_southampton"
     },
     {
@@ -691,9 +649,16 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Heavy Jams: Pop Punk Anthems",
+      "venue": "Suburbia",
+      "time": "2027-01-31T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/heavy-jams%3a-pop-punk-anthems/301644101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Martyn Joseph",
       "venue": "The Brook",
-      "time": "2027-01-31T18:30:00Z",
+      "time": "2027-01-31T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/martyn-joseph/260202101/",
       "source": "visit_southampton"
     },
@@ -922,6 +887,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Iwrong Maiden Live at Suburbia",
+      "venue": "Suburbia",
+      "time": "2027-02-12T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-suburbia/301645101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Anti-Nowhere League",
       "venue": "The 1865",
       "time": "2027-02-12T19:00:00Z",
@@ -933,13 +905,6 @@
       "venue": "The Joiners",
       "time": "2027-02-12T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/do-nothing/295017101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Iwrong Maiden Live at Suburbia, Southampton",
-      "venue": "Suburbia",
-      "time": "2027-02-12T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-suburbia-southampton/301606101/",
       "source": "visit_southampton"
     },
     {
@@ -1514,6 +1479,34 @@
       "venue": "Papillon",
       "time": "2027-03-12T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/utah-saints/293583101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "March of the Mods",
+      "venue": "The 1865",
+      "time": "2027-03-13T12:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/march-of-the-mods/262604101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Funke and the Two Tone Baby",
+      "venue": "Papillon",
+      "time": "2027-03-13T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/funke-and-the-two-tone-baby/295907101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Rob Lamberti Presents Perfectly George",
+      "venue": "O2 Guildhall Southampton",
+      "time": "2027-03-13T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/rob-lamberti-presents-perfectly-george/297628101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Roxy Magic",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-03-13T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/roxy-magic/272789101/",
       "source": "visit_southampton"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T22:17:58+00:00",
+  "fetched_at": "2026-12-13T21:45:15+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -50,7 +50,7 @@
           "series_number": null,
           "start_time": "2026-12-13T15:00:00Z",
           "synopsis": "The Archers\u2019 leading ladies, Lilian and Lynda, cross swords as arch-rivals Mapp and Lucia, in this sparkling new dramatisation of E.F. Benson\u2019s iconic 1930s comic novel.",
-          "url": null
+          "url": "https://www.bbc.co.uk/sounds/play/m0035j99"
         },
         {
           "title": "White Jasmine by Elaine Chiew",
@@ -76,7 +76,7 @@
         {
           "title": "Dead Ringers",
           "series_number": null,
-          "start_time": "2026-12-18T18:30:00Z",
+          "start_time": "2026-12-19T12:30:00Z",
           "synopsis": "Dead Ringers is back, skewering the week\u2019s biggest stories with a fresh round of razor-sharp satire and pitch-perfect impressions.",
           "url": null
         }
@@ -94,15 +94,7 @@
       "name": "ITV1",
       "type": "tv",
       "confidence": "low",
-      "new_series": [
-        {
-          "title": "Capital Jingle Bell Ball",
-          "series_number": 2026,
-          "start_time": "2026-12-12T16:30:00Z",
-          "synopsis": "Jordan North, Sian Welby and Chris Stark present highlights of the Christmas party at London's O2, where acts scheduled to appear included Lewis Capaldi, Teddy Swims, John Legend, Jason Derulo, Becky Hill, Freya Skye, Tom Grennan, Tinie Tempah and many more.",
-          "url": "https://www.tvmaze.com/episodes/3843125/capital-jingle-bell-ball-2026-12-12-2026"
-        }
-      ]
+      "new_series": []
     }
   ]
 }

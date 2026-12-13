@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T21:58:52+00:00",
+  "fetched_at": "2026-12-13T21:21:15+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -446,10 +446,10 @@
       "name": "AFC Bournemouth",
       "league": {
         "competition": "Premier League",
-        "position": 8,
+        "position": 10,
         "points": 22,
-        "played": 14,
-        "remaining": 24
+        "played": 15,
+        "remaining": 23
       },
       "cups": [
         {
@@ -462,13 +462,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-13T14:00Z",
-          "opponent": "Arsenal",
-          "home_away": "away",
-          "venue": "Emirates Stadium",
-          "competition": "Premier League"
-        },
         {
           "date": "2026-12-16T20:00Z",
           "opponent": "Liverpool",
@@ -804,6 +797,16 @@
           "competition": "Premier League",
           "goals_for": 0,
           "goals_against": 2,
+          "outcome": "L"
+        },
+        {
+          "date": "2026-12-13T14:00Z",
+          "opponent": "Arsenal",
+          "home_away": "away",
+          "venue": "Emirates Stadium",
+          "competition": "Premier League",
+          "goals_for": 1,
+          "goals_against": 4,
           "outcome": "L"
         }
       ]

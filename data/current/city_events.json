@@ -1,125 +1,76 @@
 {
-  "fetched_at": "2026-12-13T20:35:38+00:00",
+  "fetched_at": "2026-12-14T23:52:29+00:00",
   "source": "hellosouthampton.co.uk, University of Southampton and Visit Southampton",
   "location": "Southampton, UK",
   "events": [
     {
-      "title": "WILD: The Drone Light Show 2026",
-      "venue": "Utilita Bowl",
-      "time": "2026-12-13T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/wild-the-drone-light-show-2026/",
-      "source": "hellosouthampton"
-    },
-    {
       "title": "Ice Skating Southampton: Westquay on Ice",
       "venue": "Westquay",
-      "time": "2026-12-13T09:00:00Z",
+      "time": "2026-12-14T09:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/ice-skating-southampton/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Santa\u2019s Tea Party Southampton 2026",
-      "venue": "John Lewis & Partners",
-      "time": "2026-12-13T09:30:00Z",
-      "url": "https://hellosouthampton.co.uk/events/santas-tea-party-southampton/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas Trail 2026: What\u2019s on the Tree!",
       "venue": "Itchen Valley Country Park",
-      "time": "2026-12-13T10:00:00Z",
+      "time": "2026-12-14T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-trail-2026-whats-on-the-tree/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas at Paultons 2026",
       "venue": "Paultons Park",
-      "time": "2026-12-13T10:00:00Z",
+      "time": "2026-12-14T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-at-paultons/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas at Marwell Zoo 2026",
       "venue": "Marwell Zoo",
-      "time": "2026-12-13T10:00:00Z",
+      "time": "2026-12-14T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-at-marwell-zoo/",
       "source": "hellosouthampton"
     },
     {
       "title": "Winchester Cathedral Christmas Market",
       "venue": "Winchester Cathedral Close",
-      "time": "2026-12-13T10:00:00Z",
+      "time": "2026-12-14T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/winchester-cathedral-christmas-market/",
       "source": "hellosouthampton"
     },
     {
       "title": "Southampton Snow Windows Trail 2026",
       "venue": "Southampton City Centre",
-      "time": "2026-12-13T10:00:00Z",
+      "time": "2026-12-14T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/southampton-snow-windows-trail/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Romsey Makers Christmas Market 2026",
-      "venue": "Romsey Town Centre",
-      "time": "2026-12-13T10:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/romsey-makers-christmas-market/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas Canoe Paddle 2026",
       "venue": "Beaulieu River",
-      "time": "2026-12-13T10:30:00Z",
+      "time": "2026-12-14T10:30:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-canoe-paddle-2026/",
       "source": "hellosouthampton"
     },
     {
       "title": "Southampton Christmas Market 2026",
       "venue": "The Bargate and Guildhall",
-      "time": "2026-12-13T11:00:00Z",
+      "time": "2026-12-14T11:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/southampton-christmas-market/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Popkids Southampton Christmas Wonderland 2026",
-      "venue": "The 1865",
-      "time": "2026-12-13T12:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/popkids-southampton-christmas-wonderland/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Botley Carols In The Square 2026",
-      "venue": "Botley Square",
-      "time": "2026-12-13T14:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/botley-carols-in-the-square-2026/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Achoiring Voices Christmas Concert 2026",
-      "venue": "Visitor Pavilion Courtyard",
-      "time": "2026-12-13T14:30:00Z",
-      "url": "https://hellosouthampton.co.uk/events/achoiring-voices-christmas-concert-2026/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas Tree Trail 2026 at Lepe Country Park",
       "venue": "Lepe Country Park",
-      "time": "2026-12-13T15:00:00Z",
+      "time": "2026-12-14T15:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-tree-trail-2026-at-lepe-country-park/",
       "source": "hellosouthampton"
     },
     {
       "title": "Light Up Trails 2026",
       "venue": "Sir Harold Hillier Gardens",
-      "time": "2026-12-13T16:30:00Z",
+      "time": "2026-12-14T16:30:00Z",
       "url": "https://hellosouthampton.co.uk/events/light-up-trails-2026/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Southampton\u2019s Winter Makers Market 2026",
-      "venue": "God's House Tower",
-      "time": "2026-12-13T18:30:00Z",
-      "url": "https://hellosouthampton.co.uk/events/southamptons-winter-makers-market/",
       "source": "hellosouthampton"
     },
     {

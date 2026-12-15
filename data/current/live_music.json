@@ -1,51 +1,9 @@
 {
-  "fetched_at": "2026-12-13T22:27:16+00:00",
+  "fetched_at": "2026-12-15T02:50:43+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 473,
+  "pages_pending": 468,
   "events": [
-    {
-      "title": "Love Distraction: A Tribute To The Human League",
-      "venue": "The 1865",
-      "time": "2026-12-13T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/love-distraction%3a-a-tribute-to-the-human-league/293979101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "SoftCult",
-      "venue": "The Joiners",
-      "time": "2026-12-13T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/softcult/260485101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "GreenMatthews Gaudete!",
-      "venue": "Turner Sims Southampton",
-      "time": "2026-12-13T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/greenmatthews-gaudete!/299027101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Teddy Bear Concert",
-      "venue": "Central Hall",
-      "time": "2026-12-14T13:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/teddy-bear-concert/297552101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Kings Chamber Orchestra Concert 2026",
-      "venue": "Central Hall",
-      "time": "2026-12-14T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/kings-chamber-orchestra-concert-2026/297553101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Tom Gregory With the Dust & Mischief Band",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-14T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/tom-gregory-with-the-dust-%26-mischief-band/288802101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Open Mic Night @ the Platform Tavern ( )",
       "venue": "Platform Tavern",
@@ -905,6 +863,13 @@
       "venue": "The Joiners",
       "time": "2027-02-12T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/do-nothing/295017101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Iwrong Maiden live at The Face Bar, Reading",
+      "venue": "Suburbia",
+      "time": "2027-02-12T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-the-face-bar-reading/301660101/",
       "source": "visit_southampton"
     },
     {

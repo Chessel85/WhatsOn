@@ -1,36 +1,18 @@
 {
-  "fetched_at": "2026-12-14T11:55:05+00:00",
+  "fetched_at": "2026-12-15T11:55:06+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
     {
-      "ship_name": "AIDANOVA",
+      "ship_name": "AURORA",
       "berth": "46",
       "arrival": {
-        "date": "2026-12-14",
-        "time": "2026-12-14T06:18:00Z"
+        "date": "2026-12-15",
+        "time": "2026-12-15T22:15:00Z"
       },
       "departure": {
-        "date": "2026-12-14",
-        "time": "2026-12-14T20:30:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9781865",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAnova-1854",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDANOVA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "AURORA",
-      "berth": "106",
-      "arrival": {
-        "date": "2026-12-15",
-        "time": "2026-12-15T05:45:00Z"
-      },
-      "departure": {
-        "date": "2026-12-15",
-        "time": "2026-12-15T16:00:00Z"
+        "date": "2026-12-16",
+        "time": "2026-12-16T17:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
@@ -58,8 +40,26 @@
       }
     },
     {
+      "ship_name": "BALMORAL",
+      "berth": "101",
+      "arrival": {
+        "date": "2026-12-16",
+        "time": "2026-12-16T06:00:00Z"
+      },
+      "departure": {
+        "date": "2026-12-16",
+        "time": "2026-12-16T17:00:00Z"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:8506294",
+        "cruisemapper_url": null,
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BALMORAL%20cruise%20ship"
+      }
+    },
+    {
       "ship_name": "AIDAPRIMA",
-      "berth": "46",
+      "berth": "102",
       "arrival": {
         "date": "2026-12-16",
         "time": "2026-12-16T06:45:00Z"
@@ -73,26 +73,6 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9636955",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAprima-747",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDAPRIMA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "BALMORAL",
-      "berth": "101",
-      "arrival": {
-        "date": "2026-12-16",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "departure": {
-        "date": "2026-12-16",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:8506294",
-        "cruisemapper_url": null,
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BALMORAL%20cruise%20ship"
       }
     },
     {
@@ -155,13 +135,11 @@
       "berth": "46",
       "arrival": {
         "date": "2026-12-19",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-19T05:30:00Z"
       },
       "departure": {
         "date": "2026-12-19",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-19T17:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
@@ -308,6 +286,26 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9320556",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20VICTORIA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "AURORA",
+      "berth": "106",
+      "arrival": {
+        "date": "2026-12-29",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "departure": {
+        "date": "2026-12-29",
+        "time": null,
+        "time_label": "TBA"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9169524",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Aurora-648",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AURORA%20cruise%20ship"
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T21:45:15+00:00",
+  "fetched_at": "2026-12-15T01:55:45+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -8,7 +8,15 @@
       "name": "BBC One",
       "type": "tv",
       "confidence": "high",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "Celebrity Escape to the Country",
+          "series_number": 4,
+          "start_time": "2026-12-21T18:30:00Z",
+          "synopsis": "The forecast looks bright for recently retired BBC weather presenter Carol Kirkwood as she enlists the help of Nicki Chapman to find her a forever home in rural south Devon.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zws"
+        }
+      ]
     },
     {
       "id": "bbc_two",
@@ -29,15 +37,7 @@
       "name": "BBC Four",
       "type": "tv",
       "confidence": "high",
-      "new_series": [
-        {
-          "title": "The Read",
-          "series_number": 5,
-          "start_time": "2026-12-13T20:00:00Z",
-          "synopsis": "Louisa May Alcott\u2019s heartwarming tale of sisterhood and Christmas cheer read by Helen Baxendale. Family traditions and dreams intertwine as the March sisters grow and find love.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035mml"
-        }
-      ]
+      "new_series": []
     },
     {
       "id": "radio_4",
@@ -45,27 +45,6 @@
       "type": "radio",
       "confidence": "medium",
       "new_series": [
-        {
-          "title": "The Archers Omnibus",
-          "series_number": null,
-          "start_time": "2026-12-13T15:00:00Z",
-          "synopsis": "The Archers\u2019 leading ladies, Lilian and Lynda, cross swords as arch-rivals Mapp and Lucia, in this sparkling new dramatisation of E.F. Benson\u2019s iconic 1930s comic novel.",
-          "url": "https://www.bbc.co.uk/sounds/play/m0035j99"
-        },
-        {
-          "title": "White Jasmine by Elaine Chiew",
-          "series_number": null,
-          "start_time": "2026-12-14T22:45:00Z",
-          "synopsis": "When Celeste visits her grandparents for Sunday lunch, she learns something new about Fergus\u2019s past.",
-          "url": null
-        },
-        {
-          "title": "Limelight",
-          "series_number": null,
-          "start_time": "2026-12-14T23:00:00Z",
-          "synopsis": "Climate events have set mass human migration in motion. The government's response is radical. Nat, a lawyer, must deal with the fallout. By Anita Sullivan",
-          "url": "https://www.bbc.co.uk/sounds/play/p0hkrvk2"
-        },
         {
           "title": "The History Podcast",
           "series_number": null,
@@ -78,6 +57,13 @@
           "series_number": null,
           "start_time": "2026-12-19T12:30:00Z",
           "synopsis": "Dead Ringers is back, skewering the week\u2019s biggest stories with a fresh round of razor-sharp satire and pitch-perfect impressions.",
+          "url": null
+        },
+        {
+          "title": "Silas Marner by George Eliot",
+          "series_number": null,
+          "start_time": "2026-12-21T22:45:00Z",
+          "synopsis": "Silas Marner lives alone in Raveloe, shunned by the villagers. Once betrayed by those he trusted, he now finds comfort only in weaving and his growing hoard of gold.",
           "url": null
         }
       ]
@@ -94,7 +80,15 @@
       "name": "ITV1",
       "type": "tv",
       "confidence": "low",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "The Royal Variety Performance",
+          "series_number": 2026,
+          "start_time": "2026-12-20T18:30:00Z",
+          "synopsis": "Comedian Jason Manford hosts from the Royal Albert Hall in the presence of King Charles and Queen Camilla, featuring a number from forthcoming West End musical The Greatest Showman. Plus, music from James Blunt, opera star Andrea Bocelli and Britain's Got Talent winners the Hawkstone Farmers Choir, as well a performance from Idina Menzel and Stephen Schwartz celebrating 20 years of Wicked. There are also appearances by Vanessa Williams, the cast of Billy Elliot, Jack Savoretti, Steps, Mulaa Joans, Sam Ryder and the cast of Jesus Christ Superstar, as well as comedy from Phil Wang and Milton Jones.",
+          "url": "https://www.tvmaze.com/episodes/3861842/the-royal-variety-performance-2026-12-20-the-royal-variety-performance-2026"
+        }
+      ]
     }
   ]
 }

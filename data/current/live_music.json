@@ -1,23 +1,9 @@
 {
-  "fetched_at": "2026-12-15T02:50:43+00:00",
+  "fetched_at": "2026-12-16T02:56:14+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 468,
+  "pages_pending": 457,
   "events": [
-    {
-      "title": "Open Mic Night @ the Platform Tavern ( )",
-      "venue": "Platform Tavern",
-      "time": "2026-12-15T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/open-mic-night-%40-the-platform-tavern-(-)/298192101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Five Star Swing at Christmas",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-15T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/five-star-swing-at-christmas/272821101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "The Cureheads & Siouxsie and the Budgees",
       "venue": "The 1865",
@@ -845,10 +831,10 @@
       "source": "visit_southampton"
     },
     {
-      "title": "Iwrong Maiden Live at Suburbia",
+      "title": "Iwrong Maiden",
       "venue": "Suburbia",
       "time": "2027-02-12T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-suburbia/301645101/",
+      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-the-face-bar-reading/301660101/",
       "source": "visit_southampton"
     },
     {
@@ -863,13 +849,6 @@
       "venue": "The Joiners",
       "time": "2027-02-12T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/do-nothing/295017101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Iwrong Maiden live at The Face Bar, Reading",
-      "venue": "Suburbia",
-      "time": "2027-02-12T19:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-the-face-bar-reading/301660101/",
       "source": "visit_southampton"
     },
     {
@@ -1010,13 +989,6 @@
       "venue": "Engine Rooms",
       "time": "2027-02-19T18:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/green-haze-%26-nirvanah/295780101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Hammerdown Presents: Exist Immortal",
-      "venue": "Suburbia",
-      "time": "2027-02-19T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/hammerdown-presents%3a-exist-immortal/301605101/",
       "source": "visit_southampton"
     },
     {
@@ -1328,7 +1300,7 @@
       "source": "visit_southampton"
     },
     {
-      "title": "Kitty Hall + Support Enginerooms, Southampton",
+      "title": "Kitty Hall",
       "venue": "Engine Rooms",
       "time": "2027-03-06T23:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/kitty-hall-%2b-support-enginerooms-southampton/301596101/",
@@ -1472,6 +1444,20 @@
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-03-13T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/roxy-magic/272789101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Alcest",
+      "venue": "The Brook",
+      "time": "2027-03-16T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/alcest/295777101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Brooke Combe",
+      "venue": "The 1865",
+      "time": "2027-03-16T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/brooke-combe/297631101/",
       "source": "visit_southampton"
     }
   ]

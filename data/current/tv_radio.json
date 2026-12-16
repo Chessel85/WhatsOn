@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T01:55:45+00:00",
+  "fetched_at": "2026-12-16T02:24:19+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -15,6 +15,13 @@
           "start_time": "2026-12-21T18:30:00Z",
           "synopsis": "The forecast looks bright for recently retired BBC weather presenter Carol Kirkwood as she enlists the help of Nicki Chapman to find her a forever home in rural south Devon.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035zws"
+        },
+        {
+          "title": "The Secret Diary of Adrian Mole Aged 13\u00be",
+          "series_number": 1,
+          "start_time": "2026-12-22T20:00:00Z",
+          "synopsis": "Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year\u2019s Eve party leads to trouble in his parents\u2019 marriage.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m002zm78"
         }
       ]
     },
@@ -46,13 +53,6 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "The History Podcast",
-          "series_number": null,
-          "start_time": "2026-12-15T00:30:00Z",
-          "synopsis": "While Augusto Pinochet is in London, recovering from surgery, a lawyer races to seize an unlikely opportunity to catch the Chilean dictator and, perhaps, bring him to justice.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0mkc7ct"
-        },
-        {
           "title": "Dead Ringers",
           "series_number": null,
           "start_time": "2026-12-19T12:30:00Z",
@@ -64,6 +64,13 @@
           "series_number": null,
           "start_time": "2026-12-21T22:45:00Z",
           "synopsis": "Silas Marner lives alone in Raveloe, shunned by the villagers. Once betrayed by those he trusted, he now finds comfort only in weaving and his growing hoard of gold.",
+          "url": null
+        },
+        {
+          "title": "A 9/11 Story Omnibus",
+          "series_number": null,
+          "start_time": "2026-12-22T21:00:00Z",
+          "synopsis": "Twenty-five years on from the deadliest terror attack in history, Jane McMullen asks why thousands of grieving families are still fighting for answers.",
           "url": null
         }
       ]

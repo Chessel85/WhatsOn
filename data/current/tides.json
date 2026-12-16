@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T00:55:11+00:00",
+  "fetched_at": "2026-12-16T15:47:43+00:00",
   "source": "https://easytide.admiralty.co.uk/",
   "location": "Southampton",
   "events": [
@@ -141,7 +141,7 @@
   ],
   "tidal_cycle": {
     "type": "neap",
-    "direction": "until",
-    "days": 1
+    "direction": "today",
+    "days": 0
   }
 }

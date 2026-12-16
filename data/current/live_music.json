@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-16T02:56:14+00:00",
+  "fetched_at": "2026-12-16T17:50:52+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 457,
+  "pages_pending": 470,
   "events": [
     {
       "title": "The Cureheads & Siouxsie and the Budgees",
@@ -834,7 +834,7 @@
       "title": "Iwrong Maiden",
       "venue": "Suburbia",
       "time": "2027-02-12T18:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden-live-at-the-face-bar-reading/301660101/",
+      "url": "https://www.visitsouthampton.co.uk/event/iwrong-maiden/301660101/",
       "source": "visit_southampton"
     },
     {
@@ -989,6 +989,13 @@
       "venue": "Engine Rooms",
       "time": "2027-02-19T18:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/green-haze-%26-nirvanah/295780101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Exist Immortal",
+      "venue": "Suburbia",
+      "time": "2027-02-19T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/exist-immortal/301789101/",
       "source": "visit_southampton"
     },
     {
@@ -1153,6 +1160,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Critical Elements @ the Loft, Southampton",
+      "venue": "The Social",
+      "time": "2027-02-27T20:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/critical-elements-%40-the-loft-southampton/301787101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "The Pretend Beatles",
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-02-28T17:00:00Z",
@@ -1303,7 +1317,7 @@
       "title": "Kitty Hall",
       "venue": "Engine Rooms",
       "time": "2027-03-06T23:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/kitty-hall-%2b-support-enginerooms-southampton/301596101/",
+      "url": "https://www.visitsouthampton.co.uk/event/kitty-hall/301596101/",
       "source": "visit_southampton"
     },
     {

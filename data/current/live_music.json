@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-16T17:50:52+00:00",
+  "fetched_at": "2026-12-17T13:58:02+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 470,
+  "pages_pending": 459,
   "events": [
     {
       "title": "The Cureheads & Siouxsie and the Budgees",
@@ -1160,10 +1160,10 @@
       "source": "visit_southampton"
     },
     {
-      "title": "Critical Elements @ the Loft, Southampton",
+      "title": "Critical Elements",
       "venue": "The Social",
       "time": "2027-02-27T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/critical-elements-%40-the-loft-southampton/301787101/",
+      "url": "https://www.visitsouthampton.co.uk/event/critical-elements/301787101/",
       "source": "visit_southampton"
     },
     {
@@ -1433,6 +1433,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Limped Bizkit (tribute)",
+      "venue": "The Brook",
+      "time": "2027-03-12T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/limped-bizkit-(tribute)/301870101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "March of the Mods",
       "venue": "The 1865",
       "time": "2027-03-13T12:00:00Z",
@@ -1472,6 +1479,13 @@
       "venue": "The 1865",
       "time": "2027-03-16T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/brooke-combe/297631101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Lilacs",
+      "venue": "The 1865",
+      "time": "2027-03-17T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-lilacs/284842101/",
       "source": "visit_southampton"
     }
   ]

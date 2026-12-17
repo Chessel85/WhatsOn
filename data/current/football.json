@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:03:21+00:00",
+  "fetched_at": "2026-12-17T12:52:04+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -458,17 +458,10 @@
         },
         {
           "competition": "EFL Cup",
-          "status": "in_progress"
+          "status": "knocked_out"
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-16T20:00Z",
-          "opponent": "Liverpool",
-          "home_away": "away",
-          "venue": "Anfield",
-          "competition": "EFL Cup"
-        },
         {
           "date": "2026-12-19T15:00Z",
           "opponent": "Coventry City",
@@ -806,6 +799,16 @@
           "venue": "Emirates Stadium",
           "competition": "Premier League",
           "goals_for": 1,
+          "goals_against": 4,
+          "outcome": "L"
+        },
+        {
+          "date": "2026-12-16T20:00Z",
+          "opponent": "Liverpool",
+          "home_away": "away",
+          "venue": "Anfield",
+          "competition": "EFL Cup",
+          "goals_for": 2,
           "goals_against": 4,
           "outcome": "L"
         }

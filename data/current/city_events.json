@@ -1,90 +1,90 @@
 {
-  "fetched_at": "2026-12-16T16:28:35+00:00",
+  "fetched_at": "2026-12-17T12:03:28+00:00",
   "source": "hellosouthampton.co.uk, University of Southampton and Visit Southampton",
   "location": "Southampton, UK",
   "events": [
     {
+      "title": "Shirley Traditional Weekly Street Market",
+      "venue": "Shirley Precinct",
+      "time": "2026-12-17T08:00:00Z",
+      "url": "https://hellosouthampton.co.uk/events/shirley-traditional-weekly-street-market/",
+      "source": "hellosouthampton"
+    },
+    {
       "title": "Ice Skating Southampton: Westquay on Ice",
       "venue": "Westquay",
-      "time": "2026-12-16T09:00:00Z",
+      "time": "2026-12-17T09:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/ice-skating-southampton/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas Trail 2026: What\u2019s on the Tree!",
       "venue": "Itchen Valley Country Park",
-      "time": "2026-12-16T10:00:00Z",
+      "time": "2026-12-17T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-trail-2026-whats-on-the-tree/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas at Paultons 2026",
       "venue": "Paultons Park",
-      "time": "2026-12-16T10:00:00Z",
+      "time": "2026-12-17T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-at-paultons/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas at Marwell Zoo 2026",
       "venue": "Marwell Zoo",
-      "time": "2026-12-16T10:00:00Z",
+      "time": "2026-12-17T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-at-marwell-zoo/",
       "source": "hellosouthampton"
     },
     {
       "title": "Winchester Cathedral Christmas Market",
       "venue": "Winchester Cathedral Close",
-      "time": "2026-12-16T10:00:00Z",
+      "time": "2026-12-17T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/winchester-cathedral-christmas-market/",
       "source": "hellosouthampton"
     },
     {
       "title": "Southampton Snow Windows Trail 2026",
       "venue": "Southampton City Centre",
-      "time": "2026-12-16T10:00:00Z",
+      "time": "2026-12-17T10:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/southampton-snow-windows-trail/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas Canoe Paddle 2026",
       "venue": "Beaulieu River",
-      "time": "2026-12-16T10:30:00Z",
+      "time": "2026-12-17T10:30:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-canoe-paddle-2026/",
       "source": "hellosouthampton"
     },
     {
       "title": "Southampton Christmas Market 2026",
       "venue": "The Bargate and Guildhall",
-      "time": "2026-12-16T11:00:00Z",
+      "time": "2026-12-17T11:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/southampton-christmas-market/",
       "source": "hellosouthampton"
     },
     {
       "title": "Christmas Tree Trail 2026 at Lepe Country Park",
       "venue": "Lepe Country Park",
-      "time": "2026-12-16T15:00:00Z",
+      "time": "2026-12-17T15:00:00Z",
       "url": "https://hellosouthampton.co.uk/events/christmas-tree-trail-2026-at-lepe-country-park/",
       "source": "hellosouthampton"
     },
     {
       "title": "Light Up Trails 2026",
       "venue": "Sir Harold Hillier Gardens",
-      "time": "2026-12-16T16:30:00Z",
+      "time": "2026-12-17T16:30:00Z",
       "url": "https://hellosouthampton.co.uk/events/light-up-trails-2026/",
       "source": "hellosouthampton"
     },
     {
       "title": "The Gift by Luxmuralis 2026 at Winchester Cathedral",
       "venue": "Winchester Cathedral",
-      "time": "2026-12-16T18:30:00Z",
+      "time": "2026-12-17T18:30:00Z",
       "url": "https://hellosouthampton.co.uk/events/the-gift-by-luxmuralis-2026-at-winchester-cathedral/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Shirley Traditional Weekly Street Market",
-      "venue": "Shirley Precinct",
-      "time": "2026-12-17T08:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/shirley-traditional-weekly-street-market/",
       "source": "hellosouthampton"
     },
     {

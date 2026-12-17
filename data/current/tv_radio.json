@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:18:31+00:00",
+  "fetched_at": "2026-12-17T13:14:41+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -30,7 +30,15 @@
       "name": "BBC Two",
       "type": "tv",
       "confidence": "high",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "Live at the Apollo",
+          "series_number": 21,
+          "start_time": "2026-12-23T21:45:00Z",
+          "synopsis": "A special Christmas episode hosted by Strictly winner Chris McCausland, who introduces comedians Scott Bennett and Kyla Cobbler to the stage.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035z1s"
+        }
+      ]
     },
     {
       "id": "bbc_three",
@@ -72,6 +80,20 @@
           "start_time": "2026-12-22T21:00:00Z",
           "synopsis": "Twenty-five years on from the deadliest terror attack in history, Jane McMullen asks why thousands of grieving families are still fighting for answers.",
           "url": null
+        },
+        {
+          "title": "Intrigue",
+          "series_number": null,
+          "start_time": "2026-12-23T09:30:00Z",
+          "synopsis": "Myles Bonnar goes back to the night of the explosion; tracking down three sources, each with unique insight into how the police investigation unfolded.",
+          "url": "https://www.bbc.co.uk/sounds/play/p0nz3cz6"
+        },
+        {
+          "title": "Artworks",
+          "series_number": null,
+          "start_time": "2026-12-23T15:30:00Z",
+          "synopsis": "To mark 100 years of surrealism, Russell Tovey is exploring where this mind-bending art movement came from, where it travelled to, and how it has remained relevant.",
+          "url": "https://www.bbc.co.uk/sounds/play/m0023dqp"
         }
       ]
     },

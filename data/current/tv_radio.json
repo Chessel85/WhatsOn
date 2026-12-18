@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T13:14:41+00:00",
+  "fetched_at": "2026-12-18T12:53:11+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -116,6 +116,13 @@
           "start_time": "2026-12-20T18:30:00Z",
           "synopsis": "Comedian Jason Manford hosts from the Royal Albert Hall in the presence of King Charles and Queen Camilla, featuring a number from forthcoming West End musical The Greatest Showman. Plus, music from James Blunt, opera star Andrea Bocelli and Britain's Got Talent winners the Hawkstone Farmers Choir, as well a performance from Idina Menzel and Stephen Schwartz celebrating 20 years of Wicked. There are also appearances by Vanessa Williams, the cast of Billy Elliot, Jack Savoretti, Steps, Mulaa Joans, Sam Ryder and the cast of Jesus Christ Superstar, as well as comedy from Phil Wang and Milton Jones.",
           "url": "https://www.tvmaze.com/episodes/3861842/the-royal-variety-performance-2026-12-20-the-royal-variety-performance-2026"
+        },
+        {
+          "title": "Royal Carols: Together at Christmas",
+          "series_number": 2026,
+          "start_time": "2026-12-24T19:25:00Z",
+          "synopsis": "HRH The Princess of Wales welcomes guests to Westminster Abbey for a special Christmas carol service featuring musical performances, inspiring readings and poignant films.",
+          "url": "https://www.tvmaze.com/episodes/3816399/royal-carols-together-at-christmas-2026-12-24-2026"
         }
       ]
     }

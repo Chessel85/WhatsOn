@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T11:55:05+00:00",
+  "fetched_at": "2026-12-18T11:55:08+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
@@ -8,7 +8,7 @@
       "berth": "101",
       "arrival": {
         "date": "2026-12-18",
-        "time": "2026-12-18T05:30:00Z"
+        "time": "2026-12-18T05:27:00Z"
       },
       "departure": {
         "date": "2026-12-18",
@@ -26,7 +26,7 @@
       "berth": "102",
       "arrival": {
         "date": "2026-12-18",
-        "time": "2026-12-18T06:15:00Z"
+        "time": "2026-12-18T06:30:00Z"
       },
       "departure": {
         "date": "2026-12-18",
@@ -43,8 +43,8 @@
       "ship_name": "IONA",
       "berth": "46",
       "arrival": {
-        "date": "2026-12-19",
-        "time": "2026-12-19T05:30:00Z"
+        "date": "2026-12-18",
+        "time": "2026-12-18T23:00:00Z"
       },
       "departure": {
         "date": "2026-12-19",
@@ -76,33 +76,15 @@
       }
     },
     {
-      "ship_name": "VENTURA",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-21",
-        "time": "2026-12-21T06:15:00Z"
-      },
-      "departure": {
-        "date": "2026-12-21",
-        "time": "2026-12-21T16:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9333175",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Ventura-669",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=VENTURA%20cruise%20ship"
-      }
-    },
-    {
       "ship_name": "ARCADIA",
       "berth": "106",
       "arrival": {
-        "date": "2026-12-21",
-        "time": "2026-12-21T06:30:00Z"
+        "date": "2026-12-20",
+        "time": "2026-12-20T22:00:00Z"
       },
       "departure": {
         "date": "2026-12-21",
-        "time": "2026-12-21T16:00:00Z"
+        "time": "2026-12-21T18:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
@@ -112,17 +94,33 @@
       }
     },
     {
+      "ship_name": "VENTURA",
+      "berth": "46",
+      "arrival": {
+        "date": "2026-12-20",
+        "time": "2026-12-20T22:30:00Z"
+      },
+      "departure": {
+        "date": "2026-12-21",
+        "time": "2026-12-21T18:00:00Z"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9333175",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Ventura-669",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=VENTURA%20cruise%20ship"
+      }
+    },
+    {
       "ship_name": "BALMORAL",
       "berth": "101",
       "arrival": {
         "date": "2026-12-22",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-22T06:00:00Z"
       },
       "departure": {
         "date": "2026-12-22",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-22T17:00:00Z"
       },
       "agent": "DENHOLM PORT SERVICES LTD",
       "links": {
@@ -209,6 +207,26 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9169524",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/Aurora-648",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AURORA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "MSC PREZIOSA",
+      "berth": "102",
+      "arrival": {
+        "date": "2027-01-01",
+        "time": null,
+        "time_label": "AM"
+      },
+      "departure": {
+        "date": "2027-01-01",
+        "time": null,
+        "time_label": "PM"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
       }
     }
   ]

@@ -1,21 +1,8 @@
 {
-  "fetched_at": "2026-12-17T11:30:57+00:00",
+  "fetched_at": "2026-12-18T11:02:34+00:00",
   "source": "https://sunrisesunset.io/",
   "location": "Southampton, UK",
   "days": [
-    {
-      "date": "2026-12-17",
-      "sunrise": "2026-12-17T08:02:09+00:00",
-      "sunset": "2026-12-17T16:01:13+00:00",
-      "day_length": {
-        "hours": 7,
-        "minutes": 59
-      },
-      "moonrise": "2026-12-17T12:00:51+00:00",
-      "moonset": null,
-      "moon_phase": "First Quarter",
-      "moon_illumination_percent": 52.81
-    },
     {
       "date": "2026-12-18",
       "sunrise": "2026-12-18T08:02:51+00:00",
@@ -93,21 +80,34 @@
       "moonset": "2026-12-23T07:56:21+00:00",
       "moon_phase": "Full Moon",
       "moon_illumination_percent": 99.37
+    },
+    {
+      "date": "2026-12-24",
+      "sunrise": "2026-12-24T08:05:59+00:00",
+      "sunset": "2026-12-24T16:04:26+00:00",
+      "day_length": {
+        "hours": 7,
+        "minutes": 58
+      },
+      "moonrise": "2026-12-24T16:17:17+00:00",
+      "moonset": "2026-12-24T08:58:00+00:00",
+      "moon_phase": "Full Moon",
+      "moon_illumination_percent": 99.61
     }
   ],
   "moon_apsis": {
     "type": "perigee",
     "date": "2026-12-24T08:37:46Z",
-    "days_until": 7
+    "days_until": 6
   },
   "earth_apsis": {
     "type": "perihelion",
     "date": "2027-01-03T02:40:42Z",
-    "days_until": 17
+    "days_until": 16
   },
   "next_solstice_equinox": {
     "name": "Winter Solstice",
     "date": "2026-12-21T20:50:14Z",
-    "days_until": 4
+    "days_until": 3
   }
 }

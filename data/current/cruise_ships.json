@@ -1,54 +1,18 @@
 {
-  "fetched_at": "2026-12-18T11:55:08+00:00",
+  "fetched_at": "2026-12-19T11:55:05+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
-    {
-      "ship_name": "BOREALIS",
-      "berth": "101",
-      "arrival": {
-        "date": "2026-12-18",
-        "time": "2026-12-18T05:27:00Z"
-      },
-      "departure": {
-        "date": "2026-12-18",
-        "time": "2026-12-18T19:30:00Z"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9122552",
-        "cruisemapper_url": null,
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BOREALIS%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "MSC PREZIOSA",
-      "berth": "102",
-      "arrival": {
-        "date": "2026-12-18",
-        "time": "2026-12-18T06:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-18",
-        "time": "2026-12-18T20:00:00Z"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
-      }
-    },
     {
       "ship_name": "IONA",
       "berth": "46",
       "arrival": {
         "date": "2026-12-18",
-        "time": "2026-12-18T23:00:00Z"
+        "time": "2026-12-18T23:02:00Z"
       },
       "departure": {
-        "date": "2026-12-19",
-        "time": "2026-12-19T17:00:00Z"
+        "date": "2026-12-20",
+        "time": "2026-12-20T06:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {

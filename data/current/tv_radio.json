@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T12:53:11+00:00",
+  "fetched_at": "2026-12-19T12:18:36+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -17,11 +17,25 @@
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035zws"
         },
         {
-          "title": "The Secret Diary of Adrian Mole Aged 13\u00be",
+          "title": "The Secret Diary of Adrian Mole Aged 13 3/4",
           "series_number": 1,
           "start_time": "2026-12-22T20:00:00Z",
           "synopsis": "Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year\u2019s Eve party leads to trouble in his parents\u2019 marriage.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m002zm78"
+        },
+        {
+          "title": "The Weakest Link",
+          "series_number": 6,
+          "start_time": "2026-12-25T16:35:00Z",
+          "synopsis": "Leigh Francis, Gethin Jones, Ruth Langsford, Chris McCausland, Megan McKenna, Balvinder Sopal, Issra Wiheba and Jake Wood compete to be the strongest link and win up to \u00a350,000 for a chosen charity.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0033qgx"
+        },
+        {
+          "title": "Call the Midwife: Sisters in Arms",
+          "series_number": 1,
+          "start_time": "2026-12-25T20:10:00Z",
+          "synopsis": "On the eve of war, Nonnatus House welcomes two new midwives. Sister Monica Joan takes charge when the children of Poplar are evacuated.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m002zm8w"
         }
       ]
     },
@@ -60,13 +74,6 @@
       "type": "radio",
       "confidence": "medium",
       "new_series": [
-        {
-          "title": "Dead Ringers",
-          "series_number": null,
-          "start_time": "2026-12-19T12:30:00Z",
-          "synopsis": "Dead Ringers is back, skewering the week\u2019s biggest stories with a fresh round of razor-sharp satire and pitch-perfect impressions.",
-          "url": null
-        },
         {
           "title": "Silas Marner by George Eliot",
           "series_number": null,

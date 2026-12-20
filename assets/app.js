@@ -156,9 +156,9 @@ const FEEDS = {
           ${upcomingDays.map((d) => `
             <tr>
               <th scope="row">${formatDayHeading(d.date)}</th>
-              <td>${formatTime(d.sunrise)}</td>
-              <td>${formatTime(d.sunset)}</td>
-              <td>${formatHoursMinutes(d.day_length)}</td>
+              <td>${formatTimeWithSeconds(d.sunrise)}</td>
+              <td>${formatTimeWithSeconds(d.sunset)}</td>
+              <td>${formatDayLength(d)}</td>
               <td>${d.moonrise ? formatTime(d.moonrise) : '—'}</td>
               <td>${d.moonset ? formatTime(d.moonset) : '—'}</td>
               <td>${d.moon_phase}</td>
@@ -950,6 +950,22 @@ function formatHoursMinutes({ hours, minutes }) {
   if (hours > 0) parts.push(`${hours} ${hours === 1 ? 'hour' : 'hours'}`);
   if (minutes > 0 || hours === 0) parts.push(`${minutes} ${minutes === 1 ? 'minute' : 'minutes'}`);
   return parts.join(' ');
+}
+
+function formatTimeWithSeconds(isoLike) {
+  const d = new Date(isoLike);
+  const seconds = d.getSeconds();
+  return `${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')} and ${seconds} ${seconds === 1 ? 'second' : 'seconds'}`;
+}
+
+// Day length to the second, derived from sunrise/sunset (the source's day_length is only to the minute).
+function formatDayLength(day) {
+  const total = Math.round((new Date(day.sunset) - new Date(day.sunrise)) / 1000);
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = total % 60;
+  const unit = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+  return `${unit(hours, 'hour')} ${unit(minutes, 'minute')} ${unit(seconds, 'second')}`;
 }
 
 function formatDateTime(isoLike) {

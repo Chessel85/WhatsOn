@@ -2,7 +2,7 @@ name: Fetch live music
 
 on:
   schedule:
-    - cron: "30 6 * * *"
+    - cron: "53 6 * * *"
   workflow_dispatch: {}
 
 permissions:

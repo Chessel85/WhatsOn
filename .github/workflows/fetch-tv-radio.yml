@@ -2,7 +2,7 @@ name: Fetch TV & radio new series
 
 on:
   schedule:
-    - cron: "20 6 * * *"
+    - cron: "29 6 * * *"
   workflow_dispatch: {}
 
 permissions:

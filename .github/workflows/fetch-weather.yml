@@ -2,7 +2,7 @@ name: Fetch weather
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch: {}
 
 permissions:

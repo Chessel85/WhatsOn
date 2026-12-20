@@ -102,3 +102,7 @@ th, td {
   padding: 0.4rem 0.6rem;
   text-align: left;
 }
+
+.stale-warning {
+  font-weight: bold;
+}

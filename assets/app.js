@@ -2,6 +2,7 @@
 // a matching overview card / detail page — see CLAUDE.md.
 const FEEDS = {
   weather: {
+    staleAfterHours: 3,
     dataUrl: 'data/current/weather.json',
     renderSummary(data, container) {
       const c = currentHourlyReading(data.hourly);
@@ -23,7 +24,8 @@ const FEEDS = {
       `;
       elements.push(current);
 
-      for (const [dateKey, hours] of groupByLocalDate(data.hourly)) {
+      const currentTime = new Date(c.time);
+      for (const [dateKey, hours] of groupByLocalDate(data.hourly.filter((h) => new Date(h.time) >= currentTime))) {
         const dayLabel = formatDayHeading(dateKey);
 
         pushHeading(elements, dayLabel);
@@ -92,9 +94,16 @@ const FEEDS = {
   },
 
   astronomy: {
+    staleAfterHours: 36,
     dataUrl: 'data/current/astronomy.json',
     renderSummary(data, container) {
-      const today = data.days.find((d) => d.date === localDateKey(new Date())) || data.days[0];
+      const today = data.days.find((d) => d.date === localDateKey(now()));
+      if (!today) {
+        const p = document.createElement('p');
+        p.textContent = "Today's sun and moon times aren't in the latest data yet.";
+        container.replaceChildren(p);
+        return;
+      }
 
       const sunP = document.createElement('p');
       sunP.textContent = `Sunrise ${formatTime(today.sunrise)}, sunset ${formatTime(today.sunset)}.`;
@@ -107,9 +116,9 @@ const FEEDS = {
       const elements = [sunP, moonP];
 
       const season = data.next_solstice_equinox;
-      if (season && season.days_until <= 7) {
+      if (season && isUpcoming(season.date) && daysUntil(season.date) <= 7) {
         const seasonP = document.createElement('p');
-        seasonP.textContent = `${season.name} ${formatDaysUntil(season.days_until)}: ${formatDayHeading(localDateKey(new Date(season.date)))} at ${formatTime(season.date)}.`;
+        seasonP.textContent = `${season.name} ${formatDaysUntil(daysUntil(season.date))}: ${formatDayHeading(localDateKey(new Date(season.date)))} at ${formatTime(season.date)}.`;
         elements.push(seasonP);
       }
 
@@ -119,6 +128,14 @@ const FEEDS = {
       const elements = [];
 
       pushHeading(elements, 'Sun & moon — next 7 days');
+
+      const todayKey = localDateKey(now());
+      const upcomingDays = data.days.filter((d) => d.date >= todayKey);
+      if (!upcomingDays.length) {
+        const none = document.createElement('p');
+        none.textContent = 'No current sun and moon times — the data needs refreshing.';
+        elements.push(none);
+      }
 
       const table = document.createElement('table');
       table.innerHTML = `
@@ -136,7 +153,7 @@ const FEEDS = {
           </tr>
         </thead>
         <tbody>
-          ${data.days.map((d) => `
+          ${upcomingDays.map((d) => `
             <tr>
               <th scope="row">${formatDayHeading(d.date)}</th>
               <td>${formatTime(d.sunrise)}</td>
@@ -150,21 +167,15 @@ const FEEDS = {
           `).join('')}
         </tbody>
       `;
-      elements.push(table);
+      if (upcomingDays.length) elements.push(table);
 
       pushHeading(elements, 'Orbital events');
 
-      const moonApsisP = document.createElement('p');
-      moonApsisP.textContent = `Next lunar ${data.moon_apsis.type}: ${formatDaysUntil(data.moon_apsis.days_until)}, ${formatDayHeading(localDateKey(new Date(data.moon_apsis.date)))} at ${formatTime(data.moon_apsis.date)}.`;
-      elements.push(moonApsisP);
-
-      const earthApsisP = document.createElement('p');
-      earthApsisP.textContent = `Next Earth ${data.earth_apsis.type}: ${formatDaysUntil(data.earth_apsis.days_until)}, ${formatDayHeading(localDateKey(new Date(data.earth_apsis.date)))} at ${formatTime(data.earth_apsis.date)}.`;
-      elements.push(earthApsisP);
-
-      const seasonP = document.createElement('p');
-      seasonP.textContent = `Next solstice/equinox — ${data.next_solstice_equinox.name}: ${formatDaysUntil(data.next_solstice_equinox.days_until)}, ${formatDayHeading(localDateKey(new Date(data.next_solstice_equinox.date)))} at ${formatTime(data.next_solstice_equinox.date)}.`;
-      elements.push(seasonP);
+      elements.push(
+        orbitalEventP(`Next lunar ${data.moon_apsis.type}`, data.moon_apsis.date, ', '),
+        orbitalEventP(`Next Earth ${data.earth_apsis.type}`, data.earth_apsis.date, ', '),
+        orbitalEventP(`Next solstice/equinox — ${data.next_solstice_equinox.name}`, data.next_solstice_equinox.date, ', '),
+      );
 
       pushFetchedAt(elements, data, 'sunrisesunset.io / NASA JPL DE421 ephemeris');
 
@@ -173,20 +184,22 @@ const FEEDS = {
   },
 
   tides: {
+    staleAfterHours: 36,
     dataUrl: 'data/current/tides.json',
     renderSummary(data, container) {
-      const todaysEvents = groupByLocalDate(data.events).get(localDateKey(new Date())) || [];
+      const todayKey = localDateKey(now());
+      const todaysEvents = (groupByLocalDate(data.events.filter((e) => isUpcoming(e.time))).get(todayKey)) || [];
       const highs = todaysEvents.filter((e) => e.event_type === 'High tide').map((e) => formatTime(e.time));
       const lows = todaysEvents.filter((e) => e.event_type === 'Low tide').map((e) => formatTime(e.time));
 
       const cycleP = document.createElement('p');
-      cycleP.textContent = formatTidalCycle(data.tidal_cycle);
+      cycleP.textContent = formatTidalCycle(currentTidalCycle());
 
       const highP = document.createElement('p');
-      highP.textContent = highs.length ? `Today's high tides: ${highs.join(', ')}` : "No high tide data for today.";
+      highP.textContent = highs.length ? `High tides still to come today: ${highs.join(', ')}` : 'No more high tides today.';
 
       const lowP = document.createElement('p');
-      lowP.textContent = lows.length ? `Today's low tides: ${lows.join(', ')}` : 'No low tide data for today.';
+      lowP.textContent = lows.length ? `Low tides still to come today: ${lows.join(', ')}` : 'No more low tides today.';
 
       container.replaceChildren(cycleP, highP, lowP);
     },
@@ -196,10 +209,10 @@ const FEEDS = {
       pushHeading(elements, 'Tidal cycle');
 
       const cycleP = document.createElement('p');
-      cycleP.textContent = formatTidalCycle(data.tidal_cycle);
+      cycleP.textContent = formatTidalCycle(currentTidalCycle());
       elements.push(cycleP);
 
-      for (const [dateKey, events] of groupByLocalDate(data.events)) {
+      for (const [dateKey, events] of groupByLocalDate(data.events.filter((e) => isUpcoming(e.time)))) {
         const dayLabel = formatDayHeading(dateKey);
 
         pushHeading(elements, dayLabel);
@@ -234,21 +247,22 @@ const FEEDS = {
   },
 
   cruise_ships: {
+    staleAfterHours: 48,
     dataUrl: 'data/current/cruise_ships.json',
     renderSummary(data, container) {
-      const todayKey = localDateKey(new Date());
-      const arrivals = data.visits.filter((v) => v.arrival && v.arrival.date === todayKey);
-      const departures = data.visits.filter((v) => v.departure && v.departure.date === todayKey);
+      const todayKey = localDateKey(now());
+      const arrivals = data.visits.filter((v) => v.arrival && v.arrival.date === todayKey && shipEventPending(v.arrival));
+      const departures = data.visits.filter((v) => v.departure && v.departure.date === todayKey && shipEventPending(v.departure));
 
       const arrivalP = document.createElement('p');
       arrivalP.textContent = arrivals.length
-        ? `Arriving today: ${arrivals.map((v) => `${v.ship_name} (${formatShipTime(v.arrival)})`).join(', ')}`
-        : 'No cruise ships arriving today.';
+        ? `Still to arrive today: ${arrivals.map((v) => `${v.ship_name} (${formatShipTime(v.arrival)})`).join(', ')}`
+        : 'No more cruise ships arriving today.';
 
       const departureP = document.createElement('p');
       departureP.textContent = departures.length
-        ? `Departing today: ${departures.map((v) => `${v.ship_name} (${formatShipTime(v.departure)})`).join(', ')}`
-        : 'No cruise ships departing today.';
+        ? `Still to depart today: ${departures.map((v) => `${v.ship_name} (${formatShipTime(v.departure)})`).join(', ')}`
+        : 'No more cruise ships departing today.';
 
       container.replaceChildren(arrivalP, departureP);
     },
@@ -256,8 +270,14 @@ const FEEDS = {
       const elements = [];
 
       const groups = new Map();
+      const todayKey = localDateKey(now());
       for (const visit of data.visits) {
-        const dateKey = (visit.arrival || visit.departure).date;
+        // Visit is over once its last event (departure, else arrival) has passed.
+        const last = visit.departure || visit.arrival;
+        if (!shipEventPending(last)) continue;
+        // A ship already alongside (arrived on an earlier day) sits under today.
+        let dateKey = (visit.arrival || visit.departure).date;
+        if (dateKey < todayKey) dateKey = todayKey;
         if (!groups.has(dateKey)) groups.set(dateKey, []);
         groups.get(dateKey).push(visit);
       }
@@ -292,6 +312,12 @@ const FEEDS = {
         elements.push(table);
       }
 
+      if (!groups.size) {
+        const none = document.createElement('p');
+        none.textContent = 'No upcoming cruise ship visits listed.';
+        elements.push(none);
+      }
+
       pushFetchedAt(elements, data, 'Southampton VTS');
 
       container.replaceChildren(...elements);
@@ -299,21 +325,30 @@ const FEEDS = {
   },
 
   city_events: {
+    staleAfterHours: 36,
     dataUrl: 'data/current/city_events.json',
     renderSummary(data, container) {
       const p = document.createElement('p');
-      if (!data.events.length) {
+      const events = upcomingEvents(data.events);
+      if (!events.length) {
         p.textContent = 'No upcoming events listed.';
       } else {
-        const next = data.events[0];
-        p.textContent = `${data.events.length} upcoming events. Next: ${next.title} (${formatDayHeading(localDateKey(new Date(next.time)))}).`;
+        const next = events[0];
+        p.textContent = `${events.length} upcoming events. Next: ${next.title} (${formatDayHeading(localDateKey(new Date(next.time)))}).`;
       }
       container.replaceChildren(p);
     },
     renderDetail(data, container) {
       const elements = [];
 
-      for (const [dateKey, events] of groupByLocalDate(data.events)) {
+      const upcoming = upcomingEvents(data.events);
+      if (!upcoming.length) {
+        const none = document.createElement('p');
+        none.textContent = 'No upcoming events listed.';
+        elements.push(none);
+      }
+
+      for (const [dateKey, events] of groupByLocalDate(upcoming)) {
         const dayLabel = formatDayHeading(dateKey);
 
         pushHeading(elements, dayLabel);
@@ -347,27 +382,30 @@ const FEEDS = {
     },
   },
   live_music: {
+    staleAfterHours: 36,
     dataUrl: 'data/current/live_music.json',
     renderSummary(data, container) {
       const p = document.createElement('p');
-      if (!data.events.length) {
+      const events = upcomingEvents(data.events);
+      if (!events.length) {
         p.textContent = 'No upcoming live music listed.';
       } else {
-        const next = data.events[0];
-        p.textContent = `${data.events.length} upcoming gigs. Next: ${next.title} (${formatDayHeading(localDateKey(new Date(next.time)))}).`;
+        const next = events[0];
+        p.textContent = `${events.length} upcoming gigs. Next: ${next.title} (${formatDayHeading(localDateKey(new Date(next.time)))}).`;
       }
       container.replaceChildren(p);
     },
     renderDetail(data, container) {
       const elements = [];
 
-      if (!data.events.length) {
+      const upcoming = upcomingEvents(data.events);
+      if (!upcoming.length) {
         const none = document.createElement('p');
         none.textContent = 'No upcoming live music listed.';
         elements.push(none);
       }
 
-      for (const [dateKey, events] of groupByLocalDate(data.events)) {
+      for (const [dateKey, events] of groupByLocalDate(upcoming)) {
         const dayLabel = formatDayHeading(dateKey);
 
         pushHeading(elements, dayLabel);
@@ -401,6 +439,7 @@ const FEEDS = {
     },
   },
   tv_radio: {
+    staleAfterHours: 36,
     dataUrl: 'data/current/tv_radio.json',
     renderSummary(data, container) {
       const list = document.createElement('ul');
@@ -408,12 +447,13 @@ const FEEDS = {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = `tv-radio.html#${channelAnchor(ch.id)}`;
-        if (ch.new_series.length) {
-          const examples = ch.new_series.slice(0, 2).map((s) => s.title).join(', ');
-          const more = ch.new_series.length > 2 ? ', …' : '';
+        const series = upcomingSeries(ch);
+        if (series.length) {
+          const examples = series.slice(0, 2).map((s) => s.title).join(', ');
+          const more = series.length > 2 ? ', …' : '';
           a.textContent = `${ch.name}: ${examples}${more}`;
         } else {
-          a.textContent = `${ch.name}: no new series this week`;
+          a.textContent = `${ch.name}: no new series coming up`;
         }
         li.appendChild(a);
         return li;
@@ -436,9 +476,10 @@ const FEEDS = {
           elements.push(note);
         }
 
-        if (!ch.new_series.length) {
+        const series = upcomingSeries(ch);
+        if (!series.length) {
           const p = document.createElement('p');
-          p.textContent = 'No new series starting in the next 7 days.';
+          p.textContent = 'No new series starting soon.';
           elements.push(p);
           continue;
         }
@@ -455,7 +496,7 @@ const FEEDS = {
             </tr>
           </thead>
           <tbody>
-            ${ch.new_series.map((s) => `
+            ${series.map((s) => `
               <tr>
                 <th scope="row">${s.url ? `<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title}</a>` : s.title}</th>
                 <td>${s.series_number ?? '—'}</td>
@@ -475,11 +516,12 @@ const FEEDS = {
   },
 
   football: {
+    staleAfterHours: 36,
     dataUrl: 'data/current/football.json',
     renderSummary(data, container) {
       const list = document.createElement('ul');
       const ordered = data.clubs
-        .map((club) => ({ club, next: club.fixtures[0] }))
+        .map((club) => ({ club, next: upcomingFixtures(club)[0] }))
         .sort((a, b) => {
           if (!a.next && !b.next) return 0;
           if (!a.next) return 1;
@@ -506,7 +548,8 @@ const FEEDS = {
         statusP.textContent = formatClubStatus(club);
         elements.push(statusP);
 
-        if (!club.fixtures.length) {
+        const fixtures = upcomingFixtures(club);
+        if (!fixtures.length) {
           const p = document.createElement('p');
           p.textContent = 'No fixtures remaining this season.';
           elements.push(p);
@@ -523,7 +566,7 @@ const FEEDS = {
               </tr>
             </thead>
             <tbody>
-              ${club.fixtures.map((f) => `
+              ${fixtures.map((f) => `
                 <tr>
                   <th scope="row"><time datetime="${f.date}">${formatDayHeading(localDateKey(new Date(f.date)))}, ${formatTime(f.date)}</time></th>
                   <td>${f.opponent} (${f.home_away === 'home' ? 'H' : 'A'})</td>
@@ -576,14 +619,16 @@ const FEEDS = {
     },
   },
   airport: {
+    staleAfterHours: 3,
     dataUrl: 'data/current/airport.json',
     renderSummary(data, container) {
-      const now = new Date();
-      const nextArrival = data.arrivals.find((a) => new Date(a.time) >= now);
-      const nextDeparture = data.departures.find((d) => new Date(d.time) >= now);
+      const arrivals = upcomingFlights(data.arrivals);
+      const departures = upcomingFlights(data.departures);
+      const nextArrival = arrivals[0];
+      const nextDeparture = departures[0];
 
       const countsP = document.createElement('p');
-      countsP.textContent = `${data.arrivals.length} arrivals and ${data.departures.length} departures today.`;
+      countsP.textContent = `${arrivals.length} arrivals and ${departures.length} departures still to come today.`;
 
       const arrivalP = document.createElement('p');
       arrivalP.textContent = nextArrival
@@ -620,7 +665,7 @@ const FEEDS = {
           </tr>
         </thead>
         <tbody>
-          ${data.arrivals.map((a) => `
+          ${upcomingFlights(data.arrivals).map((a) => `
             <tr>
               <th scope="row">${formatFlightTime(a.time)}</th>
               <td>${a.flight_number}</td>
@@ -650,7 +695,7 @@ const FEEDS = {
           </tr>
         </thead>
         <tbody>
-          ${data.departures.map((d) => `
+          ${upcomingFlights(data.departures).map((d) => `
             <tr>
               <th scope="row">${formatFlightTime(d.time)}</th>
               <td>${d.flight_number}</td>
@@ -665,13 +710,14 @@ const FEEDS = {
       `;
       elements.push(departuresTable);
 
-      pushHeading(elements, 'Aircraft rotations today');
+      pushHeading(elements, 'Aircraft rotations still to come today');
 
       const rotationsNote = document.createElement('p');
       rotationsNote.textContent = "Southampton Airport doesn't publish which aircraft flies which flight, so these pairings are inferred from the schedule — same route, landed before it took off again — not a confirmed match to a specific airframe.";
       elements.push(rotationsNote);
 
-      if (data.rotations.length) {
+      const rotations = data.rotations.filter((r) => isUpcoming(r.departure_time));
+      if (rotations.length) {
         const rotationsTable = document.createElement('table');
         rotationsTable.innerHTML = `
           <caption>Inferred aircraft rotations — same plane, arrival then departure</caption>
@@ -685,7 +731,7 @@ const FEEDS = {
             </tr>
           </thead>
           <tbody>
-            ${data.rotations.map((r) => `
+            ${rotations.map((r) => `
               <tr>
                 <th scope="row">${formatFlightTime(r.arrival_time)} ${r.arrival_flight_number}</th>
                 <td>${r.arrival_from}</td>
@@ -699,7 +745,7 @@ const FEEDS = {
         elements.push(rotationsTable);
       } else {
         const p = document.createElement('p');
-        p.textContent = 'No aircraft rotations could be inferred from today’s schedule.';
+        p.textContent = 'No further aircraft rotations could be inferred from today’s schedule.';
         elements.push(p);
       }
 
@@ -709,6 +755,99 @@ const FEEDS = {
     },
   },
 };
+
+// The current time. Pages accept `?now=2026-12-20T12:00` to pretend it's a
+// different moment, for checking how each feed behaves at awkward times.
+function now() {
+  const override = new URLSearchParams(window.location.search).get('now');
+  if (override) {
+    const d = new Date(override);
+    if (!Number.isNaN(d.getTime())) return d;
+  }
+  return new Date();
+}
+
+function isUpcoming(isoLike) {
+  return new Date(isoLike) >= now();
+}
+
+// Whole calendar days from today (local) to the given moment — computed from
+// the current date, never from a number baked in when the data was fetched.
+function daysUntil(isoLike) {
+  const a = new Date(`${localDateKey(now())}T00:00`);
+  const b = new Date(`${localDateKey(new Date(isoLike))}T00:00`);
+  return Math.round((b - a) / 86400000);
+}
+
+// "Next lunar apogee: in 3 days, Thursday 24 December at 8:37am." — or, if
+// the event has already passed, says so rather than describing it as upcoming.
+function orbitalEventP(label, isoDate, sep) {
+  const p = document.createElement('p');
+  p.textContent = isUpcoming(isoDate)
+    ? `${label}: ${formatDaysUntil(daysUntil(isoDate))}${sep}${formatDayHeading(localDateKey(new Date(isoDate)))} at ${formatTime(isoDate)}.`
+    : `${label}: waiting for updated data.`;
+  return p;
+}
+
+// Events with a time drop off once they start; all-day events stay all day.
+function upcomingEvents(events) {
+  const todayKey = localDateKey(now());
+  return events.filter((e) => (e.all_day ? localDateKey(new Date(e.time)) >= todayKey : isUpcoming(e.time)));
+}
+
+function upcomingSeries(channel) {
+  return channel.new_series.filter((s) => !s.start_time || isUpcoming(s.start_time));
+}
+
+function upcomingFixtures(club) {
+  return club.fixtures.filter((f) => isUpcoming(f.date));
+}
+
+// A flight stays listed if it's still to come, or is live-tracked and due
+// within the last two hours (a late-running flight still in the air).
+function upcomingFlights(flights) {
+  return flights.filter((f) => isUpcoming(f.time) || (f.distance_miles != null && now() - new Date(f.time) < 2 * 3600000));
+}
+
+// Ship event still ahead: timed events by time, untimed (TBA) ones until the day ends.
+function shipEventPending(event) {
+  if (!event) return false;
+  if (event.time) return isUpcoming(event.time);
+  return event.date >= localDateKey(now());
+}
+
+// Recomputes league remaining/played from the fixtures still to come, since
+// the fetched numbers go stale the moment a match kicks off.
+function adjustedLeague(club) {
+  const league = club.league;
+  const total = club.fixtures.filter((f) => f.competition === league.competition).length;
+  if (total !== league.remaining) return league; // can't reconcile — show as fetched
+  const remaining = upcomingFixtures(club).filter((f) => f.competition === league.competition).length;
+  return { ...league, remaining, played: league.played + (league.remaining - remaining) };
+}
+
+// Same phase maths as scripts/fetch_tides.py (tidal_cycle_info), run against
+// the current moment so the spring/neap line never goes stale.
+function currentTidalCycle() {
+  const SYNODIC = 29.530588861;
+  const refNewMoon = Date.UTC(2000, 0, 6, 18, 14);
+  const age = (((now().getTime() - refNewMoon) / 86400000) % SYNODIC + SYNODIC) % SYNODIC;
+  const q = SYNODIC / 4;
+  const points = [[0, 'spring'], [q, 'neap'], [q * 2, 'spring'], [q * 3, 'neap'], [SYNODIC, 'spring']];
+  const [offset, type] = points.reduce((best, p) => (Math.abs(p[0] - age) < Math.abs(best[0] - age) ? p : best));
+  const diff = offset - age;
+  const days = Math.round(Math.abs(diff));
+  return { type, direction: days === 0 ? 'today' : diff > 0 ? 'until' : 'after', days };
+}
+
+function staleNote(data, hours) {
+  const ageHours = (now() - new Date(data.fetched_at)) / 3600000;
+  if (!hours || ageHours <= hours) return null;
+  const p = document.createElement('p');
+  p.className = 'stale-warning';
+  p.textContent = `Warning: this data was last fetched ${Math.floor(ageHours / 24) >= 1 ? `${Math.floor(ageHours / 24)} day${Math.floor(ageHours / 24) === 1 ? '' : 's'}` : `${Math.floor(ageHours)} hours`} ago and may be out of date.`;
+  return p;
+}
 
 // "bbc_one" -> "bbc-one" — used both for the overview card's per-channel
 // deep links and the matching <h2 id> on the detail page.
@@ -752,7 +891,8 @@ function ordinal(n) {
 // matches, 17 remaining to play. Currently in the EFL Cup. Knocked out of
 // the FA Cup." summary sentence(s) shown under each club's heading.
 function formatClubStatus(club) {
-  const { league, cups } = club;
+  const { cups } = club;
+  const league = adjustedLeague(club);
   const matchWord = (n) => (n === 1 ? 'match' : 'matches');
   const positionText = league.position != null ? `${ordinal(league.position)} in the ${league.competition}` : `in the ${league.competition}`;
   let text = `Currently ${positionText}, having played ${league.played} ${matchWord(league.played)} with ${league.remaining} remaining to play.`;
@@ -839,10 +979,10 @@ function formatTidalCycle(cycle) {
 // for the hour we're actually in gives an always-current reading between
 // fetches without needing to fetch any more often.
 function currentHourlyReading(hourly) {
-  const now = new Date();
+  const current_time = now();
   let current = hourly[0];
   for (const h of hourly) {
-    if (new Date(h.time) > now) break;
+    if (new Date(h.time) > current_time) break;
     current = h;
   }
   return current;
@@ -919,6 +1059,8 @@ async function loadAndRenderDetail(feedName, container) {
   try {
     const data = await loadFeedData(feedName);
     feed.renderDetail(data, container);
+    const note = staleNote(data, feed.staleAfterHours);
+    if (note) container.prepend(note);
   } catch (err) {
     container.textContent = 'Unable to load this data right now.';
   }

@@ -1,43 +1,8 @@
 {
-  "fetched_at": "2026-12-19T10:27:41+00:00",
+  "fetched_at": "2026-12-21T13:28:02+00:00",
   "source": "https://easytide.admiralty.co.uk/",
   "location": "Southampton",
   "events": [
-    {
-      "event_type": "High tide",
-      "time": "2026-12-19T06:15:00Z",
-      "height_m": 4
-    },
-    {
-      "event_type": "Low tide",
-      "time": "2026-12-19T11:47:00Z",
-      "height_m": 1.9
-    },
-    {
-      "event_type": "High tide",
-      "time": "2026-12-19T17:45:00Z",
-      "height_m": 3.7
-    },
-    {
-      "event_type": "Low tide",
-      "time": "2026-12-20T00:15:00Z",
-      "height_m": 1.7
-    },
-    {
-      "event_type": "High tide",
-      "time": "2026-12-20T06:26:00Z",
-      "height_m": 4
-    },
-    {
-      "event_type": "Low tide",
-      "time": "2026-12-20T12:52:00Z",
-      "height_m": 1.7
-    },
-    {
-      "event_type": "High tide",
-      "time": "2026-12-20T18:53:00Z",
-      "height_m": 3.9
-    },
     {
       "event_type": "Low tide",
       "time": "2026-12-21T01:18:00Z",
@@ -137,11 +102,46 @@
       "event_type": "High tide",
       "time": "2026-12-25T23:57:00Z",
       "height_m": 4.7
+    },
+    {
+      "event_type": "Low tide",
+      "time": "2026-12-26T05:40:00Z",
+      "height_m": 0.8
+    },
+    {
+      "event_type": "High tide",
+      "time": "2026-12-26T12:14:00Z",
+      "height_m": 4.7
+    },
+    {
+      "event_type": "Low tide",
+      "time": "2026-12-26T18:05:00Z",
+      "height_m": 0.5
+    },
+    {
+      "event_type": "High tide",
+      "time": "2026-12-27T00:46:00Z",
+      "height_m": 4.7
+    },
+    {
+      "event_type": "Low tide",
+      "time": "2026-12-27T06:28:00Z",
+      "height_m": 0.8
+    },
+    {
+      "event_type": "High tide",
+      "time": "2026-12-27T13:01:00Z",
+      "height_m": 4.6
+    },
+    {
+      "event_type": "Low tide",
+      "time": "2026-12-27T18:52:00Z",
+      "height_m": 0.6
     }
   ],
   "tidal_cycle": {
-    "type": "neap",
-    "direction": "after",
+    "type": "spring",
+    "direction": "until",
     "days": 3
   }
 }

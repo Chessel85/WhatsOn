@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T12:18:36+00:00",
+  "fetched_at": "2026-12-21T15:56:17+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -36,6 +36,13 @@
           "start_time": "2026-12-25T20:10:00Z",
           "synopsis": "On the eve of war, Nonnatus House welcomes two new midwives. Sister Monica Joan takes charge when the children of Poplar are evacuated.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m002zm8w"
+        },
+        {
+          "title": "A Tale of Two Cities",
+          "series_number": 1,
+          "start_time": "2026-12-27T21:00:00Z",
+          "synopsis": "1782. Injured French activist Charles Darnay delivers a cryptic message to impetuous Lucie Manette in London but is arrested as a spy. She badgers irregular lawyer Sydney Carton to defend him.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0033nbr"
         }
       ]
     },
@@ -79,7 +86,7 @@
           "series_number": null,
           "start_time": "2026-12-21T22:45:00Z",
           "synopsis": "Silas Marner lives alone in Raveloe, shunned by the villagers. Once betrayed by those he trusted, he now finds comfort only in weaving and his growing hoard of gold.",
-          "url": null
+          "url": "https://www.bbc.co.uk/sounds/play/p0ptqx1k"
         },
         {
           "title": "A 9/11 Story Omnibus",
@@ -101,6 +108,20 @@
           "start_time": "2026-12-23T15:30:00Z",
           "synopsis": "To mark 100 years of surrealism, Russell Tovey is exploring where this mind-bending art movement came from, where it travelled to, and how it has remained relevant.",
           "url": "https://www.bbc.co.uk/sounds/play/m0023dqp"
+        },
+        {
+          "title": "Doctors On Hold",
+          "series_number": 1,
+          "start_time": "2026-12-26T23:15:00Z",
+          "synopsis": "4 Extra Debut. Two GPs find grim humour in the struggle to treat patients with few resources and mostly via the phone. Phil Hammond and Tony Gardner in a new sitcom in today's NHS.",
+          "url": "https://www.bbc.co.uk/sounds/play/m002pqm3"
+        },
+        {
+          "title": "Drama on 4",
+          "series_number": null,
+          "start_time": "2026-12-27T15:00:00Z",
+          "synopsis": "A naive young woman finds herself in a fairytale marriage to the saturnine Maxim de Winter, and mistress of the great country house of Manderley. What could possibly go wrong?",
+          "url": null
         }
       ]
     },
@@ -118,18 +139,18 @@
       "confidence": "low",
       "new_series": [
         {
-          "title": "The Royal Variety Performance",
-          "series_number": 2026,
-          "start_time": "2026-12-20T18:30:00Z",
-          "synopsis": "Comedian Jason Manford hosts from the Royal Albert Hall in the presence of King Charles and Queen Camilla, featuring a number from forthcoming West End musical The Greatest Showman. Plus, music from James Blunt, opera star Andrea Bocelli and Britain's Got Talent winners the Hawkstone Farmers Choir, as well a performance from Idina Menzel and Stephen Schwartz celebrating 20 years of Wicked. There are also appearances by Vanessa Williams, the cast of Billy Elliot, Jack Savoretti, Steps, Mulaa Joans, Sam Ryder and the cast of Jesus Christ Superstar, as well as comedy from Phil Wang and Milton Jones.",
-          "url": "https://www.tvmaze.com/episodes/3861842/the-royal-variety-performance-2026-12-20-the-royal-variety-performance-2026"
-        },
-        {
           "title": "Royal Carols: Together at Christmas",
           "series_number": 2026,
           "start_time": "2026-12-24T19:25:00Z",
           "synopsis": "HRH The Princess of Wales welcomes guests to Westminster Abbey for a special Christmas carol service featuring musical performances, inspiring readings and poignant films.",
           "url": "https://www.tvmaze.com/episodes/3816399/royal-carols-together-at-christmas-2026-12-24-2026"
+        },
+        {
+          "title": "Ant & Dec's Limitless Win",
+          "series_number": 6,
+          "start_time": "2026-12-26T20:00:00Z",
+          "synopsis": "The duo sprinkle some Christmas magic in this festive episode as two unsuspecting audience members are invited to take on the Limitless ladder alongside surprise celebrity team-mates. Emergency call operator Karen, who has helped raise vital funds for the hospice that cared for her son throughout his life, plays with Joel Dommett, who is a patron of the hospice. Then dance fanatic Millie, who goes the extra mile in her job supporting vulnerable young adults and children, is joined by Oti Mabuse.",
+          "url": "https://www.tvmaze.com/episodes/3860513/ant-decs-limitless-win-6x01-christmas-special-2026"
         }
       ]
     }

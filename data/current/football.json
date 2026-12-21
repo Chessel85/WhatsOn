@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T11:54:29+00:00",
+  "fetched_at": "2026-12-21T16:07:15+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -9,10 +9,10 @@
       "name": "Southampton FC",
       "league": {
         "competition": "Championship",
-        "position": 7,
-        "points": 32,
-        "played": 21,
-        "remaining": 25
+        "position": 6,
+        "points": 35,
+        "played": 22,
+        "remaining": 24
       },
       "cups": [
         {
@@ -25,13 +25,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-19T15:00Z",
-          "opponent": "Blackburn Rovers",
-          "home_away": "home",
-          "venue": "St. Mary's Stadium",
-          "competition": "Championship"
-        },
         {
           "date": "2026-12-26T15:00Z",
           "opponent": "Charlton Athletic",
@@ -438,6 +431,16 @@
           "goals_for": 1,
           "goals_against": 4,
           "outcome": "L"
+        },
+        {
+          "date": "2026-12-19T15:00Z",
+          "opponent": "Blackburn Rovers",
+          "home_away": "home",
+          "venue": "St. Mary's Stadium",
+          "competition": "Championship",
+          "goals_for": 3,
+          "goals_against": 2,
+          "outcome": "W"
         }
       ]
     },
@@ -446,10 +449,10 @@
       "name": "AFC Bournemouth",
       "league": {
         "competition": "Premier League",
-        "position": 11,
-        "points": 22,
-        "played": 15,
-        "remaining": 23
+        "position": 10,
+        "points": 23,
+        "played": 16,
+        "remaining": 22
       },
       "cups": [
         {
@@ -462,13 +465,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-19T15:00Z",
-          "opponent": "Coventry City",
-          "home_away": "home",
-          "venue": "Vitality Stadium",
-          "competition": "Premier League"
-        },
         {
           "date": "2026-12-26T15:00Z",
           "opponent": "Tottenham Hotspur",
@@ -811,6 +807,16 @@
           "goals_for": 2,
           "goals_against": 4,
           "outcome": "L"
+        },
+        {
+          "date": "2026-12-19T15:00Z",
+          "opponent": "Coventry City",
+          "home_away": "home",
+          "venue": "Vitality Stadium",
+          "competition": "Premier League",
+          "goals_for": 1,
+          "goals_against": 1,
+          "outcome": "D"
         }
       ]
     },
@@ -819,10 +825,10 @@
       "name": "Eastleigh FC",
       "league": {
         "competition": "National League",
-        "position": 13,
+        "position": 16,
         "points": 28,
-        "played": 22,
-        "remaining": 24
+        "played": 23,
+        "remaining": 23
       },
       "cups": [
         {
@@ -831,13 +837,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-19T12:30Z",
-          "opponent": "Woking",
-          "home_away": "away",
-          "venue": "The Laithwaite Community Stadium",
-          "competition": "National League"
-        },
         {
           "date": "2026-12-26T12:30Z",
           "opponent": "Worthing",
@@ -1230,6 +1229,16 @@
           "goals_for": 1,
           "goals_against": 0,
           "outcome": "W"
+        },
+        {
+          "date": "2026-12-19T12:30Z",
+          "opponent": "Woking",
+          "home_away": "away",
+          "venue": "The Laithwaite Community Stadium",
+          "competition": "National League",
+          "goals_for": 2,
+          "goals_against": 4,
+          "outcome": "L"
         }
       ]
     }

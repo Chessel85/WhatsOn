@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T15:56:17+00:00",
+  "fetched_at": "2026-12-22T14:28:50+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -9,13 +9,6 @@
       "type": "tv",
       "confidence": "high",
       "new_series": [
-        {
-          "title": "Celebrity Escape to the Country",
-          "series_number": 4,
-          "start_time": "2026-12-21T18:30:00Z",
-          "synopsis": "The forecast looks bright for recently retired BBC weather presenter Carol Kirkwood as she enlists the help of Nicki Chapman to find her a forever home in rural south Devon.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zws"
-        },
         {
           "title": "The Secret Diary of Adrian Mole Aged 13 3/4",
           "series_number": 1,
@@ -81,13 +74,6 @@
       "type": "radio",
       "confidence": "medium",
       "new_series": [
-        {
-          "title": "Silas Marner by George Eliot",
-          "series_number": null,
-          "start_time": "2026-12-21T22:45:00Z",
-          "synopsis": "Silas Marner lives alone in Raveloe, shunned by the villagers. Once betrayed by those he trusted, he now finds comfort only in weaving and his growing hoard of gold.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0ptqx1k"
-        },
         {
           "title": "A 9/11 Story Omnibus",
           "series_number": null,

@@ -1,47 +1,7 @@
 {
-  "fetched_at": "2026-12-23T16:43:21+00:00",
+  "fetched_at": "2026-12-23T21:38:53+00:00",
   "source": "Southampton Airport",
   "arrivals": [
-    {
-      "time": "2026-12-23T12:05:00",
-      "scheduled_time": "2026-12-23T12:05:00",
-      "flight_number": "EI3600",
-      "airline": "Aer Lingus",
-      "status": "Arrived 11:49. Bags at carousel 3",
-      "distance_miles": null,
-      "from": "Belfast City",
-      "from_code": "BHD"
-    },
-    {
-      "time": "2026-12-23T13:00:00",
-      "scheduled_time": "2026-12-23T13:00:00",
-      "flight_number": "EI3304",
-      "airline": "Aer Lingus",
-      "status": "Arrived 13:04. Bags at carousel 2",
-      "distance_miles": null,
-      "from": "Dublin",
-      "from_code": "DUB"
-    },
-    {
-      "time": "2026-12-23T13:30:00",
-      "scheduled_time": "2026-12-23T13:30:00",
-      "flight_number": "GR501",
-      "airline": "Aurigny",
-      "status": "Arrived 13:50. Bags at carousel 2",
-      "distance_miles": null,
-      "from": "Alderney",
-      "from_code": "ACI"
-    },
-    {
-      "time": "2026-12-23T14:25:00",
-      "scheduled_time": "2026-12-23T14:25:00",
-      "flight_number": "EZY723",
-      "airline": "easyJet",
-      "status": "Arrived 14:21. Bags at carousel 3",
-      "distance_miles": null,
-      "from": "Manchester",
-      "from_code": "MAN"
-    },
     {
       "time": "2026-12-23T15:40:00",
       "scheduled_time": "2026-12-23T15:40:00",
@@ -67,8 +27,8 @@
       "scheduled_time": "2026-12-23T17:05:00",
       "flight_number": "KL1071",
       "airline": "KLM",
-      "status": "Expected 17:05",
-      "distance_miles": 84.8,
+      "status": "Arrived 17:26. Bags at carousel 1",
+      "distance_miles": null,
       "from": "Amsterdam",
       "from_code": "AMS"
     },
@@ -77,7 +37,7 @@
       "scheduled_time": "2026-12-23T19:05:00",
       "flight_number": "LM329",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Arrived 18:50. Bags at carousel 3",
       "distance_miles": null,
       "from": "Edinburgh",
       "from_code": "EDI"
@@ -87,7 +47,7 @@
       "scheduled_time": "2026-12-23T19:10:00",
       "flight_number": "LM557",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Arrived 19:11. Bags at carousel 2",
       "distance_miles": null,
       "from": "Jersey",
       "from_code": "JER"
@@ -95,7 +55,27 @@
     {
       "time": "2026-12-23T19:25:00",
       "scheduled_time": "2026-12-23T19:25:00",
+      "flight_number": "EI3308",
+      "airline": "Aer Lingus",
+      "status": "Arrived 19:02. Bags at carousel 1",
+      "distance_miles": null,
+      "from": "Dublin",
+      "from_code": "DUB"
+    },
+    {
+      "time": "2026-12-23T19:25:00",
+      "scheduled_time": "2026-12-23T19:25:00",
       "flight_number": "GR658",
+      "airline": "Aurigny",
+      "status": "Arrived 19:24. Bags at carousel 2",
+      "distance_miles": null,
+      "from": "Guernsey",
+      "from_code": "GCI"
+    },
+    {
+      "time": "2026-12-24T07:30:00",
+      "scheduled_time": "2026-12-24T07:30:00",
+      "flight_number": "GR650",
       "airline": "Aurigny",
       "status": "Scheduled",
       "distance_miles": null,
@@ -103,9 +83,49 @@
       "from_code": "GCI"
     },
     {
-      "time": "2026-12-23T19:25:00",
-      "scheduled_time": "2026-12-23T19:25:00",
-      "flight_number": "EI3308",
+      "time": "2026-12-24T07:55:00",
+      "scheduled_time": "2026-12-24T07:55:00",
+      "flight_number": "LM551",
+      "airline": "Loganair",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Jersey",
+      "from_code": "JER"
+    },
+    {
+      "time": "2026-12-24T08:10:00",
+      "scheduled_time": "2026-12-24T08:10:00",
+      "flight_number": "KL1069",
+      "airline": "KLM",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Amsterdam",
+      "from_code": "AMS"
+    },
+    {
+      "time": "2026-12-24T08:20:00",
+      "scheduled_time": "2026-12-24T08:20:00",
+      "flight_number": "LM321",
+      "airline": "Loganair",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Edinburgh",
+      "from_code": "EDI"
+    },
+    {
+      "time": "2026-12-24T08:40:00",
+      "scheduled_time": "2026-12-24T08:40:00",
+      "flight_number": "EZY415",
+      "airline": "easyJet",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Glasgow",
+      "from_code": "GLA"
+    },
+    {
+      "time": "2026-12-24T08:50:00",
+      "scheduled_time": "2026-12-24T08:50:00",
+      "flight_number": "EI3300",
       "airline": "Aer Lingus",
       "status": "Scheduled",
       "distance_miles": null,
@@ -115,67 +135,12 @@
   ],
   "departures": [
     {
-      "time": "2026-12-23T09:00:00",
-      "scheduled_time": "2026-12-23T09:00:00",
-      "flight_number": "LM322",
-      "airline": "Loganair",
-      "status": "Airborne 10:44",
-      "distance_miles": null,
-      "to": "Edinburgh",
-      "to_code": "EDI",
-      "check_in_desk": "15"
-    },
-    {
-      "time": "2026-12-23T12:35:00",
-      "scheduled_time": "2026-12-23T12:35:00",
-      "flight_number": "EI3601",
-      "airline": "Aer Lingus",
-      "status": "Airborne 12:57",
-      "distance_miles": null,
-      "to": "Belfast City",
-      "to_code": "BHD",
-      "check_in_desk": "08-09"
-    },
-    {
-      "time": "2026-12-23T13:30:00",
-      "scheduled_time": "2026-12-23T13:30:00",
-      "flight_number": "EI3305",
-      "airline": "Aer Lingus",
-      "status": "Airborne 13:53",
-      "distance_miles": null,
-      "to": "Dublin",
-      "to_code": "DUB",
-      "check_in_desk": "08-09"
-    },
-    {
-      "time": "2026-12-23T14:45:00",
-      "scheduled_time": "2026-12-23T14:45:00",
-      "flight_number": "GR502",
-      "airline": "Aurigny",
-      "status": "Airborne 14:37",
-      "distance_miles": null,
-      "to": "Alderney",
-      "to_code": "ACI",
-      "check_in_desk": "16-17"
-    },
-    {
-      "time": "2026-12-23T15:05:00",
-      "scheduled_time": "2026-12-23T15:05:00",
-      "flight_number": "EZY724",
-      "airline": "easyJet",
-      "status": "Airborne 15:20",
-      "distance_miles": null,
-      "to": "Manchester",
-      "to_code": "MAN",
-      "check_in_desk": "04-07"
-    },
-    {
       "time": "2026-12-23T16:10:00",
       "scheduled_time": "2026-12-23T16:10:00",
       "flight_number": "EI3607",
       "airline": "Aer Lingus",
       "status": "Airborne 16:35",
-      "distance_miles": 33.9,
+      "distance_miles": null,
       "to": "Belfast City",
       "to_code": "BHD",
       "check_in_desk": "08-09"
@@ -185,7 +150,7 @@
       "scheduled_time": "2026-12-23T16:50:00",
       "flight_number": "LM556",
       "airline": "Loganair",
-      "status": "Gate Closed",
+      "status": "Airborne 17:08",
       "distance_miles": null,
       "to": "Jersey",
       "to_code": "JER",
@@ -196,7 +161,7 @@
       "scheduled_time": "2026-12-23T17:35:00",
       "flight_number": "KL1072",
       "airline": "KLM",
-      "status": "Check In Open  Desks 12-13",
+      "status": "Airborne 18:13",
       "distance_miles": null,
       "to": "Amsterdam",
       "to_code": "AMS",
@@ -207,7 +172,7 @@
       "scheduled_time": "2026-12-23T19:40:00",
       "flight_number": "LM558",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Airborne 20:04",
       "distance_miles": null,
       "to": "Jersey",
       "to_code": "JER",
@@ -218,7 +183,7 @@
       "scheduled_time": "2026-12-23T19:45:00",
       "flight_number": "LM328",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Airborne 19:42",
       "distance_miles": null,
       "to": "Edinburgh",
       "to_code": "EDI",
@@ -229,6 +194,28 @@
       "scheduled_time": "2026-12-23T19:55:00",
       "flight_number": "GR659",
       "airline": "Aurigny",
+      "status": "Airborne 20:15",
+      "distance_miles": null,
+      "to": "Guernsey",
+      "to_code": "GCI",
+      "check_in_desk": "16-17"
+    },
+    {
+      "time": "2026-12-23T20:00:00",
+      "scheduled_time": "2026-12-23T20:00:00",
+      "flight_number": "EI3309",
+      "airline": "Aer Lingus",
+      "status": "Airborne 19:59",
+      "distance_miles": null,
+      "to": "Dublin",
+      "to_code": "DUB",
+      "check_in_desk": "08-09"
+    },
+    {
+      "time": "2026-12-24T08:00:00",
+      "scheduled_time": "2026-12-24T08:00:00",
+      "flight_number": "GR651",
+      "airline": "Aurigny",
       "status": "Scheduled",
       "distance_miles": null,
       "to": "Guernsey",
@@ -236,9 +223,53 @@
       "check_in_desk": null
     },
     {
-      "time": "2026-12-23T20:00:00",
-      "scheduled_time": "2026-12-23T20:00:00",
-      "flight_number": "EI3309",
+      "time": "2026-12-24T08:25:00",
+      "scheduled_time": "2026-12-24T08:25:00",
+      "flight_number": "LM552",
+      "airline": "Loganair",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "to": "Jersey",
+      "to_code": "JER",
+      "check_in_desk": null
+    },
+    {
+      "time": "2026-12-24T08:40:00",
+      "scheduled_time": "2026-12-24T08:40:00",
+      "flight_number": "KL1070",
+      "airline": "KLM",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "to": "Amsterdam",
+      "to_code": "AMS",
+      "check_in_desk": null
+    },
+    {
+      "time": "2026-12-24T09:00:00",
+      "scheduled_time": "2026-12-24T09:00:00",
+      "flight_number": "LM322",
+      "airline": "Loganair",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "to": "Edinburgh",
+      "to_code": "EDI",
+      "check_in_desk": null
+    },
+    {
+      "time": "2026-12-24T09:20:00",
+      "scheduled_time": "2026-12-24T09:20:00",
+      "flight_number": "EZY3135",
+      "airline": "easyJet",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "to": "Alicante",
+      "to_code": "ALC",
+      "check_in_desk": null
+    },
+    {
+      "time": "2026-12-24T09:20:00",
+      "scheduled_time": "2026-12-24T09:20:00",
+      "flight_number": "EI3301",
       "airline": "Aer Lingus",
       "status": "Scheduled",
       "distance_miles": null,
@@ -248,42 +279,6 @@
     }
   ],
   "rotations": [
-    {
-      "arrival_flight_number": "EI3600",
-      "arrival_time": "2026-12-23T12:05:00",
-      "arrival_from": "Belfast City",
-      "departure_flight_number": "EI3601",
-      "departure_time": "2026-12-23T12:35:00",
-      "departure_to": "Belfast City",
-      "turnaround_minutes": 30
-    },
-    {
-      "arrival_flight_number": "EI3304",
-      "arrival_time": "2026-12-23T13:00:00",
-      "arrival_from": "Dublin",
-      "departure_flight_number": "EI3305",
-      "departure_time": "2026-12-23T13:30:00",
-      "departure_to": "Dublin",
-      "turnaround_minutes": 30
-    },
-    {
-      "arrival_flight_number": "GR501",
-      "arrival_time": "2026-12-23T13:30:00",
-      "arrival_from": "Alderney",
-      "departure_flight_number": "GR502",
-      "departure_time": "2026-12-23T14:45:00",
-      "departure_to": "Alderney",
-      "turnaround_minutes": 75
-    },
-    {
-      "arrival_flight_number": "EZY723",
-      "arrival_time": "2026-12-23T14:25:00",
-      "arrival_from": "Manchester",
-      "departure_flight_number": "EZY724",
-      "departure_time": "2026-12-23T15:05:00",
-      "departure_to": "Manchester",
-      "turnaround_minutes": 40
-    },
     {
       "arrival_flight_number": "EI3606",
       "arrival_time": "2026-12-23T15:40:00",
@@ -346,6 +341,51 @@
       "departure_time": "2026-12-23T20:00:00",
       "departure_to": "Dublin",
       "turnaround_minutes": 35
+    },
+    {
+      "arrival_flight_number": "GR650",
+      "arrival_time": "2026-12-24T07:30:00",
+      "arrival_from": "Guernsey",
+      "departure_flight_number": "GR651",
+      "departure_time": "2026-12-24T08:00:00",
+      "departure_to": "Guernsey",
+      "turnaround_minutes": 30
+    },
+    {
+      "arrival_flight_number": "LM551",
+      "arrival_time": "2026-12-24T07:55:00",
+      "arrival_from": "Jersey",
+      "departure_flight_number": "LM552",
+      "departure_time": "2026-12-24T08:25:00",
+      "departure_to": "Jersey",
+      "turnaround_minutes": 30
+    },
+    {
+      "arrival_flight_number": "KL1069",
+      "arrival_time": "2026-12-24T08:10:00",
+      "arrival_from": "Amsterdam",
+      "departure_flight_number": "KL1070",
+      "departure_time": "2026-12-24T08:40:00",
+      "departure_to": "Amsterdam",
+      "turnaround_minutes": 30
+    },
+    {
+      "arrival_flight_number": "LM321",
+      "arrival_time": "2026-12-24T08:20:00",
+      "arrival_from": "Edinburgh",
+      "departure_flight_number": "LM322",
+      "departure_time": "2026-12-24T09:00:00",
+      "departure_to": "Edinburgh",
+      "turnaround_minutes": 40
+    },
+    {
+      "arrival_flight_number": "EI3300",
+      "arrival_time": "2026-12-24T08:50:00",
+      "arrival_from": "Dublin",
+      "departure_flight_number": "EI3301",
+      "departure_time": "2026-12-24T09:20:00",
+      "departure_to": "Dublin",
+      "turnaround_minutes": 30
     }
   ]
 }

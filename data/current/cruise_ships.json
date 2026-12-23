@@ -1,26 +1,8 @@
 {
-  "fetched_at": "2026-12-22T11:55:04+00:00",
+  "fetched_at": "2026-12-23T11:55:05+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
-    {
-      "ship_name": "BALMORAL",
-      "berth": "101",
-      "arrival": {
-        "date": "2026-12-22",
-        "time": "2026-12-22T06:02:00Z"
-      },
-      "departure": {
-        "date": "2026-12-22",
-        "time": "2026-12-22T17:00:00Z"
-      },
-      "agent": "DENHOLM PORT SERVICES LTD",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:8506294",
-        "cruisemapper_url": null,
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BALMORAL%20cruise%20ship"
-      }
-    },
     {
       "ship_name": "MSC PREZIOSA",
       "berth": "102",
@@ -37,6 +19,24 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "AIDANOVA",
+      "berth": "46",
+      "arrival": {
+        "date": "2026-12-28",
+        "time": "2026-12-28T06:00:00Z"
+      },
+      "departure": {
+        "date": "2026-12-28",
+        "time": "2026-12-28T20:30:00Z"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9781865",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAnova-1854",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDANOVA%20cruise%20ship"
       }
     },
     {
@@ -58,37 +58,15 @@
       }
     },
     {
-      "ship_name": "AIDANOVA",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-28",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "departure": {
-        "date": "2026-12-28",
-        "time": null,
-        "time_label": "TBA"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9781865",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAnova-1854",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDANOVA%20cruise%20ship"
-      }
-    },
-    {
       "ship_name": "AURORA",
       "berth": "106",
       "arrival": {
         "date": "2026-12-29",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-29T06:15:00Z"
       },
       "departure": {
         "date": "2026-12-29",
-        "time": null,
-        "time_label": "TBA"
+        "time": "2026-12-29T16:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
@@ -215,6 +193,46 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9333175",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/Ventura-669",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=VENTURA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "ARCADIA",
+      "berth": "106",
+      "arrival": {
+        "date": "2027-01-06",
+        "time": null,
+        "time_label": "AM"
+      },
+      "departure": {
+        "date": "2027-01-06",
+        "time": null,
+        "time_label": "PM"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9226906",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Arcadia-626",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=ARCADIA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "BALMORAL",
+      "berth": "101",
+      "arrival": {
+        "date": "2027-01-06",
+        "time": null,
+        "time_label": "AM"
+      },
+      "departure": {
+        "date": "2027-01-06",
+        "time": null,
+        "time_label": "PM"
+      },
+      "agent": "DENHOLM PORT SERVICES LTD",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:8506294",
+        "cruisemapper_url": null,
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=BALMORAL%20cruise%20ship"
       }
     }
   ]

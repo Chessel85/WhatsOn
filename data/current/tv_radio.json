@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T14:28:50+00:00",
+  "fetched_at": "2026-12-23T14:11:50+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -9,13 +9,6 @@
       "type": "tv",
       "confidence": "high",
       "new_series": [
-        {
-          "title": "The Secret Diary of Adrian Mole Aged 13 3/4",
-          "series_number": 1,
-          "start_time": "2026-12-22T20:00:00Z",
-          "synopsis": "Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year\u2019s Eve party leads to trouble in his parents\u2019 marriage.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m002zm78"
-        },
         {
           "title": "The Weakest Link",
           "series_number": 6,
@@ -51,6 +44,13 @@
           "start_time": "2026-12-23T21:45:00Z",
           "synopsis": "A special Christmas episode hosted by Strictly winner Chris McCausland, who introduces comedians Scott Bennett and Kyla Cobbler to the stage.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035z1s"
+        },
+        {
+          "title": "The Double Life of Charles Dickens",
+          "series_number": 1,
+          "start_time": "2026-12-29T21:00:00Z",
+          "synopsis": "He created some of the most enduring characters in all of fiction and became the toast of Victorian London. But Charles Dickens was also a man of secrets.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0034dxh"
         }
       ]
     },
@@ -74,13 +74,6 @@
       "type": "radio",
       "confidence": "medium",
       "new_series": [
-        {
-          "title": "A 9/11 Story Omnibus",
-          "series_number": null,
-          "start_time": "2026-12-22T21:00:00Z",
-          "synopsis": "Twenty-five years on from the deadliest terror attack in history, Jane McMullen asks why thousands of grieving families are still fighting for answers.",
-          "url": null
-        },
         {
           "title": "Intrigue",
           "series_number": null,

@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-23T14:48:28+00:00",
+  "fetched_at": "2026-12-24T14:49:01+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 427,
+  "pages_pending": 430,
   "events": [
     {
       "title": "EngineRooms Presents: Paul Oakenfold & Seb Fontaine",
@@ -43,7 +43,7 @@
       "title": "New Year's Eve: Roots & Dub Sound System Meeting",
       "venue": "Papillon",
       "time": "2026-12-31T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/new-years-eve%3a-roots-%26-dub-sound-system-meeting/302274101/",
+      "url": "https://www.visitsouthampton.co.uk/event/new-years-eve%3a-roots-%26-dub-sound-system-meeting/302319101/",
       "source": "visit_southampton"
     },
     {
@@ -471,6 +471,13 @@
       "venue": "O2 Guildhall Southampton",
       "time": "2027-02-01T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/dmas/287746101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Modern Woman",
+      "venue": "Heartbreakers",
+      "time": "2027-02-02T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/modern-woman/294667101/",
       "source": "visit_southampton"
     },
     {
@@ -1167,6 +1174,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Movements",
+      "venue": "Engine Rooms",
+      "time": "2027-03-09T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/movements/295699101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Henge",
       "venue": "The 1865",
       "time": "2027-03-10T19:00:00Z",
@@ -1181,17 +1195,17 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Anna Erhard",
+      "venue": "Papillon",
+      "time": "2027-03-10T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/anna-erhard/296245101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Christina Alden & Alex Patterson",
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-03-10T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/christina-alden-%26-alex-patterson/273363101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "Anna Erhard",
-      "venue": "Papillon",
-      "time": "2027-03-10T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/anna-erhard/296245101/",
       "source": "visit_southampton"
     },
     {
@@ -1262,6 +1276,13 @@
       "venue": "The 1865",
       "time": "2027-03-13T12:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/march-of-the-mods/262604101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Funke and the Two Tone Baby",
+      "venue": "Papillon",
+      "time": "2027-03-13T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/funke-and-the-two-tone-baby/295907101/",
       "source": "visit_southampton"
     },
     {
@@ -1416,6 +1437,20 @@
       "venue": "Heartbreakers",
       "time": "2027-03-23T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/burglar/301076101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Eddie 9V",
+      "venue": "The Brook",
+      "time": "2027-03-24T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/eddie-9v/297626101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "SOFY",
+      "venue": "The Joiners",
+      "time": "2027-03-24T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/sofy/285998101/",
       "source": "visit_southampton"
     }
   ]

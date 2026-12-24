@@ -1,86 +1,8 @@
 {
-  "fetched_at": "2026-12-23T13:36:57+00:00",
+  "fetched_at": "2026-12-24T13:42:42+00:00",
   "source": "hellosouthampton.co.uk, University of Southampton and Visit Southampton",
   "location": "Southampton, UK",
   "events": [
-    {
-      "title": "Ice Skating Southampton: Westquay on Ice",
-      "venue": "Westquay",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/ice-skating-southampton/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Southampton Christmas Market 2026",
-      "venue": "The Bargate and Guildhall",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/southampton-christmas-market/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Christmas Tree Trail 2026 at Lepe Country Park",
-      "venue": "Lepe Country Park",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/christmas-tree-trail-2026-at-lepe-country-park/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Light Up Trails 2026",
-      "venue": "Sir Harold Hillier Gardens",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/light-up-trails-2026/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Christmas Trail 2026: What\u2019s on the Tree!",
-      "venue": "Itchen Valley Country Park",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/christmas-trail-2026-whats-on-the-tree/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Christmas at Paultons 2026",
-      "venue": "Paultons Park",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/christmas-at-paultons/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Christmas at Marwell Zoo 2026",
-      "venue": "Marwell Zoo",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/christmas-at-marwell-zoo/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Family Lantern Parade 2026 at Winchester Cathedral",
-      "venue": "Winchester Cathedral",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/family-lantern-parade-2026-at-winchester-cathedral/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Southampton Snow Windows Trail 2026",
-      "venue": "Southampton City Centre",
-      "time": "2026-12-23T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/southampton-snow-windows-trail/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "Xmas Eve Jolly on Carlton Place",
-      "venue": "Carlton Place",
-      "time": "2026-12-24T00:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/events/annual-events/",
-      "source": "visit_southampton",
-      "all_day": true
-    },
-    {
-      "title": "Santa Fun Run 2026",
-      "venue": "Romsey War Memorial Park",
-      "time": "2026-12-26T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/santa-fun-run-2026-romsey/",
-      "source": "hellosouthampton"
-    },
     {
       "title": "Southampton Christmas Market",
       "venue": "Above Bar Street",
@@ -88,20 +10,6 @@
       "url": "https://www.visitsouthampton.co.uk/events/annual-events/",
       "source": "visit_southampton",
       "all_day": true
-    },
-    {
-      "title": "RevPro Wrestling Southampton",
-      "venue": "The 1865",
-      "time": "2026-12-28T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/revpro-wrestling-southampton/",
-      "source": "hellosouthampton"
-    },
-    {
-      "title": "A Viennese Christmas by Candlelight 2027",
-      "venue": "Winchester Cathedral",
-      "time": "2027-01-02T00:00:00Z",
-      "url": "https://hellosouthampton.co.uk/events/a-viennese-christmas-by-candlelight-2027/",
-      "source": "hellosouthampton"
     }
   ]
 }

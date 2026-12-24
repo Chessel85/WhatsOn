@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T14:11:50+00:00",
+  "fetched_at": "2026-12-24T14:14:01+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -39,13 +39,6 @@
       "confidence": "high",
       "new_series": [
         {
-          "title": "Live at the Apollo",
-          "series_number": 21,
-          "start_time": "2026-12-23T21:45:00Z",
-          "synopsis": "A special Christmas episode hosted by Strictly winner Chris McCausland, who introduces comedians Scott Bennett and Kyla Cobbler to the stage.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035z1s"
-        },
-        {
           "title": "The Double Life of Charles Dickens",
           "series_number": 1,
           "start_time": "2026-12-29T21:00:00Z",
@@ -75,20 +68,6 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "Intrigue",
-          "series_number": null,
-          "start_time": "2026-12-23T09:30:00Z",
-          "synopsis": "Myles Bonnar goes back to the night of the explosion; tracking down three sources, each with unique insight into how the police investigation unfolded.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0nz3cz6"
-        },
-        {
-          "title": "Artworks",
-          "series_number": null,
-          "start_time": "2026-12-23T15:30:00Z",
-          "synopsis": "To mark 100 years of surrealism, Russell Tovey is exploring where this mind-bending art movement came from, where it travelled to, and how it has remained relevant.",
-          "url": "https://www.bbc.co.uk/sounds/play/m0023dqp"
-        },
-        {
           "title": "Doctors On Hold",
           "series_number": 1,
           "start_time": "2026-12-26T23:15:00Z",
@@ -101,6 +80,13 @@
           "start_time": "2026-12-27T15:00:00Z",
           "synopsis": "A naive young woman finds herself in a fairytale marriage to the saturnine Maxim de Winter, and mistress of the great country house of Manderley. What could possibly go wrong?",
           "url": null
+        },
+        {
+          "title": "The Island",
+          "series_number": 1,
+          "start_time": "2026-12-30T23:00:00Z",
+          "synopsis": "Stephen Mangan washes up on the actual island from Desert Island Discs. He is not alone. Living there is every former guest of the show - and it\u2019s all gone a bit Lord of the Flies.",
+          "url": "https://www.bbc.co.uk/sounds/play/p0knv9pp"
         }
       ]
     },

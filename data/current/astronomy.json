@@ -1,21 +1,8 @@
 {
-  "fetched_at": "2026-12-24T12:23:00+00:00",
+  "fetched_at": "2026-12-25T12:08:16+00:00",
   "source": "https://sunrisesunset.io/",
   "location": "Southampton, UK",
   "days": [
-    {
-      "date": "2026-12-24",
-      "sunrise": "2026-12-24T08:05:59+00:00",
-      "sunset": "2026-12-24T16:04:26+00:00",
-      "day_length": {
-        "hours": 7,
-        "minutes": 58
-      },
-      "moonrise": "2026-12-24T16:17:17+00:00",
-      "moonset": "2026-12-24T08:58:00+00:00",
-      "moon_phase": "Full Moon",
-      "moon_illumination_percent": 99.61
-    },
     {
       "date": "2026-12-25",
       "sunrise": "2026-12-25T08:06:20+00:00",
@@ -93,21 +80,34 @@
       "moonset": "2026-12-30T11:15:40+00:00",
       "moon_phase": "Last Quarter",
       "moon_illumination_percent": 53.2
+    },
+    {
+      "date": "2026-12-31",
+      "sunrise": "2026-12-31T08:07:14+00:00",
+      "sunset": "2026-12-31T16:10:09+00:00",
+      "day_length": {
+        "hours": 8,
+        "minutes": 3
+      },
+      "moonrise": "2026-12-31T00:49:48+00:00",
+      "moonset": "2026-12-31T11:29:17+00:00",
+      "moon_phase": "Last Quarter",
+      "moon_illumination_percent": 42.81
     }
   ],
   "moon_apsis": {
     "type": "apogee",
-    "date": "2027-01-07T08:24:55Z",
-    "days_until": 14
+    "date": "2027-01-07T08:24:56Z",
+    "days_until": 13
   },
   "earth_apsis": {
     "type": "perihelion",
     "date": "2027-01-03T02:40:42Z",
-    "days_until": 10
+    "days_until": 9
   },
   "next_solstice_equinox": {
     "name": "Vernal Equinox",
     "date": "2027-03-20T20:24:41Z",
-    "days_until": 86
+    "days_until": 85
   }
 }

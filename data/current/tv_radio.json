@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T14:14:01+00:00",
+  "fetched_at": "2026-12-25T14:10:50+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -103,13 +103,6 @@
       "type": "tv",
       "confidence": "low",
       "new_series": [
-        {
-          "title": "Royal Carols: Together at Christmas",
-          "series_number": 2026,
-          "start_time": "2026-12-24T19:25:00Z",
-          "synopsis": "HRH The Princess of Wales welcomes guests to Westminster Abbey for a special Christmas carol service featuring musical performances, inspiring readings and poignant films.",
-          "url": "https://www.tvmaze.com/episodes/3816399/royal-carols-together-at-christmas-2026-12-24-2026"
-        },
         {
           "title": "Ant & Dec's Limitless Win",
           "series_number": 6,

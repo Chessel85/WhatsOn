@@ -1,17 +1,7 @@
 {
-  "fetched_at": "2026-12-26T15:23:08+00:00",
+  "fetched_at": "2026-12-26T19:45:45+00:00",
   "source": "Southampton Airport",
   "arrivals": [
-    {
-      "time": "2026-12-26T12:05:00",
-      "scheduled_time": "2026-12-26T12:05:00",
-      "flight_number": "EI3604",
-      "airline": "Aer Lingus",
-      "status": "Arrived 11:51. Bags at carousel 3",
-      "distance_miles": null,
-      "from": "Belfast City",
-      "from_code": "BHD"
-    },
     {
       "time": "2026-12-26T14:40:00",
       "scheduled_time": "2026-12-26T14:40:00",
@@ -27,7 +17,7 @@
       "scheduled_time": "2026-12-26T16:50:00",
       "flight_number": "KL1071",
       "airline": "KLM",
-      "status": "Scheduled",
+      "status": "Arrived 17:07. Bags at carousel 2",
       "distance_miles": null,
       "from": "Amsterdam",
       "from_code": "AMS"
@@ -37,7 +27,7 @@
       "scheduled_time": "2026-12-26T19:20:00",
       "flight_number": "LM557",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Arrived 19:06. Bags at carousel 1",
       "distance_miles": null,
       "from": "Jersey",
       "from_code": "JER"
@@ -45,53 +35,31 @@
     {
       "time": "2026-12-26T19:25:00",
       "scheduled_time": "2026-12-26T19:25:00",
-      "flight_number": "GR658",
-      "airline": "Aurigny",
-      "status": "Scheduled",
+      "flight_number": "LM329",
+      "airline": "Loganair",
+      "status": "Arrived 18:54. Bags at carousel 3",
       "distance_miles": null,
-      "from": "Guernsey",
-      "from_code": "GCI"
+      "from": "Edinburgh",
+      "from_code": "EDI"
     },
     {
       "time": "2026-12-26T19:25:00",
       "scheduled_time": "2026-12-26T19:25:00",
-      "flight_number": "LM329",
-      "airline": "Loganair",
-      "status": "Scheduled",
+      "flight_number": "GR658",
+      "airline": "Aurigny",
+      "status": "Arrived 18:59",
       "distance_miles": null,
-      "from": "Edinburgh",
-      "from_code": "EDI"
+      "from": "Guernsey",
+      "from_code": "GCI"
     }
   ],
   "departures": [
-    {
-      "time": "2026-12-26T09:25:00",
-      "scheduled_time": "2026-12-26T09:25:00",
-      "flight_number": "KL1068",
-      "airline": "KLM",
-      "status": "Airborne 09:25",
-      "distance_miles": null,
-      "to": "Amsterdam",
-      "to_code": "AMS",
-      "check_in_desk": "12-13"
-    },
-    {
-      "time": "2026-12-26T12:35:00",
-      "scheduled_time": "2026-12-26T12:35:00",
-      "flight_number": "EI3605",
-      "airline": "Aer Lingus",
-      "status": "Airborne 12:42",
-      "distance_miles": null,
-      "to": "Belfast City",
-      "to_code": "BHD",
-      "check_in_desk": "08-09"
-    },
     {
       "time": "2026-12-26T15:25:00",
       "scheduled_time": "2026-12-26T15:25:00",
       "flight_number": "EZS1586",
       "airline": "easyJet",
-      "status": "Boarding at Gate 3",
+      "status": "Airborne 16:20",
       "distance_miles": null,
       "to": "Geneva",
       "to_code": "GVA",
@@ -102,7 +70,7 @@
       "scheduled_time": "2026-12-26T17:20:00",
       "flight_number": "KL1072",
       "airline": "KLM",
-      "status": "Check In Open  Desks 12-13",
+      "status": "Airborne 17:46",
       "distance_miles": null,
       "to": "Amsterdam",
       "to_code": "AMS",
@@ -113,45 +81,36 @@
       "scheduled_time": "2026-12-26T19:50:00",
       "flight_number": "LM558",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Boarding at Gate 8",
       "distance_miles": null,
       "to": "Jersey",
       "to_code": "JER",
-      "check_in_desk": null
+      "check_in_desk": "14-15"
     },
     {
       "time": "2026-12-26T19:55:00",
       "scheduled_time": "2026-12-26T19:55:00",
       "flight_number": "GR659",
       "airline": "Aurigny",
-      "status": "Scheduled",
+      "status": "Gate Closed",
       "distance_miles": null,
       "to": "Guernsey",
       "to_code": "GCI",
-      "check_in_desk": null
+      "check_in_desk": "17"
     },
     {
       "time": "2026-12-26T19:55:00",
       "scheduled_time": "2026-12-26T19:55:00",
       "flight_number": "LM328",
       "airline": "Loganair",
-      "status": "Scheduled",
+      "status": "Final Call to Gate 3",
       "distance_miles": null,
       "to": "Edinburgh",
       "to_code": "EDI",
-      "check_in_desk": null
+      "check_in_desk": "14-15"
     }
   ],
   "rotations": [
-    {
-      "arrival_flight_number": "EI3604",
-      "arrival_time": "2026-12-26T12:05:00",
-      "arrival_from": "Belfast City",
-      "departure_flight_number": "EI3605",
-      "departure_time": "2026-12-26T12:35:00",
-      "departure_to": "Belfast City",
-      "turnaround_minutes": 30
-    },
     {
       "arrival_flight_number": "EZS1585",
       "arrival_time": "2026-12-26T14:40:00",

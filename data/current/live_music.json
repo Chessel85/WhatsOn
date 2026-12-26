@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-25T14:43:01+00:00",
+  "fetched_at": "2026-12-26T14:07:40+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 426,
+  "pages_pending": 425,
   "events": [
     {
       "title": "EngineRooms Presents: Paul Oakenfold & Seb Fontaine",
@@ -1363,6 +1363,13 @@
       "source": "visit_southampton"
     },
     {
+      "title": "Limped Bizkit (tribute)",
+      "venue": "The Brook",
+      "time": "2027-03-19T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/limped-bizkit-(tribute)/301870101/",
+      "source": "visit_southampton"
+    },
+    {
       "title": "Jason and the Argonauts",
       "venue": "Mayflower Studios",
       "time": "2027-03-20T15:00:00Z",
@@ -1458,6 +1465,27 @@
       "venue": "The Joiners",
       "time": "2027-03-24T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/sofy/285998101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "UK Subs",
+      "venue": "The 1865",
+      "time": "2027-03-26T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/uk-subs/291852101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Wran",
+      "venue": "Heartbreakers",
+      "time": "2027-03-26T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-wran/299975101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Soulcatchers",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-03-26T19:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-soulcatchers/284486101/",
       "source": "visit_southampton"
     }
   ]

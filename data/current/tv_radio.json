@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T14:10:50+00:00",
+  "fetched_at": "2026-12-26T13:36:09+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -10,25 +10,32 @@
       "confidence": "high",
       "new_series": [
         {
-          "title": "The Weakest Link",
-          "series_number": 6,
-          "start_time": "2026-12-25T16:35:00Z",
-          "synopsis": "Leigh Francis, Gethin Jones, Ruth Langsford, Chris McCausland, Megan McKenna, Balvinder Sopal, Issra Wiheba and Jake Wood compete to be the strongest link and win up to \u00a350,000 for a chosen charity.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0033qgx"
-        },
-        {
-          "title": "Call the Midwife: Sisters in Arms",
-          "series_number": 1,
-          "start_time": "2026-12-25T20:10:00Z",
-          "synopsis": "On the eve of war, Nonnatus House welcomes two new midwives. Sister Monica Joan takes charge when the children of Poplar are evacuated.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m002zm8w"
-        },
-        {
           "title": "A Tale of Two Cities",
           "series_number": 1,
           "start_time": "2026-12-27T21:00:00Z",
           "synopsis": "1782. Injured French activist Charles Darnay delivers a cryptic message to impetuous Lucie Manette in London but is arrested as a spy. She badgers irregular lawyer Sydney Carton to defend him.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0033nbr"
+        },
+        {
+          "title": "The Traitors",
+          "series_number": 5,
+          "start_time": "2027-01-01T20:00:00Z",
+          "synopsis": "Claudia Winkleman greets 23 players as they arrive at a beautiful castle in the Scottish Highlands to take on the ultimate game of detection, backstabbing and trust.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zy5"
+        },
+        {
+          "title": "The Traitors: Uncloaked",
+          "series_number": 5,
+          "start_time": "2027-01-01T21:05:00Z",
+          "synopsis": "Ed Gamble unpacks all the latest drama from the first episode of series 5 with former players and celebrity fans of the show.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zy8"
+        },
+        {
+          "title": "Doctor Foster",
+          "series_number": 3,
+          "start_time": "2027-01-01T21:30:00Z",
+          "synopsis": "Over ten years have passed since Dr Gemma Foster\u2019s 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035xyq"
         }
       ]
     },
@@ -87,6 +94,13 @@
           "start_time": "2026-12-30T23:00:00Z",
           "synopsis": "Stephen Mangan washes up on the actual island from Desert Island Discs. He is not alone. Living there is every former guest of the show - and it\u2019s all gone a bit Lord of the Flies.",
           "url": "https://www.bbc.co.uk/sounds/play/p0knv9pp"
+        },
+        {
+          "title": "Limelight",
+          "series_number": null,
+          "start_time": "2027-01-01T14:15:00Z",
+          "synopsis": "Three criminology students are handed a missing person case to investigate and tasked with one goal - find Alison Orr.",
+          "url": null
         }
       ]
     },

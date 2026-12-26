@@ -655,3 +655,4 @@ fetched_at,temperature_c,feels_like_c,condition,wind_speed_mph,precipitation_mm
 2026-12-25T02:39:00+00:00,12.7,11.4,Overcast,7.4,0.0
 2026-12-25T10:45:28+00:00,12.6,10.9,Overcast,7.6,0.0
 2026-12-25T23:01:56+00:00,12.5,11.3,Overcast,6.9,0.0
+2026-12-26T03:06:59+00:00,12.0,9.5,Light drizzle,11.2,0.3

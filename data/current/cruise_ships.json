@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T11:55:05+00:00",
+  "fetched_at": "2026-12-27T09:55:37+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
@@ -229,6 +229,66 @@
         "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9595321",
         "cruisemapper_url": "https://www.cruisemapper.com/ships/MSC-Preziosa-788",
         "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=MSC%20PREZIOSA%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "QUEEN ANNE",
+      "berth": "46",
+      "arrival": {
+        "date": "2027-01-10",
+        "time": null,
+        "time_label": "AM"
+      },
+      "departure": {
+        "date": "2027-01-10",
+        "time": null,
+        "time_label": "PM"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9839399",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Anne-2141",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20ANNE%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "QUEEN MARY 2",
+      "berth": "38/9",
+      "arrival": {
+        "date": "2027-01-10",
+        "time": null,
+        "time_label": "AM"
+      },
+      "departure": {
+        "date": "2027-01-11",
+        "time": null,
+        "time_label": "PM"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9241061",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Mary-2-721",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20MARY%202%20cruise%20ship"
+      }
+    },
+    {
+      "ship_name": "QUEEN VICTORIA",
+      "berth": "106",
+      "arrival": {
+        "date": "2027-01-10",
+        "time": null,
+        "time_label": "AM"
+      },
+      "departure": {
+        "date": "2027-01-10",
+        "time": null,
+        "time_label": "PM"
+      },
+      "agent": "CARNIVAL UK",
+      "links": {
+        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9320556",
+        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
+        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20VICTORIA%20cruise%20ship"
       }
     }
   ]

@@ -1,16 +1,9 @@
 {
-  "fetched_at": "2026-12-26T14:07:40+00:00",
+  "fetched_at": "2026-12-27T14:24:08+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 425,
+  "pages_pending": 427,
   "events": [
-    {
-      "title": "EngineRooms Presents: Paul Oakenfold & Seb Fontaine",
-      "venue": "Engine Rooms",
-      "time": "2026-12-26T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/enginerooms-presents%3a-paul-oakenfold-%26-seb-fontaine/294170101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Changing Colours Jazz Orchestra Presents: \u2019Twixmas Swing Time Show\u2019",
       "venue": "Hanger Farm Arts Centre",
@@ -1486,6 +1479,27 @@
       "venue": "Hanger Farm Arts Centre",
       "time": "2027-03-26T19:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/the-soulcatchers/284486101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Covers Triple Bill",
+      "venue": "Engine Rooms",
+      "time": "2027-03-27T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/covers-triple-bill/270384101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Dirty DC: AC/DC Tribute",
+      "venue": "The Brook",
+      "time": "2027-03-27T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/dirty-dc%3a-ac-dc-tribute/260328101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Lostalone",
+      "venue": "The Joiners",
+      "time": "2027-03-27T19:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/lostalone/296247101/",
       "source": "visit_southampton"
     }
   ]

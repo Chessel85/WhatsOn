@@ -1,15 +1,6 @@
 {
-  "fetched_at": "2026-12-26T12:52:01+00:00",
+  "fetched_at": "2026-12-27T13:02:34+00:00",
   "source": "hellosouthampton.co.uk, University of Southampton and Visit Southampton",
   "location": "Southampton, UK",
-  "events": [
-    {
-      "title": "Southampton Christmas Market",
-      "venue": "Above Bar Street",
-      "time": "2026-12-27T00:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/events/annual-events/",
-      "source": "visit_southampton",
-      "all_day": true
-    }
-  ]
+  "events": []
 }

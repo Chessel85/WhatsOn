@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T13:36:09+00:00",
+  "fetched_at": "2026-12-27T13:49:06+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -75,13 +75,6 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "Doctors On Hold",
-          "series_number": 1,
-          "start_time": "2026-12-26T23:15:00Z",
-          "synopsis": "4 Extra Debut. Two GPs find grim humour in the struggle to treat patients with few resources and mostly via the phone. Phil Hammond and Tony Gardner in a new sitcom in today's NHS.",
-          "url": "https://www.bbc.co.uk/sounds/play/m002pqm3"
-        },
-        {
           "title": "Drama on 4",
           "series_number": null,
           "start_time": "2026-12-27T15:00:00Z",
@@ -118,11 +111,25 @@
       "confidence": "low",
       "new_series": [
         {
-          "title": "Ant & Dec's Limitless Win",
-          "series_number": 6,
-          "start_time": "2026-12-26T20:00:00Z",
-          "synopsis": "The duo sprinkle some Christmas magic in this festive episode as two unsuspecting audience members are invited to take on the Limitless ladder alongside surprise celebrity team-mates. Emergency call operator Karen, who has helped raise vital funds for the hospice that cared for her son throughout his life, plays with Joel Dommett, who is a patron of the hospice. Then dance fanatic Millie, who goes the extra mile in her job supporting vulnerable young adults and children, is joined by Oti Mabuse.",
-          "url": "https://www.tvmaze.com/episodes/3860513/ant-decs-limitless-win-6x01-christmas-special-2026"
+          "title": "Holey Moley",
+          "series_number": 1,
+          "start_time": "2027-01-02T18:00:00Z",
+          "synopsis": "The duo invite eight contestants to take on a supersized crazy golf course, on which they are tested in more ways than one across three action-packed rounds. They tackle a series of visually jaw-dropping holes filled with ridiculous obstacles, unimaginable putts and surprise special guests, but only one will be crowned the week's champion and win \u00a310,000.",
+          "url": "https://www.tvmaze.com/episodes/3855934/holey-moley-1x01-episode-1"
+        },
+        {
+          "title": "The Masked Singer",
+          "series_number": 8,
+          "start_time": "2027-01-02T19:00:00Z",
+          "synopsis": "Joel Dommett hosts the singing contest - and this time two rival panels must guess the famous faces performing behind elaborate costumes. The Legends team of Jonathan Ross, Davina McCall and Mo Gilligan competes against Alan Carr, Stacey Solomon and Paloma Faith of the Wildcards, with the first six masked singers battling it out being Doner Kebab, Stink Bug, Red Herring, Dandelion, Hashtag and Pick 'n' Mix.",
+          "url": "https://www.tvmaze.com/episodes/3868415/the-masked-singer-8x01-episode-1"
+        },
+        {
+          "title": "Romesh Ranganathan's Parents' Evening",
+          "series_number": 3,
+          "start_time": "2027-01-02T21:30:00Z",
+          "synopsis": "Alastair Campbell and his comedian daughter Grace, Lucy Beaumont and her mum Gill Adams, and Ainsley Harriott and his daughter Maddie face off in the comedy game show. Romesh's mum Shanthi tries to get a vibe going with Ainsley Harriott, much to the embarrassment of her son and Maddie, while Alastair shows how unbelievably competitive he is, and Lucy and Gill treat Romesh to some of the strangest anecdotes that have ever hit Parents' Evening.",
+          "url": "https://www.tvmaze.com/episodes/3868416/romesh-ranganathans-parents-evening-3x01-episode-1"
         }
       ]
     }

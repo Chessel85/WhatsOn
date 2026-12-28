@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T13:49:06+00:00",
+  "fetched_at": "2026-12-28T17:05:15+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -9,13 +9,6 @@
       "type": "tv",
       "confidence": "high",
       "new_series": [
-        {
-          "title": "A Tale of Two Cities",
-          "series_number": 1,
-          "start_time": "2026-12-27T21:00:00Z",
-          "synopsis": "1782. Injured French activist Charles Darnay delivers a cryptic message to impetuous Lucie Manette in London but is arrested as a spy. She badgers irregular lawyer Sydney Carton to defend him.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0033nbr"
-        },
         {
           "title": "The Traitors",
           "series_number": 5,
@@ -51,6 +44,13 @@
           "start_time": "2026-12-29T21:00:00Z",
           "synopsis": "He created some of the most enduring characters in all of fiction and became the toast of Victorian London. But Charles Dickens was also a man of secrets.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0034dxh"
+        },
+        {
+          "title": "Rob and Rylan's Greek Odyssey",
+          "series_number": 1,
+          "start_time": "2027-01-03T21:00:00Z",
+          "synopsis": "Rob Rinder and Rylan Clark kick off their Greek odyssey with a quest for happiness, from the dance floors of Mykonos to the laid-back life of Ikaria.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m002xhvh"
         }
       ]
     },
@@ -74,13 +74,6 @@
       "type": "radio",
       "confidence": "medium",
       "new_series": [
-        {
-          "title": "Drama on 4",
-          "series_number": null,
-          "start_time": "2026-12-27T15:00:00Z",
-          "synopsis": "A naive young woman finds herself in a fairytale marriage to the saturnine Maxim de Winter, and mistress of the great country house of Manderley. What could possibly go wrong?",
-          "url": null
-        },
         {
           "title": "The Island",
           "series_number": 1,

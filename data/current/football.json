@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T13:55:31+00:00",
+  "fetched_at": "2026-12-28T17:12:25+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -831,7 +831,7 @@
       "name": "Eastleigh FC",
       "league": {
         "competition": "National League",
-        "position": 12,
+        "position": 14,
         "points": 31,
         "played": 24,
         "remaining": 22

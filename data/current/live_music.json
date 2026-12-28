@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-27T14:24:08+00:00",
+  "fetched_at": "2026-12-28T17:39:19+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 427,
+  "pages_pending": 435,
   "events": [
     {
       "title": "Changing Colours Jazz Orchestra Presents: \u2019Twixmas Swing Time Show\u2019",
@@ -1500,6 +1500,13 @@
       "venue": "The Joiners",
       "time": "2027-03-27T19:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/lostalone/296247101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "The Showhawk Duo",
+      "venue": "The Brook",
+      "time": "2027-03-28T18:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/the-showhawk-duo/269974101/",
       "source": "visit_southampton"
     }
   ]

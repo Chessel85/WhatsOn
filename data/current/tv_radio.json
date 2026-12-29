@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T17:05:15+00:00",
+  "fetched_at": "2026-12-29T15:19:17+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -29,6 +29,41 @@
           "start_time": "2027-01-01T21:30:00Z",
           "synopsis": "Over ten years have passed since Dr Gemma Foster\u2019s 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035xyq"
+        },
+        {
+          "title": "Rip Off Britain",
+          "series_number": 19,
+          "start_time": "2027-01-04T10:45:00Z",
+          "synopsis": "After dating sites matched a woman from Greater Manchester with four scammers, the team investigates if online platforms are doing enough to keep users safe.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036dzb"
+        },
+        {
+          "title": "Lost and Found in the Lakes",
+          "series_number": 3,
+          "start_time": "2027-01-04T14:00:00Z",
+          "synopsis": "The team searches for a newlywed's lost ring. Blacksmith Ollie transforms rescued metal into art, and our experts take on an international hunt to reunite a drone with its owner.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035y6m"
+        },
+        {
+          "title": "I Escaped to the Country",
+          "series_number": 11,
+          "start_time": "2027-01-04T15:00:00Z",
+          "synopsis": "Jules Hudson catches up with a cycling champion and his wife transforming their new Cumbrian home, and Sonali Shah visits Canadians who've found their ancestral roots in Scotland.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036dzf"
+        },
+        {
+          "title": "The Repair Shop on the Road",
+          "series_number": 3,
+          "start_time": "2027-01-04T15:45:00Z",
+          "synopsis": "Experts help save a dragon boat for a Liverpool breast cancer survivors' team. Brenton restores a family calendar, and Will tries the ancient craft of barrel making.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00365j3"
+        },
+        {
+          "title": "Silent Witness",
+          "series_number": 30,
+          "start_time": "2027-01-04T21:00:00Z",
+          "synopsis": "As a nationwide internet outage spreads and communications go dark across the UK, a mutilated body in a rural field draws the team towards a doomsday group with strong views on who deserves to live.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035y6c"
         }
       ]
     },
@@ -51,6 +86,13 @@
           "start_time": "2027-01-03T21:00:00Z",
           "synopsis": "Rob Rinder and Rylan Clark kick off their Greek odyssey with a quest for happiness, from the dance floors of Mykonos to the laid-back life of Ikaria.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m002xhvh"
+        },
+        {
+          "title": "Matt Baker: Life with Dogs",
+          "series_number": 1,
+          "start_time": "2027-01-04T18:30:00Z",
+          "synopsis": "Matt helps young collie Dilly and joins Rex on an otter search to discover how clear communication and an understanding of a dog\u2019s instincts can build a working partnership.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036dlf"
         }
       ]
     },
@@ -86,6 +128,20 @@
           "series_number": null,
           "start_time": "2027-01-01T14:15:00Z",
           "synopsis": "Three criminology students are handed a missing person case to investigate and tasked with one goal - find Alison Orr.",
+          "url": null
+        },
+        {
+          "title": "How Did We Get Here?",
+          "series_number": null,
+          "start_time": "2027-01-04T09:00:00Z",
+          "synopsis": "Ben Wright and guests trace the development of the welfare state, from the 1601 Poor Law, through the Victorian workhouses to the brink of the First World War.",
+          "url": null
+        },
+        {
+          "title": "Just a Minute",
+          "series_number": 98,
+          "start_time": "2027-01-04T18:30:00Z",
+          "synopsis": "Paul takes on Bob\u2019s your uncle and Emma reveals her favourite detective.",
           "url": null
         }
       ]

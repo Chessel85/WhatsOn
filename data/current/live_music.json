@@ -1,16 +1,9 @@
 {
-  "fetched_at": "2026-12-28T17:39:19+00:00",
+  "fetched_at": "2026-12-29T15:50:29+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 435,
+  "pages_pending": 432,
   "events": [
-    {
-      "title": "Changing Colours Jazz Orchestra Presents: \u2019Twixmas Swing Time Show\u2019",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-28T14:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/changing-colours-jazz-orchestra-presents%3a-%e2%80%99twixmas-swing-time-show%e2%80%99/272822101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Maquee Square Heroes: A Tribute to Fish-Era Marillion",
       "venue": "Hanger Farm Arts Centre",

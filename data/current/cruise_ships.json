@@ -1,50 +1,14 @@
 {
-  "fetched_at": "2026-12-28T11:55:05+00:00",
+  "fetched_at": "2026-12-29T11:55:04+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
-    {
-      "ship_name": "AIDANOVA",
-      "berth": "46",
-      "arrival": {
-        "date": "2026-12-28",
-        "time": "2026-12-28T06:30:00Z"
-      },
-      "departure": {
-        "date": "2026-12-28",
-        "time": "2026-12-28T20:30:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9781865",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/AIDAnova-1854",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=AIDANOVA%20cruise%20ship"
-      }
-    },
-    {
-      "ship_name": "QUEEN VICTORIA",
-      "berth": "106",
-      "arrival": {
-        "date": "2026-12-28",
-        "time": "2026-12-28T06:07:00Z"
-      },
-      "departure": {
-        "date": "2026-12-28",
-        "time": "2026-12-28T16:00:00Z"
-      },
-      "agent": "CARNIVAL UK",
-      "links": {
-        "marinetraffic_url": "https://www.marinetraffic.com/en/ais/details/ships/imo:9320556",
-        "cruisemapper_url": "https://www.cruisemapper.com/ships/Queen-Victoria-630",
-        "wikipedia_search_url": "https://en.wikipedia.org/w/index.php?search=QUEEN%20VICTORIA%20cruise%20ship"
-      }
-    },
     {
       "ship_name": "AURORA",
       "berth": "106",
       "arrival": {
         "date": "2026-12-29",
-        "time": "2026-12-29T06:15:00Z"
+        "time": "2026-12-29T06:36:00Z"
       },
       "departure": {
         "date": "2026-12-29",
@@ -62,13 +26,11 @@
       "berth": "102",
       "arrival": {
         "date": "2027-01-01",
-        "time": null,
-        "time_label": "AM"
+        "time": "2027-01-01T06:15:00Z"
       },
       "departure": {
         "date": "2027-01-01",
-        "time": null,
-        "time_label": "PM"
+        "time": "2027-01-01T20:00:00Z"
       },
       "agent": "DENHOLM PORT SERVICES LTD",
       "links": {
@@ -136,13 +98,11 @@
       "berth": "46",
       "arrival": {
         "date": "2027-01-04",
-        "time": null,
-        "time_label": "AM"
+        "time": "2027-01-04T05:30:00Z"
       },
       "departure": {
         "date": "2027-01-04",
-        "time": null,
-        "time_label": "PM"
+        "time": "2027-01-04T21:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
@@ -156,13 +116,11 @@
       "berth": "106",
       "arrival": {
         "date": "2027-01-04",
-        "time": null,
-        "time_label": "AM"
+        "time": "2027-01-04T05:30:00Z"
       },
       "departure": {
         "date": "2027-01-04",
-        "time": null,
-        "time_label": "PM"
+        "time": "2027-01-04T16:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {

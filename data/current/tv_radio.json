@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T15:19:17+00:00",
+  "fetched_at": "2026-12-30T14:37:51+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -74,13 +74,6 @@
       "confidence": "high",
       "new_series": [
         {
-          "title": "The Double Life of Charles Dickens",
-          "series_number": 1,
-          "start_time": "2026-12-29T21:00:00Z",
-          "synopsis": "He created some of the most enduring characters in all of fiction and became the toast of Victorian London. But Charles Dickens was also a man of secrets.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0034dxh"
-        },
-        {
           "title": "Rob and Rylan's Greek Odyssey",
           "series_number": 1,
           "start_time": "2027-01-03T21:00:00Z",
@@ -93,6 +86,13 @@
           "start_time": "2027-01-04T18:30:00Z",
           "synopsis": "Matt helps young collie Dilly and joins Rex on an otter search to discover how clear communication and an understanding of a dog\u2019s instincts can build a working partnership.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0036dlf"
+        },
+        {
+          "title": "Rick Stein's Australia",
+          "series_number": 2,
+          "start_time": "2027-01-05T19:00:00Z",
+          "synopsis": "Rick explores Victoria\u2019s High Country, from horsemanship and Ned Kelly\u2019s legacy to bushcraft, wildlife rescue, indigenous farming and abalone diving.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036cn8"
         }
       ]
     },
@@ -179,6 +179,13 @@
           "start_time": "2027-01-02T21:30:00Z",
           "synopsis": "Alastair Campbell and his comedian daughter Grace, Lucy Beaumont and her mum Gill Adams, and Ainsley Harriott and his daughter Maddie face off in the comedy game show. Romesh's mum Shanthi tries to get a vibe going with Ainsley Harriott, much to the embarrassment of her son and Maddie, while Alastair shows how unbelievably competitive he is, and Lucy and Gill treat Romesh to some of the strangest anecdotes that have ever hit Parents' Evening.",
           "url": "https://www.tvmaze.com/episodes/3868416/romesh-ranganathans-parents-evening-3x01-episode-1"
+        },
+        {
+          "title": "Millionaire Hot Seat",
+          "series_number": 3,
+          "start_time": "2027-01-04T19:30:00Z",
+          "synopsis": "Jeremy Clarkson returns with the quiz as six more hopefuls compete for \u00a31 million, with only one player at a time able to take a place in the Hot Seat and answer multiple-choice questions to work the way up the Money Ladder. Each question is against the clock and if a player gets one wrong they are eliminated, the top prize drops, and the next player takes their place.",
+          "url": "https://www.tvmaze.com/episodes/3875556/millionaire-hot-seat-3x01-episode-1"
         }
       ]
     }

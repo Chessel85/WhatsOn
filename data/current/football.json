@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T15:24:09+00:00",
+  "fetched_at": "2026-12-30T14:40:36+00:00",
   "source": "ESPN",
   "season_start": "2026-08-01",
   "season_end": "2027-07-31",
@@ -9,10 +9,10 @@
       "name": "Southampton FC",
       "league": {
         "competition": "Championship",
-        "position": 8,
+        "position": 10,
         "points": 35,
-        "played": 23,
-        "remaining": 23
+        "played": 24,
+        "remaining": 22
       },
       "cups": [
         {
@@ -25,13 +25,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-29T20:15Z",
-          "opponent": "West Ham United",
-          "home_away": "home",
-          "venue": "St. Mary's Stadium",
-          "competition": "Championship"
-        },
         {
           "date": "2027-01-01T15:00Z",
           "opponent": "Cardiff City",
@@ -444,6 +437,16 @@
           "goals_for": 1,
           "goals_against": 2,
           "outcome": "L"
+        },
+        {
+          "date": "2026-12-29T20:15Z",
+          "opponent": "West Ham United",
+          "home_away": "home",
+          "venue": "St. Mary's Stadium",
+          "competition": "Championship",
+          "goals_for": 0,
+          "goals_against": 3,
+          "outcome": "L"
         }
       ]
     },
@@ -831,10 +834,10 @@
       "name": "Eastleigh FC",
       "league": {
         "competition": "National League",
-        "position": 14,
-        "points": 31,
-        "played": 24,
-        "remaining": 22
+        "position": 15,
+        "points": 32,
+        "played": 25,
+        "remaining": 21
       },
       "cups": [
         {
@@ -843,13 +846,6 @@
         }
       ],
       "fixtures": [
-        {
-          "date": "2026-12-29T19:45Z",
-          "opponent": "Wealdstone",
-          "home_away": "away",
-          "venue": "Grosvenor Vale",
-          "competition": "National League"
-        },
         {
           "date": "2027-01-02T15:00Z",
           "opponent": "Boston United",
@@ -1248,6 +1244,16 @@
           "goals_for": 1,
           "goals_against": 0,
           "outcome": "W"
+        },
+        {
+          "date": "2026-12-29T19:45Z",
+          "opponent": "Wealdstone",
+          "home_away": "away",
+          "venue": "Grosvenor Vale",
+          "competition": "National League",
+          "goals_for": 1,
+          "goals_against": 1,
+          "outcome": "D"
         }
       ]
     }

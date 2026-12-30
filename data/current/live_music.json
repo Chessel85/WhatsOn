@@ -1,16 +1,9 @@
 {
-  "fetched_at": "2026-12-29T15:50:29+00:00",
+  "fetched_at": "2026-12-30T15:05:15+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 432,
+  "pages_pending": 434,
   "events": [
-    {
-      "title": "Maquee Square Heroes: A Tribute to Fish-Era Marillion",
-      "venue": "Hanger Farm Arts Centre",
-      "time": "2026-12-29T19:30:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/maquee-square-heroes%3a-a-tribute-to-fish-era-marillion/273376101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Not New Year?",
       "venue": "The 1865",
@@ -1500,6 +1493,13 @@
       "venue": "The Brook",
       "time": "2027-03-28T18:30:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/the-showhawk-duo/269974101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Meryl Streek",
+      "venue": "The Joiners",
+      "time": "2027-03-30T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/meryl-streek/299137101/",
       "source": "visit_southampton"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T14:37:51+00:00",
+  "fetched_at": "2026-12-31T14:48:39+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -15,13 +15,6 @@
           "start_time": "2027-01-01T20:00:00Z",
           "synopsis": "Claudia Winkleman greets 23 players as they arrive at a beautiful castle in the Scottish Highlands to take on the ultimate game of detection, backstabbing and trust.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035zy5"
-        },
-        {
-          "title": "The Traitors: Uncloaked",
-          "series_number": 5,
-          "start_time": "2027-01-01T21:05:00Z",
-          "synopsis": "Ed Gamble unpacks all the latest drama from the first episode of series 5 with former players and celebrity fans of the show.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zy8"
         },
         {
           "title": "Doctor Foster",
@@ -64,6 +57,13 @@
           "start_time": "2027-01-04T21:00:00Z",
           "synopsis": "As a nationwide internet outage spreads and communications go dark across the UK, a mutilated body in a rural field draws the team towards a doomsday group with strong views on who deserves to live.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035y6c"
+        },
+        {
+          "title": "Better Later",
+          "series_number": 1,
+          "start_time": "2027-01-06T21:30:00Z",
+          "synopsis": "Clive and Shelley Anne meet at a knee trauma clinic. He\u2019s in pain, and so is she. That\u2019s all they have in common. Can she survive a day in his company?",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00362px"
         }
       ]
     },
@@ -117,13 +117,6 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "The Island",
-          "series_number": 1,
-          "start_time": "2026-12-30T23:00:00Z",
-          "synopsis": "Stephen Mangan washes up on the actual island from Desert Island Discs. He is not alone. Living there is every former guest of the show - and it\u2019s all gone a bit Lord of the Flies.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0knv9pp"
-        },
-        {
           "title": "Limelight",
           "series_number": null,
           "start_time": "2027-01-01T14:15:00Z",
@@ -142,6 +135,20 @@
           "series_number": 98,
           "start_time": "2027-01-04T18:30:00Z",
           "synopsis": "Paul takes on Bob\u2019s your uncle and Emma reveals her favourite detective.",
+          "url": null
+        },
+        {
+          "title": "Stand-Up Specials",
+          "series_number": null,
+          "start_time": "2027-01-06T18:30:00Z",
+          "synopsis": "Pleasingly tall comedian Pierre Novellie uses his unique style of erudite bafflement to focus on the deep and the shallow in a comedic answer to In Our Time.",
+          "url": null
+        },
+        {
+          "title": "The Skewer",
+          "series_number": 18,
+          "start_time": "2027-01-06T23:15:00Z",
+          "synopsis": "A twisted comedy treat. The news remixed. Jon Holmes presents The Skewer. Headphones on.",
           "url": null
         }
       ]
@@ -186,6 +193,13 @@
           "start_time": "2027-01-04T19:30:00Z",
           "synopsis": "Jeremy Clarkson returns with the quiz as six more hopefuls compete for \u00a31 million, with only one player at a time able to take a place in the Hot Seat and answer multiple-choice questions to work the way up the Money Ladder. Each question is against the clock and if a player gets one wrong they are eliminated, the top prize drops, and the next player takes their place.",
           "url": "https://www.tvmaze.com/episodes/3875556/millionaire-hot-seat-3x01-episode-1"
+        },
+        {
+          "title": "True Crime Presents",
+          "series_number": 2027,
+          "start_time": "2027-01-05T21:00:00Z",
+          "synopsis": "When a fisherman is murdered and his body dumped in the River Thames, forensics evidence links three men to the scene.",
+          "url": "https://www.tvmaze.com/episodes/3876589/true-crime-presents-2027-01-05-murder-on-the-thames"
         }
       ]
     }

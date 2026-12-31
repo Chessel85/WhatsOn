@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T11:55:05+00:00",
+  "fetched_at": "2026-12-31T11:55:05+00:00",
   "source": "https://www.southamptonvts.co.uk/live_information/shipping_movements_and_cruise_ship_schedule/cruise_ship_schedule/",
   "location": "Southampton",
   "visits": [
@@ -116,13 +116,11 @@
       "berth": "106",
       "arrival": {
         "date": "2027-01-06",
-        "time": null,
-        "time_label": "AM"
+        "time": "2027-01-06T06:00:00Z"
       },
       "departure": {
         "date": "2027-01-06",
-        "time": null,
-        "time_label": "PM"
+        "time": "2027-01-06T18:00:00Z"
       },
       "agent": "CARNIVAL UK",
       "links": {
@@ -136,13 +134,11 @@
       "berth": "101",
       "arrival": {
         "date": "2027-01-06",
-        "time": null,
-        "time_label": "AM"
+        "time": "2027-01-06T06:00:00Z"
       },
       "departure": {
         "date": "2027-01-06",
-        "time": null,
-        "time_label": "PM"
+        "time": "2027-01-06T17:00:00Z"
       },
       "agent": "DENHOLM PORT SERVICES LTD",
       "links": {

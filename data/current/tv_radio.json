@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T14:48:39+00:00",
+  "fetched_at": "2027-01-01T15:14:57+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -64,6 +64,13 @@
           "start_time": "2027-01-06T21:30:00Z",
           "synopsis": "Clive and Shelley Anne meet at a knee trauma clinic. He\u2019s in pain, and so is she. That\u2019s all they have in common. Can she survive a day in his company?",
           "url": "https://www.bbc.co.uk/iplayer/episode/m00362px"
+        },
+        {
+          "title": "Am I Being Unreasonable?",
+          "series_number": 3,
+          "start_time": "2027-01-07T21:30:00Z",
+          "synopsis": "Nic is forced to face her fears when she\u2019s recognised by someone from her past. A shock revelation devastates Dan, and Jen makes a gruesome discovery.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035xz0"
         }
       ]
     },
@@ -101,7 +108,15 @@
       "name": "BBC Three",
       "type": "tv",
       "confidence": "high",
-      "new_series": []
+      "new_series": [
+        {
+          "title": "The McBee Dynasty: Real American Cowboys",
+          "series_number": 1,
+          "start_time": "2027-01-07T22:00:00Z",
+          "synopsis": "McBee Farm is about to be worth a billion dollars. Steve must entrust its future to one of four sons.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00369q2"
+        }
+      ]
     },
     {
       "id": "bbc_four",
@@ -121,7 +136,7 @@
           "series_number": null,
           "start_time": "2027-01-01T14:15:00Z",
           "synopsis": "Three criminology students are handed a missing person case to investigate and tasked with one goal - find Alison Orr.",
-          "url": null
+          "url": "https://www.bbc.co.uk/sounds/play/p0pvfqbj"
         },
         {
           "title": "How Did We Get Here?",
@@ -166,6 +181,13 @@
       "type": "tv",
       "confidence": "low",
       "new_series": [
+        {
+          "title": "Emmerdale",
+          "series_number": 56,
+          "start_time": "2027-01-01T07:00:00Z",
+          "synopsis": "Worries are mounting for Belle, while an invitation is extended to someone and Graham forces a confrontation.",
+          "url": "https://www.tvmaze.com/episodes/3878002/emmerdale-56x01-friday-1st-january"
+        },
         {
           "title": "Holey Moley",
           "series_number": 1,

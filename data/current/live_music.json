@@ -1,23 +1,9 @@
 {
-  "fetched_at": "2026-12-31T15:16:18+00:00",
+  "fetched_at": "2027-01-01T15:46:50+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 437,
+  "pages_pending": 434,
   "events": [
-    {
-      "title": "Future Focus New Years Eve",
-      "venue": "Suburbia",
-      "time": "2026-12-31T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/future-focus-new-years-eve/291141101/",
-      "source": "visit_southampton"
-    },
-    {
-      "title": "New Year's Eve: Roots & Dub Sound System Meeting",
-      "venue": "Papillon",
-      "time": "2026-12-31T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/new-years-eve%3a-roots-%26-dub-sound-system-meeting/302319101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "New Year's Eve: Roots & Dub Sound System Meeting",
       "venue": "Papillon",

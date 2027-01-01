@@ -1,131 +1,129 @@
 {
-  "fetched_at": "2026-12-31T18:53:32+00:00",
+  "fetched_at": "2027-01-01T00:48:03+00:00",
   "source": "Southampton Airport",
   "arrivals": [
     {
-      "time": "2026-12-31T13:20:00",
-      "scheduled_time": "2026-12-31T13:20:00",
-      "flight_number": "EZY3134",
-      "airline": "easyJet",
-      "status": "Arrived 13:10. Bags at carousel 1",
-      "distance_miles": null,
-      "from": "Alicante",
-      "from_code": "ALC"
-    },
-    {
-      "time": "2026-12-31T13:40:00",
-      "scheduled_time": "2026-12-31T13:40:00",
-      "flight_number": "EZS1583",
-      "airline": "easyJet",
-      "status": "Arrived 13:35. Bags at carousel 2",
-      "distance_miles": null,
-      "from": "Geneva",
-      "from_code": "GVA"
-    },
-    {
-      "time": "2026-12-31T16:20:00",
-      "scheduled_time": "2026-12-31T16:20:00",
-      "flight_number": "EZY2857",
-      "airline": "easyJet",
-      "status": "Arrived 16:49. Bags at carousel ",
-      "distance_miles": null,
-      "from": "Paris ",
-      "from_code": "CDG"
-    },
-    {
-      "time": "2026-12-31T17:05:00",
-      "scheduled_time": "2026-12-31T17:05:00",
-      "flight_number": "KL1071",
+      "time": "2027-01-01T08:10:00",
+      "scheduled_time": "2027-01-01T08:10:00",
+      "flight_number": "KL1067",
       "airline": "KLM",
-      "status": "Arrived 17:13. Bags at carousel 1",
+      "status": "Scheduled",
       "distance_miles": null,
       "from": "Amsterdam",
       "from_code": "AMS"
+    },
+    {
+      "time": "2027-01-01T08:50:00",
+      "scheduled_time": "2027-01-01T08:50:00",
+      "flight_number": "EI3300",
+      "airline": "Aer Lingus",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Dublin",
+      "from_code": "DUB"
+    },
+    {
+      "time": "2027-01-01T11:55:00",
+      "scheduled_time": "2027-01-01T11:55:00",
+      "flight_number": "EI3304",
+      "airline": "Aer Lingus",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Dublin",
+      "from_code": "DUB"
+    },
+    {
+      "time": "2027-01-01T12:05:00",
+      "scheduled_time": "2027-01-01T12:05:00",
+      "flight_number": "EI3604",
+      "airline": "Aer Lingus",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "from": "Belfast City",
+      "from_code": "BHD"
     }
   ],
   "departures": [
     {
-      "time": "2026-12-31T13:25:00",
-      "scheduled_time": "2026-12-31T13:25:00",
-      "flight_number": "EI3305",
+      "time": "2027-01-01T08:40:00",
+      "scheduled_time": "2027-01-01T08:40:00",
+      "flight_number": "KL1068",
+      "airline": "KLM",
+      "status": "Scheduled",
+      "distance_miles": null,
+      "to": "Amsterdam",
+      "to_code": "AMS",
+      "check_in_desk": null
+    },
+    {
+      "time": "2027-01-01T09:20:00",
+      "scheduled_time": "2027-01-01T09:20:00",
+      "flight_number": "EI3301",
       "airline": "Aer Lingus",
-      "status": "Airborne 13:24",
+      "status": "Scheduled",
       "distance_miles": null,
       "to": "Dublin",
       "to_code": "DUB",
-      "check_in_desk": "08-11"
+      "check_in_desk": null
     },
     {
-      "time": "2026-12-31T13:55:00",
-      "scheduled_time": "2026-12-31T13:55:00",
-      "flight_number": "EZY416",
-      "airline": "easyJet",
-      "status": "Airborne 14:03",
+      "time": "2027-01-01T12:25:00",
+      "scheduled_time": "2027-01-01T12:25:00",
+      "flight_number": "EI3305",
+      "airline": "Aer Lingus",
+      "status": "Scheduled",
       "distance_miles": null,
-      "to": "Glasgow",
-      "to_code": "GLA",
-      "check_in_desk": "04-07"
+      "to": "Dublin",
+      "to_code": "DUB",
+      "check_in_desk": null
     },
     {
-      "time": "2026-12-31T14:25:00",
-      "scheduled_time": "2026-12-31T14:25:00",
-      "flight_number": "EZS1584",
-      "airline": "easyJet",
-      "status": "Airborne 14:27",
+      "time": "2027-01-01T12:35:00",
+      "scheduled_time": "2027-01-01T12:35:00",
+      "flight_number": "EI3605",
+      "airline": "Aer Lingus",
+      "status": "Scheduled",
       "distance_miles": null,
-      "to": "Geneva",
-      "to_code": "GVA",
-      "check_in_desk": "04-07"
-    },
-    {
-      "time": "2026-12-31T17:10:00",
-      "scheduled_time": "2026-12-31T17:10:00",
-      "flight_number": "EZY2858",
-      "airline": "easyJet",
-      "status": "Airborne 17:44",
-      "distance_miles": null,
-      "to": "Paris ",
-      "to_code": "CDG",
-      "check_in_desk": "04-07"
-    },
-    {
-      "time": "2026-12-31T17:35:00",
-      "scheduled_time": "2026-12-31T17:35:00",
-      "flight_number": "KL1072",
-      "airline": "KLM",
-      "status": "Airborne 17:52",
-      "distance_miles": 258.2,
-      "to": "Amsterdam",
-      "to_code": "AMS",
-      "check_in_desk": "12-13"
+      "to": "Belfast City",
+      "to_code": "BHD",
+      "check_in_desk": null
     }
   ],
   "rotations": [
     {
-      "arrival_flight_number": "EZS1583",
-      "arrival_time": "2026-12-31T13:40:00",
-      "arrival_from": "Geneva",
-      "departure_flight_number": "EZS1584",
-      "departure_time": "2026-12-31T14:25:00",
-      "departure_to": "Geneva",
-      "turnaround_minutes": 45
-    },
-    {
-      "arrival_flight_number": "EZY2857",
-      "arrival_time": "2026-12-31T16:20:00",
-      "arrival_from": "Paris ",
-      "departure_flight_number": "EZY2858",
-      "departure_time": "2026-12-31T17:10:00",
-      "departure_to": "Paris ",
-      "turnaround_minutes": 50
-    },
-    {
-      "arrival_flight_number": "KL1071",
-      "arrival_time": "2026-12-31T17:05:00",
+      "arrival_flight_number": "KL1067",
+      "arrival_time": "2027-01-01T08:10:00",
       "arrival_from": "Amsterdam",
-      "departure_flight_number": "KL1072",
-      "departure_time": "2026-12-31T17:35:00",
+      "departure_flight_number": "KL1068",
+      "departure_time": "2027-01-01T08:40:00",
       "departure_to": "Amsterdam",
+      "turnaround_minutes": 30
+    },
+    {
+      "arrival_flight_number": "EI3300",
+      "arrival_time": "2027-01-01T08:50:00",
+      "arrival_from": "Dublin",
+      "departure_flight_number": "EI3301",
+      "departure_time": "2027-01-01T09:20:00",
+      "departure_to": "Dublin",
+      "turnaround_minutes": 30
+    },
+    {
+      "arrival_flight_number": "EI3304",
+      "arrival_time": "2027-01-01T11:55:00",
+      "arrival_from": "Dublin",
+      "departure_flight_number": "EI3305",
+      "departure_time": "2027-01-01T12:25:00",
+      "departure_to": "Dublin",
+      "turnaround_minutes": 30
+    },
+    {
+      "arrival_flight_number": "EI3604",
+      "arrival_time": "2027-01-01T12:05:00",
+      "arrival_from": "Belfast City",
+      "departure_flight_number": "EI3605",
+      "departure_time": "2027-01-01T12:35:00",
+      "departure_to": "Belfast City",
       "turnaround_minutes": 30
     }
   ]

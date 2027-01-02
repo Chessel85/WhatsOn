@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T15:14:57+00:00",
+  "fetched_at": "2027-01-02T13:58:01+00:00",
   "source": "BBC iPlayer schedule API, BBC Sounds schedules, TVmaze",
   "window_days": 7,
   "channels": [
@@ -9,20 +9,6 @@
       "type": "tv",
       "confidence": "high",
       "new_series": [
-        {
-          "title": "The Traitors",
-          "series_number": 5,
-          "start_time": "2027-01-01T20:00:00Z",
-          "synopsis": "Claudia Winkleman greets 23 players as they arrive at a beautiful castle in the Scottish Highlands to take on the ultimate game of detection, backstabbing and trust.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zy5"
-        },
-        {
-          "title": "Doctor Foster",
-          "series_number": 3,
-          "start_time": "2027-01-01T21:30:00Z",
-          "synopsis": "Over ten years have passed since Dr Gemma Foster\u2019s 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035xyq"
-        },
         {
           "title": "Rip Off Britain",
           "series_number": 19,
@@ -71,6 +57,13 @@
           "start_time": "2027-01-07T21:30:00Z",
           "synopsis": "Nic is forced to face her fears when she\u2019s recognised by someone from her past. A shock revelation devastates Dan, and Jen makes a gruesome discovery.",
           "url": "https://www.bbc.co.uk/iplayer/episode/m0035xz0"
+        },
+        {
+          "title": "Would I Lie to You?",
+          "series_number": 20,
+          "start_time": "2027-01-08T19:30:00Z",
+          "synopsis": "Rob Brydon hosts the award-winning comedy panel show. Team captains Lee Mack and David Mitchell are joined by guest panellists Joe Wilkinson, Harry Aikines-Aryeetey, Kelly Cates and Donna Preston.",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0036g9c"
         }
       ]
     },
@@ -132,13 +125,6 @@
       "confidence": "medium",
       "new_series": [
         {
-          "title": "Limelight",
-          "series_number": null,
-          "start_time": "2027-01-01T14:15:00Z",
-          "synopsis": "Three criminology students are handed a missing person case to investigate and tasked with one goal - find Alison Orr.",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pvfqbj"
-        },
-        {
           "title": "How Did We Get Here?",
           "series_number": null,
           "start_time": "2027-01-04T09:00:00Z",
@@ -165,6 +151,13 @@
           "start_time": "2027-01-06T23:15:00Z",
           "synopsis": "A twisted comedy treat. The news remixed. Jon Holmes presents The Skewer. Headphones on.",
           "url": null
+        },
+        {
+          "title": "The News Quiz",
+          "series_number": 122,
+          "start_time": "2027-01-08T18:30:00Z",
+          "synopsis": "Topical panel quiz show, taking its questions from the week's news stories.",
+          "url": null
         }
       ]
     },
@@ -181,13 +174,6 @@
       "type": "tv",
       "confidence": "low",
       "new_series": [
-        {
-          "title": "Emmerdale",
-          "series_number": 56,
-          "start_time": "2027-01-01T07:00:00Z",
-          "synopsis": "Worries are mounting for Belle, while an invitation is extended to someone and Graham forces a confrontation.",
-          "url": "https://www.tvmaze.com/episodes/3878002/emmerdale-56x01-friday-1st-january"
-        },
         {
           "title": "Holey Moley",
           "series_number": 1,

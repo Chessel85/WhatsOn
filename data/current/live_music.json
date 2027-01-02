@@ -1,16 +1,9 @@
 {
-  "fetched_at": "2027-01-01T15:46:50+00:00",
+  "fetched_at": "2027-01-02T14:26:17+00:00",
   "source": "Visit Southampton",
   "location": "Southampton, UK",
-  "pages_pending": 434,
+  "pages_pending": 441,
   "events": [
-    {
-      "title": "New Year's Eve: Roots & Dub Sound System Meeting",
-      "venue": "Papillon",
-      "time": "2027-01-01T20:00:00Z",
-      "url": "https://www.visitsouthampton.co.uk/event/new-years-eve%3a-roots-%26-dub-sound-system-meeting/302273101/",
-      "source": "visit_southampton"
-    },
     {
       "title": "Switch X Minimal",
       "venue": "The 1865",
@@ -1486,6 +1479,34 @@
       "venue": "The Brook",
       "time": "2027-03-31T18:00:00Z",
       "url": "https://www.visitsouthampton.co.uk/event/fun-lovin-criminals/302118101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Wheezed (Weezer Tribute)",
+      "venue": "The 1865",
+      "time": "2027-04-02T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/wheezed-(weezer-tribute)/288806101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Harvey Jay Dodgson",
+      "venue": "The Joiners",
+      "time": "2027-04-02T18:00:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/harvey-jay-dodgson/301434101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Ultimate Killers",
+      "venue": "Hanger Farm Arts Centre",
+      "time": "2027-04-02T18:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/ultimate-killers/282450101/",
+      "source": "visit_southampton"
+    },
+    {
+      "title": "Noasis",
+      "venue": "The Brook",
+      "time": "2027-04-02T18:30:00Z",
+      "url": "https://www.visitsouthampton.co.uk/event/noasis/260317101/",
       "source": "visit_southampton"
     }
   ]
